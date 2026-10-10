@@ -1,0 +1,29 @@
+# Where each project's data lives, relative to the RISE folder (the folder that contains Project_Data).
+# 'folder' is a glob so the timestamp suffix added by Google Drive downloads does not matter.
+data_root: Project_Data
+projects:
+  - id: P1
+    code: FINFLOW-001
+    name: FinFlow
+    adapter: finflow            # rise/adapters/finflow.py
+    folder: "Project 1-*/synthetic_iim_it_project_risk"
+  - id: P2
+    code: PHARMASIGNAL
+    name: PharmaSignal
+    adapter: pharmasignal
+    folder: "Project 2-*/PharmaSignal"
+  - id: P3
+    code: KAITIAKI
+    name: Kaitiaki
+    adapter: kaitiaki
+    folder: "Project 3-*/artifacts"
+  - id: P4
+    code: PRJ-LF01
+    name: LendFlow
+    adapter: blueprint          # rise/adapters/blueprint.py  (artifact-ID layout, e.g. PRJ-04, QLT-01)
+    folder: "Project 4 *-*/Proj 4 - Kumar"
+  - id: P5
+    code: SHOPSPHERE
+    name: ShopSphere
+    adapter: blueprint
+    folder: "Project 5 *-*/Project 5 - Niharika/ShopSphere_Project_Artifact"

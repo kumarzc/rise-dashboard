@@ -1,0 +1,6 @@
+dimension,weight,description
+Project,0.3,"Delivery against plan: velocity, completion, scope, schedule, budget"
+Development,0.2,Engineering activity and code health
+Quality,0.2,"Defects, leakage and test coverage"
+Resource,0.15,"Utilization, attrition, skills, availability"
+Communication,0.15,"Escalations, complaints, collaboration"
