@@ -1,0 +1,49 @@
+defect_id,summary,severity,priority,status,component_id,detected_date,detected_in_phase,environment_id,sprint_detected,reported_by,assignee,linked_story_id,root_cause_category,resolved_date,closed_date,reopen_count,fix_version
+DEF-0001,COMP-CAT - slow behaviour in seo metadata,SEV2,P2,Closed,COMP-CAT,2026-01-07,SIT,ENV-QA,SPR-01,EMP-209,EMP-206,WI-0006,Requirement gap,2026-01-12,2026-01-13,0,REL-01
+DEF-0002,COMP-PLAT - missing behaviour in qa/staging environments,SEV3,P3,Closed,COMP-PLAT,2026-01-09,SIT,ENV-QA,SPR-01,EMP-209,EMP-207,WI-0003,Design gap,2026-01-14,2026-01-15,0,REL-01
+DEF-0003,COMP-PLAT - intermittent behaviour in secrets management,SEV3,P3,Closed,COMP-PLAT,2026-01-09,DEV,ENV-DEV,SPR-01,EMP-209,EMP-206,WI-0008,Design gap,2026-01-12,2026-01-13,0,REL-01
+DEF-0004,COMP-CAT - misaligned behaviour in seo metadata,SEV3,P3,Closed,COMP-CAT,2026-01-21,SIT,ENV-QA,SPR-02,EMP-209,EMP-207,WI-0006,Data issue,2026-01-23,2026-01-27,0,REL-01
+DEF-0005,COMP-WEB - slow behaviour in search autocomplete,SEV3,P3,Closed,COMP-WEB,2026-01-22,SIT,ENV-QA,SPR-02,EMP-208,EMP-207,WI-0017,Data issue,2026-01-27,2026-01-28,0,REL-01
+DEF-0006,COMP-WEB - intermittent behaviour in azure ad b2c sso login,SEV3,P3,Closed,COMP-WEB,2026-01-22,SIT,ENV-QA,SPR-02,EMP-208,EMP-207,WI-0011,Coding error,2026-01-23,2026-01-27,0,REL-01
+DEF-0007,COMP-WEB - missing behaviour in product detail page,SEV4,P4,Closed,COMP-WEB,2026-02-03,DEV,ENV-DEV,SPR-03,EMP-209,EMP-205,WI-0029,Third-party integration,2026-02-10,2026-02-11,0,REL-01
+DEF-0008,COMP-PLAT - misaligned behaviour in observability dashboards,SEV3,P3,Closed,COMP-PLAT,2026-02-06,DEV,ENV-DEV,SPR-03,EMP-208,EMP-205,WI-0021,Requirement gap,2026-02-12,2026-02-13,1,REL-01
+DEF-0009,COMP-ACCT - slow behaviour in marketing consent preferences (uk gdpr),SEV3,P3,Closed,COMP-ACCT,2026-02-10,SIT,ENV-QA,SPR-03,EMP-208,EMP-205,WI-0024,Requirement gap,2026-02-11,2026-02-12,1,REL-01
+DEF-0010,COMP-PLAT - intermittent behaviour in aws landing zone (iac),SEV3,P3,Closed,COMP-PLAT,2026-02-19,DEV,ENV-DEV,SPR-04,EMP-209,EMP-207,WI-0035,Data issue,2026-02-20,2026-02-23,0,REL-01
+DEF-0011,COMP-CART - intermittent behaviour in delivery estimate in cart,SEV3,P3,Closed,COMP-CART,2026-02-23,SIT,ENV-QA,SPR-04,EMP-209,EMP-207,WI-0027,Design gap,2026-02-25,2026-02-26,0,REL-01
+DEF-0012,COMP-CART - wishlist icon state not persisted after login,SEV3,P3,Closed,COMP-WEB,2026-02-23,UAT,ENV-UAT,SPR-04,Client UAT team,EMP-206,WI-0034,Coding error,2026-02-25,2026-02-26,1,REL-01
+DEF-0013,COMP-PLAT - incorrect behaviour in blue-green deploy pipeline,SEV3,P3,Closed,COMP-PLAT,2026-02-24,SIT,ENV-QA,SPR-04,EMP-209,EMP-206,WI-0042,Requirement gap,2026-02-25,2026-02-26,0,REL-01
+DEF-0014,COMP-ACCT - SSO callback fails for users with legacy email aliases,SEV2,P2,Closed,COMP-WEB,2026-02-25,SIT,ENV-QA,SPR-04,EMP-209,EMP-205,WI-0037,Third-party integration,2026-03-02,2026-03-03,0,REL-01
+DEF-0015,COMP-INV - incorrect behaviour in reserve-in-store hold,SEV3,P3,Closed,COMP-INV,2026-03-03,SIT,ENV-QA,SPR-05,EMP-208,EMP-206,WI-0051,Requirement gap,2026-03-10,2026-03-11,0,REL-02
+DEF-0016,COMP-PLAT - incorrect behaviour in aws landing zone (iac),SEV3,P3,Closed,COMP-PLAT,2026-03-05,SIT,ENV-QA,SPR-05,EMP-208,EMP-204,WI-0038,Coding error,2026-03-06,2026-03-09,0,REL-01
+DEF-0017,COMP-WEB - missing behaviour in inventory sync job,SEV4,P4,Closed,COMP-WEB,2026-03-05,DEV,ENV-DEV,SPR-05,EMP-209,EMP-204,WI-0049,Third-party integration,2026-03-11,2026-03-12,1,REL-02
+DEF-0018,COMP-CAT - sort by popularity ignores out-of-stock flag,SEV4,P4,Closed,COMP-WEB,2026-03-10,PROD,ENV-PROD,SPR-05,Client eCommerce Ops (L2 support),EMP-204,WI-0029,Requirement gap,2026-03-13,2026-03-16,0,REL-01.1
+DEF-0019,COMP-PLAT - misaligned behaviour in aws landing zone (iac),SEV4,P4,Closed,COMP-PLAT,2026-03-20,DEV,ENV-DEV,SPR-06,EMP-209,EMP-204,WI-0032,Data issue,2026-03-25,2026-03-26,0,REL-01
+DEF-0020,COMP-OMS - incorrect behaviour in returns initiation,SEV3,P3,Closed,COMP-OMS,2026-03-20,DEV,ENV-DEV,SPR-06,EMP-209,EMP-206,WI-0058,Third-party integration,2026-03-23,2026-03-24,0,REL-02
+DEF-0021,COMP-PLAT - missing behaviour in aws landing zone (iac),SEV3,P3,Closed,COMP-PLAT,2026-03-24,DEV,ENV-DEV,SPR-06,EMP-209,EMP-205,WI-0032,Environment/config,2026-03-25,2026-03-26,0,REL-01
+DEF-0022,COMP-INV - slow behaviour in store associate pick list,SEV3,P3,Closed,COMP-INV,2026-03-31,DEV,ENV-DEV,SPR-07,EMP-208,EMP-206,WI-0069,Environment/config,2026-04-01,2026-04-02,0,REL-02
+DEF-0023,COMP-OMS - intermittent behaviour in oms error queue & replay,SEV3,P3,Closed,COMP-OMS,2026-03-31,SIT,ENV-QA,SPR-07,EMP-208,EMP-204,WI-0067,Coding error,2026-04-02,2026-04-06,0,REL-02
+DEF-0024,COMP-WEB - intermittent behaviour in checkout address step,SEV4,P4,Closed,COMP-WEB,2026-04-01,SIT,ENV-QA,SPR-07,EMP-209,EMP-205,WI-0071,Third-party integration,2026-04-08,2026-04-09,0,REL-02
+DEF-0025,COMP-WEB - missing behaviour in pay-in-3 bnpl option,SEV3,P3,Closed,COMP-WEB,2026-04-02,SIT,ENV-QA,SPR-07,EMP-208,EMP-204,WI-0072,Design gap,2026-04-07,2026-04-08,0,REL-02
+DEF-0026,COMP-PAY - incorrect behaviour in 3-d secure 2 challenge flow,SEV4,P4,Closed,COMP-PAY,2026-04-15,SIT,ENV-QA,SPR-08,EMP-209,EMP-204,WI-0081,Design gap,2026-04-20,2026-04-21,0,REL-02
+DEF-0027,COMP-PAY - PSP call times out at 300 concurrent checkouts (p95 4.1s),SEV1,P1,Closed,COMP-PAY,2026-04-16,SIT,ENV-QA,SPR-08,EMP-208,EMP-206,WI-0081,Design gap,2026-04-21,2026-04-22,1,REL-02
+DEF-0028,COMP-INV - click-and-collect slot shows closed store,SEV3,P3,Closed,COMP-WEB,2026-04-20,UAT,ENV-UAT,SPR-08,Client UAT team,EMP-205,WI-0079,Data issue,2026-04-22,2026-04-23,0,REL-02
+DEF-0029,COMP-PAY - intermittent behaviour in pay-in-3 bnpl option,SEV4,P4,Closed,COMP-PAY,2026-04-20,DEV,ENV-DEV,SPR-08,EMP-209,EMP-204,WI-0087,Third-party integration,2026-04-27,2026-04-28,0,REL-02
+DEF-0030,COMP-WEB - incorrect behaviour in pay-in-3 bnpl option,SEV3,P3,Closed,COMP-WEB,2026-04-21,SIT,ENV-QA,SPR-08,EMP-209,EMP-206,WI-0085,Design gap,2026-04-24,2026-04-27,0,REL-02
+DEF-0031,COMP-OMS - duplicate order export on retry after OMS 503,SEV2,P2,Closed,COMP-OMS,2026-04-22,SIT,ENV-QA,SPR-08,EMP-209,EMP-206,WI-0078,Third-party integration,2026-04-27,2026-04-28,0,REL-02
+DEF-0032,COMP-PAY - 3-D Secure challenge loop on Safari iOS,SEV2,P2,Closed,COMP-PAY,2026-04-23,SIT,ENV-QA,SPR-08,EMP-208,EMP-212,WI-0081,Third-party integration,2026-04-27,2026-04-28,0,REL-02
+DEF-0033,COMP-PAY - VAT line rounding differs from invoice by 1p,SEV3,P3,Closed,COMP-PAY,2026-04-27,UAT,ENV-UAT,SPR-09,Client UAT team,EMP-207,WI-0059,Requirement gap,2026-04-29,2026-04-30,1,REL-02
+DEF-0034,COMP-INV - misaligned behaviour in click-and-collect slot booking,SEV4,P4,Closed,COMP-INV,2026-05-04,SIT,ENV-QA,SPR-09,EMP-208,EMP-205,WI-0074,Coding error,2026-05-06,2026-05-07,0,REL-02
+DEF-0035,COMP-WEB - misaligned behaviour in ga cutover runbook,SEV3,P3,Closed,COMP-WEB,2026-05-05,DEV,ENV-DEV,SPR-09,EMP-208,EMP-205,WI-0088,Third-party integration,2026-05-11,2026-05-12,0,REL-03
+DEF-0036,COMP-PAY - discount code rounding overcharges basket by up to 2p per line,SEV2,P2,Closed,COMP-PAY,2026-05-05,PROD,ENV-PROD,SPR-09,Client eCommerce Ops (L2 support),EMP-204,WI-0081,Coding error,2026-05-07,2026-05-08,0,REL-02.1
+DEF-0037,COMP-LOYAL - points not reversed on partial refund,SEV2,P2,Closed,COMP-WEB,2026-05-06,SIT,ENV-QA,SPR-09,EMP-208,EMP-212,WI-0090,Design gap,2026-05-11,2026-05-12,0,REL-03
+DEF-0038,COMP-OMS - shipment notification sent twice for split orders,SEV3,P3,Closed,COMP-OMS,2026-05-07,PROD,ENV-PROD,SPR-09,Client eCommerce Ops (L2 support),EMP-207,WI-0067,Third-party integration,2026-05-12,2026-05-13,0,REL-02.1
+DEF-0039,COMP-PLAT - missing behaviour in load test to 2x peak,SEV3,P3,Closed,COMP-PLAT,2026-05-12,SIT,ENV-QA,SPR-10,EMP-208,EMP-205,WI-0103,Coding error,2026-05-14,2026-05-15,0,REL-03
+DEF-0040,COMP-WEB - missing behaviour in click-and-collect slot booking,SEV2,P2,Closed,COMP-WEB,2026-05-15,DEV,ENV-DEV,SPR-10,EMP-208,EMP-204,WI-0079,Environment/config,2026-05-20,2026-05-21,0,REL-02
+DEF-0041,COMP-PLAT - incorrect behaviour in ga cutover runbook,SEV3,P3,Closed,COMP-PLAT,2026-05-18,SIT,ENV-QA,SPR-10,EMP-209,EMP-205,WI-0097,Environment/config,2026-05-21,2026-05-22,0,REL-03
+DEF-0042,COMP-INV - store stock count lags by one sync cycle,SEV4,P4,Closed,COMP-WEB,2026-05-19,PROD,ENV-PROD,SPR-10,Client eCommerce Ops (L2 support),EMP-212,WI-0057,Environment/config,2026-05-22,2026-05-25,0,REL-02.1
+DEF-0043,COMP-WEB - intermittent behaviour in sales dashboard for merchandisers,SEV3,P3,Closed,COMP-WEB,2026-06-01,SIT,ENV-QA,SPR-11,EMP-209,EMP-205,WI-0107,Requirement gap,2026-06-03,2026-06-04,0,REL-03
+DEF-0044,COMP-LOYAL - misaligned behaviour in promotion rules engine,SEV4,P4,Closed,COMP-LOYAL,2026-06-02,SIT,ENV-QA,SPR-11,EMP-209,EMP-205,WI-0106,Requirement gap,2026-06-09,2026-06-10,0,REL-03
+DEF-0045,COMP-ANLT - missing behaviour in core web vitals optimisation,SEV3,P3,Closed,COMP-ANLT,2026-06-02,SIT,ENV-QA,SPR-11,EMP-208,EMP-204,WI-0109,Data issue,2026-06-03,2026-06-04,0,REL-03
+DEF-0046,COMP-LOYAL - tier badge missing on order history,SEV3,P3,Closed,COMP-LOYAL,2026-06-11,UAT,ENV-UAT,SPR-12,Client UAT team,EMP-212,WI-0117,Coding error,2026-06-15,2026-06-16,0,REL-03
+DEF-0047,COMP-LOYAL - incorrect behaviour in birthday offers,SEV3,P3,Closed,COMP-LOYAL,2026-06-12,SIT,ENV-QA,SPR-12,EMP-209,EMP-212,WI-0123,Third-party integration,2026-06-16,2026-06-17,0,REL-03
+DEF-0048,COMP-WEB - incorrect behaviour in tier benefits display,SEV3,P3,Resolved,COMP-WEB,2026-06-15,DEV,ENV-DEV,SPR-12,EMP-209,EMP-205,WI-0120,Data issue,2026-06-19,,0,REL-03

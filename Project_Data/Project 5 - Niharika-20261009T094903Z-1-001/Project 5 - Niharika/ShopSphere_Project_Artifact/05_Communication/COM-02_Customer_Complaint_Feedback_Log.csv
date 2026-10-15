@@ -1,0 +1,3 @@
+complaint_id,received_date,channel,category,severity,description,stakeholder_id,response_date,resolved_date,status
+CMP-01,2026-04-22,Email,Schedule slip,Medium,Sponsor concerned that REL-02 date moved during marketing campaign planning,STK-02,2026-04-22,2026-04-29,Closed
+CMP-02,2026-05-05,Service desk,Production defect,Medium,Customers overcharged by 1-2p on discounted baskets; refunds issued by client,STK-03,2026-05-05,2026-05-07,Closed

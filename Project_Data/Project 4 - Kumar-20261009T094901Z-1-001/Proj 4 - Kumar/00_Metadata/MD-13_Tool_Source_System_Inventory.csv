@@ -1,0 +1,11 @@
+tool_id,tool_name,domain,tool_category,project_key,api_available,refresh_frequency
+T01,Azure Boards,1. Project,PM/Backlog,LENDFLOW,Yes,Real-time
+T02,Azure Repos,2. Development,Source Control,LENDFLOW,Yes,Real-time
+T03,Azure Pipelines,2. Development,CI/CD,LENDFLOW,Yes,Per build
+T04,SonarQube,2. Development,Code Quality,lendflow,Yes,Per build/nightly
+T05,Azure Test Plans,3. Quality,Test Management,LENDFLOW,Yes,Per cycle
+T06,Selenium Grid,3. Quality,Test Automation,lendflow-auto,Partial,Per run
+T07,Workday (HRMS),4. Resource,HR/Timesheet,n/a,No (export only),Weekly
+T08,Microsoft Teams,5. Communication,Chat/Meetings,LendFlow Delivery,Yes,Daily aggregated
+T09,Confluence,5. Communication,Wiki/Docs,LENDFLOW,Yes,Event-level
+T10,ServiceNow,1. Project,ITSM/Change/Escalation,LENDFLOW-CHG,Yes,Event-level

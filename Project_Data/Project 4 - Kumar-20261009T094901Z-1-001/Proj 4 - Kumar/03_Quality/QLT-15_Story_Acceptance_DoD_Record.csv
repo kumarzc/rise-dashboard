@@ -1,0 +1,129 @@
+story_id,sprint_id,dod_checklist_passed,accepted_by,acceptance_status,rejection_reason,decision_date
+WI-0002,SPR-01,True,Client Product Owner,Accepted,,2025-09-14
+WI-0005,SPR-01,True,Client Product Owner,Accepted,,2025-09-14
+WI-0006,SPR-02,True,Client Product Owner,Accepted,,2025-09-28
+WI-0007,SPR-01,True,Client Product Owner,Accepted,,2025-09-14
+WI-0013,SPR-02,True,Client Product Owner,Accepted,,2025-09-28
+WI-0014,SPR-03,True,Client Product Owner,Accepted,,2025-10-13
+WI-0017,SPR-03,True,Client Product Owner,Accepted,,2025-10-13
+WI-0021,SPR-03,True,Client Product Owner,Accepted,,2025-10-13
+WI-0026,SPR-02,True,Client Product Owner,Accepted,,2025-09-28
+WI-0027,SPR-02,True,Client Product Owner,Accepted,,2025-09-28
+WI-0030,SPR-01,True,Client Product Owner,Accepted,,2025-09-14
+WI-0031,SPR-01,True,Client Product Owner,Accepted,,2025-09-14
+WI-0032,SPR-02,True,Client Product Owner,Accepted,,2025-09-28
+WI-0033,SPR-02,True,Client Product Owner,Accepted,,2025-09-28
+WI-0037,SPR-02,True,Client Product Owner,Accepted,,2025-09-28
+WI-0039,SPR-02,True,Client Product Owner,Accepted,,2025-09-28
+WI-0043,SPR-02,True,Client Product Owner,Accepted,,2025-09-28
+WI-0044,SPR-02,True,Client Product Owner,Accepted,,2025-09-28
+WI-0046,SPR-03,True,Client Product Owner,Accepted,,2025-10-13
+WI-0047,SPR-02,True,Client Product Owner,Accepted,,2025-09-28
+WI-0049,SPR-01,True,Client Product Owner,Accepted,,2025-09-14
+WI-0050,SPR-02,True,Client Product Owner,Accepted,,2025-09-28
+WI-0053,SPR-01,True,Client Product Owner,Accepted,,2025-09-14
+WI-0055,SPR-04,True,Client Product Owner,Accepted,,2025-10-30
+WI-0056,SPR-03,True,Client Product Owner,Accepted,,2025-10-13
+WI-0061,SPR-04,True,Client Product Owner,Accepted,,2025-10-30
+WI-0062,SPR-03,True,Client Product Owner,Accepted,,2025-10-13
+WI-0063,SPR-04,True,Client Product Owner,Accepted,,2025-10-30
+WI-0069,SPR-02,True,Client Product Owner,Accepted,,2025-09-28
+WI-0071,SPR-03,True,Client Product Owner,Accepted,,2025-10-13
+WI-0073,SPR-04,True,Client Product Owner,Accepted,,2025-10-30
+WI-0077,SPR-03,True,Client Product Owner,Accepted,,2025-10-13
+WI-0078,SPR-01,True,Client Product Owner,Accepted,,2025-09-14
+WI-0079,SPR-04,True,Client Product Owner,Accepted,,2025-10-30
+WI-0080,SPR-03,True,Client Product Owner,Accepted,,2025-10-13
+WI-0087,SPR-04,True,Client Product Owner,Accepted,,2025-10-30
+WI-0091,SPR-01,True,Client Product Owner,Accepted,,2025-09-14
+WI-0093,SPR-04,True,Client Product Owner,Accepted,,2025-10-30
+WI-0094,SPR-07,True,Client Product Owner,Accepted,,2026-01-11
+WI-0095,SPR-05,True,Client Product Owner,Accepted,,2025-11-22
+WI-0100,SPR-03,True,Client Product Owner,Accepted,,2025-10-13
+WI-0102,SPR-05,True,Client Product Owner,Accepted,,2025-11-22
+WI-0103,SPR-03,True,Client Product Owner,Accepted,,2025-10-13
+WI-0104,SPR-08,False,Client Product Owner,Rejected - rework required,UI defect,2026-02-05
+WI-0107,SPR-04,True,Client Product Owner,Accepted,,2025-10-30
+WI-0109,SPR-07,True,Client Product Owner,Accepted,,2026-01-11
+WI-0112,SPR-08,True,Client Product Owner,Accepted,,2026-02-05
+WI-0115,SPR-05,True,Client Product Owner,Accepted,,2025-11-22
+WI-0116,SPR-06,True,Client Product Owner,Accepted,,2025-12-17
+WI-0117,SPR-04,True,Client Product Owner,Accepted,,2025-10-30
+WI-0118,SPR-05,True,Client Product Owner,Accepted,,2025-11-22
+WI-0120,SPR-07,True,Client Product Owner,Accepted,,2026-01-11
+WI-0121,SPR-05,True,Client Product Owner,Accepted,,2025-11-22
+WI-0122,SPR-05,True,Client Product Owner,Accepted,,2025-11-22
+WI-0123,SPR-07,True,Client Product Owner,Accepted,,2026-01-11
+WI-0125,SPR-07,False,Client Product Owner,Rejected - rework required,UI defect,2026-01-11
+WI-0126,SPR-03,True,Client Product Owner,Accepted,,2025-10-13
+WI-0128,SPR-06,True,Client Product Owner,Accepted,,2025-12-17
+WI-0129,SPR-08,True,Client Product Owner,Accepted,,2026-02-05
+WI-0131,SPR-06,False,Client Product Owner,Rejected - rework required,Missed acceptance criteria,2025-12-17
+WI-0134,SPR-04,True,Client Product Owner,Accepted,,2025-10-30
+WI-0136,SPR-03,True,Client Product Owner,Accepted,,2025-10-13
+WI-0138,SPR-03,True,Client Product Owner,Accepted,,2025-10-13
+WI-0141,SPR-04,True,Client Product Owner,Accepted,,2025-10-30
+WI-0142,SPR-06,True,Client Product Owner,Accepted,,2025-12-17
+WI-0144,SPR-06,True,Client Product Owner,Accepted,,2025-12-17
+WI-0145,SPR-08,False,Client Product Owner,Rejected - rework required,Regression introduced,2026-02-05
+WI-0151,SPR-06,True,Client Product Owner,Accepted,,2025-12-17
+WI-0155,SPR-03,True,Client Product Owner,Accepted,,2025-10-13
+WI-0156,SPR-06,True,Client Product Owner,Accepted,,2025-12-17
+WI-0164,SPR-08,True,Client Product Owner,Accepted,,2026-02-05
+WI-0165,SPR-04,True,Client Product Owner,Accepted,,2025-10-30
+WI-0166,SPR-07,True,Client Product Owner,Accepted,,2026-01-11
+WI-0167,SPR-08,False,Client Product Owner,Rejected - rework required,Missed acceptance criteria,2026-02-05
+WI-0168,SPR-06,True,Client Product Owner,Accepted,,2025-12-17
+WI-0169,SPR-07,True,Client Product Owner,Accepted,,2026-01-11
+WI-0172,SPR-07,True,Client Product Owner,Accepted,,2026-01-11
+WI-0174,SPR-08,False,Client Product Owner,Rejected - rework required,Incomplete edge-case handling,2026-02-05
+WI-0175,SPR-04,True,Client Product Owner,Accepted,,2025-10-30
+WI-0176,SPR-07,True,Client Product Owner,Accepted,,2026-01-11
+WI-0177,SPR-06,True,Client Product Owner,Accepted,,2025-12-17
+WI-0186,SPR-11,True,Client Product Owner,Accepted,,2026-04-03
+WI-0187,SPR-07,True,Client Product Owner,Accepted,,2026-01-11
+WI-0188,SPR-09,True,Client Product Owner,Accepted,,2026-02-26
+WI-0189,SPR-08,False,Client Product Owner,Rejected - rework required,UI defect,2026-02-05
+WI-0191,SPR-09,True,Client Product Owner,Accepted,,2026-02-26
+WI-0192,SPR-09,True,Client Product Owner,Accepted,,2026-02-26
+WI-0193,SPR-08,True,Client Product Owner,Accepted,,2026-02-05
+WI-0197,SPR-07,True,Client Product Owner,Accepted,,2026-01-11
+WI-0198,SPR-09,True,Client Product Owner,Accepted,,2026-02-26
+WI-0199,SPR-08,True,Client Product Owner,Accepted,,2026-02-05
+WI-0201,SPR-08,False,Client Product Owner,Rejected - rework required,Incomplete edge-case handling,2026-02-05
+WI-0202,SPR-08,True,Client Product Owner,Accepted,,2026-02-05
+WI-0203,SPR-10,True,Client Product Owner,Accepted,,2026-03-17
+WI-0204,SPR-09,True,Client Product Owner,Accepted,,2026-02-26
+WI-0206,SPR-11,True,Client Product Owner,Accepted,,2026-04-03
+WI-0207,SPR-08,False,Client Product Owner,Rejected - rework required,UI defect,2026-02-05
+WI-0209,SPR-12,True,Client Product Owner,Accepted,,2026-04-23
+WI-0210,SPR-10,True,Client Product Owner,Accepted,,2026-03-17
+WI-0213,SPR-07,True,Client Product Owner,Accepted,,2026-01-11
+WI-0214,SPR-12,True,Client Product Owner,Accepted,,2026-04-23
+WI-0215,SPR-07,True,Client Product Owner,Accepted,,2026-01-11
+WI-0216,SPR-08,False,Client Product Owner,Rejected - rework required,Missed acceptance criteria,2026-02-05
+WI-0219,SPR-12,True,Client Product Owner,Accepted,,2026-04-23
+WI-0220,SPR-09,True,Client Product Owner,Accepted,,2026-02-26
+WI-0222,SPR-11,False,Client Product Owner,Rejected - rework required,UI defect,2026-04-03
+WI-0223,SPR-11,True,Client Product Owner,Accepted,,2026-04-03
+WI-0224,SPR-09,True,Client Product Owner,Accepted,,2026-02-26
+WI-0226,SPR-08,True,Client Product Owner,Accepted,,2026-02-05
+WI-0227,SPR-09,True,Client Product Owner,Accepted,,2026-02-26
+WI-0228,SPR-09,True,Client Product Owner,Accepted,,2026-02-26
+WI-0233,SPR-11,True,Client Product Owner,Accepted,,2026-04-03
+WI-0234,SPR-09,True,Client Product Owner,Accepted,,2026-02-26
+WI-0237,SPR-01,True,Client Product Owner,Accepted,,2025-09-14
+WI-0239,SPR-01,True,Client Product Owner,Accepted,,2025-09-14
+WI-0241,SPR-01,True,Client Product Owner,Accepted,,2025-09-14
+WI-0242,SPR-01,True,Client Product Owner,Accepted,,2025-09-14
+WI-0243,SPR-04,True,Client Product Owner,Accepted,,2025-10-30
+WI-0245,SPR-02,True,Client Product Owner,Accepted,,2025-09-28
+WI-0246,SPR-02,True,Client Product Owner,Accepted,,2025-09-28
+WI-0247,SPR-02,True,Client Product Owner,Accepted,,2025-09-28
+WI-0249,SPR-04,True,Client Product Owner,Accepted,,2025-10-30
+WI-0250,SPR-01,True,Client Product Owner,Accepted,,2025-09-14
+WI-0251,SPR-01,True,Client Product Owner,Accepted,,2025-09-14
+WI-0252,SPR-02,True,Client Product Owner,Accepted,,2025-09-28
+WI-0253,SPR-04,True,Client Product Owner,Accepted,,2025-10-30
+WI-0254,SPR-03,True,Client Product Owner,Accepted,,2025-10-13
+WI-0256,SPR-01,True,Client Product Owner,Accepted,,2025-09-14

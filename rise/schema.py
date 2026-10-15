@@ -7,8 +7,8 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config"
 DIMENSIONS = ["Project", "Development", "Quality", "Resource", "Communication"]
 RAG_ORDER = {"Green": 0, "Amber": 1, "Red": 2}
-# Health-score RAG bands (overall and per dimension)
-GREEN_MIN, AMBER_MIN = 75, 55
+# RAG bands for health scores, dimensions and metrics: Green >= 90, Amber 70-90, Red < 70
+GREEN_MIN, AMBER_MIN = 90, 70
 
 
 def load_catalog() -> pd.DataFrame:
@@ -28,3 +28,7 @@ def rag_from_score(score: float) -> str:
     if score is None or pd.isna(score):
         return "n/a"
     return "Green" if score >= GREEN_MIN else "Amber" if score >= AMBER_MIN else "Red"
+
+
+# Metrics where a negative value is legitimate (under budget, ahead of schedule, scope removed)
+SIGNED_METRICS = {"budget_variance_pct", "schedule_variance_days", "scope_change_pct"}

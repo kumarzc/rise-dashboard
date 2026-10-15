@@ -1,0 +1,257 @@
+work_item_id,project_id,item_type,parent_id,epic_id,title,priority_rank,story_points,business_value,status,created_date,sprint_id,assignee_id,component_id,labels,planned_release_id
+WI-0001,PRJ-LF01,Spike,EPIC-01-F1,EPIC-01,Mobile number OTP verification - integrate happy path,P2-High,1,High,Done,2025-09-30,SPR-04,EMP-108,COMP-ONBOARD,"tech-debt,regulatory,compliance",REL-01
+WI-0002,PRJ-LF01,Story,EPIC-01-F1,EPIC-01,Mobile number OTP verification - configure happy path,P3-Medium,3,High,Done,2025-09-02,SPR-01,EMP-106,COMP-ONBOARD,data-migration,REL-01
+WI-0003,PRJ-LF01,Spike,EPIC-01-F1,EPIC-01,Mobile number OTP verification - implement UI flow,P4-Low,1,Medium,Removed,2025-09-04,SPR-04,EMP-107,COMP-ONBOARD,"customer-facing,api",REL-01
+WI-0004,PRJ-LF01,Story,EPIC-01-F1,EPIC-01,Mobile number OTP verification - validate happy path,P3-Medium,13,Low,In Progress,2025-09-03,SPR-03,EMP-104,COMP-ONBOARD,security,REL-01
+WI-0005,PRJ-LF01,Story,EPIC-01-F1,EPIC-01,Mobile number OTP verification - configure API contract,P3-Medium,1,Medium,Done,2025-09-07,SPR-01,EMP-108,COMP-ONBOARD,"data-migration,ui",REL-01
+WI-0006,PRJ-LF01,Story,EPIC-01-F2,EPIC-01,Aadhaar eKYC via UIDAI API - validate happy path,P3-Medium,3,Low,Done,2025-09-07,SPR-02,EMP-106,COMP-ONBOARD,"security,ui",REL-01
+WI-0007,PRJ-LF01,Story,EPIC-01-F2,EPIC-01,Aadhaar eKYC via UIDAI API - validate edge case,P2-High,2,Medium,Done,2025-09-06,SPR-01,EMP-104,COMP-ONBOARD,"regulatory,compliance",REL-01
+WI-0008,PRJ-LF01,Bug,EPIC-01-F2,EPIC-01,Aadhaar eKYC via UIDAI API - integrate retry logic,P3-Medium,,Medium,Done,2025-09-17,SPR-03,EMP-106,COMP-ONBOARD,compliance,REL-01
+WI-0009,PRJ-LF01,Spike,EPIC-01-F2,EPIC-01,Aadhaar eKYC via UIDAI API - test edge case,P3-Medium,2,Low,Done,2025-09-29,SPR-04,EMP-108,COMP-ONBOARD,"performance,integration",REL-01
+WI-0010,PRJ-LF01,Task,EPIC-01-F2,EPIC-01,Aadhaar eKYC via UIDAI API - handle edge case for error handling,P3-Medium,,Medium,To Do,2025-09-06,SPR-03,EMP-104,COMP-ONBOARD,tech-debt,REL-01
+WI-0011,PRJ-LF01,Bug,EPIC-01-F3,EPIC-01,PAN verification - configure happy path,P2-High,,Medium,Done,2025-09-06,SPR-02,EMP-110,COMP-ONBOARD,"performance,customer-facing,integration",REL-01
+WI-0012,PRJ-LF01,Task,EPIC-01-F3,EPIC-01,PAN verification - test retry logic,P4-Low,,High,Removed,2025-09-04,SPR-03,EMP-106,COMP-ONBOARD,customer-facing,REL-01
+WI-0013,PRJ-LF01,Story,EPIC-01-F3,EPIC-01,PAN verification - integrate error handling,P2-High,1,High,Done,2025-09-06,SPR-02,EMP-106,COMP-ONBOARD,integration,REL-01
+WI-0014,PRJ-LF01,Story,EPIC-01-F3,EPIC-01,PAN verification - integrate UI flow,P3-Medium,3,Low,Done,2025-09-06,SPR-03,EMP-105,COMP-ONBOARD,ui,REL-01
+WI-0015,PRJ-LF01,Task,EPIC-01-F3,EPIC-01,PAN verification - implement retry logic,P3-Medium,,High,Done,2025-09-16,SPR-04,EMP-107,COMP-ONBOARD,compliance,REL-01
+WI-0016,PRJ-LF01,Tech Debt,EPIC-01-F4,EPIC-01,Video KYC fallback flow - integrate happy path,P1-Critical,3,Low,Done,2025-09-17,SPR-04,EMP-104,COMP-ONBOARD,api,REL-01
+WI-0017,PRJ-LF01,Story,EPIC-01-F4,EPIC-01,Video KYC fallback flow - validate UI flow,P2-High,1,Low,Done,2025-09-01,SPR-03,EMP-108,COMP-ONBOARD,"security,data-migration",REL-01
+WI-0018,PRJ-LF01,Story,EPIC-01-F4,EPIC-01,Video KYC fallback flow - configure retry logic,P3-Medium,8,High,Removed,2025-09-03,SPR-01,EMP-107,COMP-ONBOARD,compliance,REL-01
+WI-0019,PRJ-LF01,Bug,EPIC-01-F4,EPIC-01,Video KYC fallback flow - validate UI flow,P1-Critical,,Low,In Progress,2025-09-17,SPR-03,EMP-109,COMP-ONBOARD,"customer-facing,api",REL-01
+WI-0020,PRJ-LF01,Task,EPIC-01-F4,EPIC-01,Video KYC fallback flow - handle edge case for UI flow,P2-High,,High,Done,2025-09-06,SPR-03,EMP-107,COMP-ONBOARD,"tech-debt,api",REL-01
+WI-0021,PRJ-LF01,Story,EPIC-01-F5,EPIC-01,Applicant profile creation - validate error handling,P3-Medium,3,Low,Done,2025-09-20,SPR-03,EMP-104,COMP-ONBOARD,tech-debt,REL-01
+WI-0022,PRJ-LF01,Story,EPIC-01-F5,EPIC-01,Applicant profile creation - handle edge case for retry logic,P2-High,1,Low,Removed,2025-09-01,SPR-03,EMP-104,COMP-ONBOARD,"security,ui,data-migration",REL-01
+WI-0023,PRJ-LF01,Spike,EPIC-01-F5,EPIC-01,Applicant profile creation - validate retry logic,P2-High,2,High,Done,2025-09-01,SPR-03,EMP-106,COMP-ONBOARD,"data-migration,regulatory",REL-01
+WI-0024,PRJ-LF01,Story,EPIC-01-F5,EPIC-01,Applicant profile creation - implement retry logic,P3-Medium,2,High,To Do,2025-09-02,SPR-03,EMP-105,COMP-ONBOARD,"customer-facing,integration",REL-01
+WI-0025,PRJ-LF01,Bug,EPIC-01-F5,EPIC-01,Applicant profile creation - test retry logic,P3-Medium,,Low,In Progress,2025-09-02,SPR-03,EMP-111,COMP-ONBOARD,customer-facing,REL-01
+WI-0026,PRJ-LF01,Story,EPIC-01-F6,EPIC-01,Co-applicant onboarding - configure API contract,P2-High,1,Low,Done,2025-09-02,SPR-02,EMP-107,COMP-ONBOARD,"security,customer-facing",REL-01
+WI-0027,PRJ-LF01,Story,EPIC-01-F6,EPIC-01,Co-applicant onboarding - test API contract,P1-Critical,1,Low,Done,2025-09-06,SPR-02,EMP-105,COMP-ONBOARD,integration,REL-01
+WI-0028,PRJ-LF01,Tech Debt,EPIC-01-F6,EPIC-01,Co-applicant onboarding - validate edge case,P3-Medium,3,Low,Done,2025-09-05,SPR-02,EMP-108,COMP-ONBOARD,"performance,api",REL-01
+WI-0029,PRJ-LF01,Story,EPIC-01-F6,EPIC-01,Co-applicant onboarding - handle edge case for retry logic,P3-Medium,1,Low,To Do,2025-09-06,SPR-02,EMP-106,COMP-ONBOARD,"api,customer-facing",REL-01
+WI-0030,PRJ-LF01,Story,EPIC-01-F6,EPIC-01,Co-applicant onboarding - integrate happy path,P3-Medium,8,High,Done,2025-09-02,SPR-01,EMP-108,COMP-ONBOARD,customer-facing,REL-01
+WI-0031,PRJ-LF01,Story,EPIC-02-F1,EPIC-02,Loan product selection - test UI flow,P3-Medium,13,Medium,Done,2025-09-07,SPR-01,EMP-106,COMP-APPLY,api,REL-01
+WI-0032,PRJ-LF01,Story,EPIC-02-F1,EPIC-02,Loan product selection - implement UI flow,P3-Medium,5,High,Done,2025-09-05,SPR-02,EMP-107,COMP-APPLY,ui,REL-01
+WI-0033,PRJ-LF01,Story,EPIC-02-F1,EPIC-02,Loan product selection - integrate retry logic,P3-Medium,5,High,Done,2025-09-06,SPR-02,EMP-104,COMP-APPLY,"api,performance,tech-debt",REL-01
+WI-0034,PRJ-LF01,Task,EPIC-02-F1,EPIC-02,Loan product selection - configure edge case,P1-Critical,,High,Done,2025-09-03,SPR-02,EMP-104,COMP-APPLY,"compliance,tech-debt",REL-01
+WI-0035,PRJ-LF01,Bug,EPIC-02-F1,EPIC-02,Loan product selection - test API contract,P2-High,,Medium,To Do,2025-09-06,SPR-01,EMP-105,COMP-APPLY,ui,REL-01
+WI-0036,PRJ-LF01,Story,EPIC-02-F1,EPIC-02,Loan product selection - validate API contract,P3-Medium,8,High,To Do,2025-09-05,SPR-01,EMP-107,COMP-APPLY,"integration,api,data-migration",REL-01
+WI-0037,PRJ-LF01,Story,EPIC-02-F2,EPIC-02,Income & employment capture - test edge case,P1-Critical,5,Low,Done,2025-09-01,SPR-02,EMP-108,COMP-APPLY,"ui,regulatory",REL-01
+WI-0038,PRJ-LF01,Story,EPIC-02-F2,EPIC-02,Income & employment capture - implement error handling,P4-Low,13,High,Removed,2025-09-21,SPR-03,EMP-107,COMP-APPLY,performance,REL-01
+WI-0039,PRJ-LF01,Story,EPIC-02-F2,EPIC-02,Income & employment capture - configure API contract,P3-Medium,5,Medium,Done,2025-09-03,SPR-02,EMP-104,COMP-APPLY,"customer-facing,api",REL-01
+WI-0040,PRJ-LF01,Task,EPIC-02-F2,EPIC-02,Income & employment capture - implement API contract,P2-High,,High,Done,2025-10-05,SPR-04,EMP-104,COMP-APPLY,"regulatory,compliance",REL-01
+WI-0041,PRJ-LF01,Task,EPIC-02-F2,EPIC-02,Income & employment capture - implement retry logic,P1-Critical,,Low,Done,2025-09-05,SPR-01,EMP-104,COMP-APPLY,"performance,customer-facing",REL-01
+WI-0042,PRJ-LF01,Story,EPIC-02-F2,EPIC-02,Income & employment capture - handle edge case for happy path,P2-High,2,Medium,Removed,2025-09-01,SPR-02,EMP-105,COMP-APPLY,"performance,api,tech-debt",REL-01
+WI-0043,PRJ-LF01,Story,EPIC-02-F3,EPIC-02,Existing liabilities capture - implement edge case,P1-Critical,5,High,Done,2025-09-06,SPR-02,EMP-108,COMP-APPLY,"api,data-migration,tech-debt",REL-01
+WI-0044,PRJ-LF01,Story,EPIC-02-F3,EPIC-02,Existing liabilities capture - test retry logic,P3-Medium,8,Low,Done,2025-09-01,SPR-02,EMP-108,COMP-APPLY,"api,performance",REL-01
+WI-0045,PRJ-LF01,Bug,EPIC-02-F3,EPIC-02,Existing liabilities capture - test API contract,P3-Medium,,Medium,Done,2025-09-02,SPR-02,EMP-107,COMP-APPLY,"regulatory,customer-facing",REL-01
+WI-0046,PRJ-LF01,Story,EPIC-02-F3,EPIC-02,Existing liabilities capture - implement API contract,P3-Medium,8,Low,Done,2025-09-06,SPR-03,EMP-105,COMP-APPLY,"performance,tech-debt,data-migration",REL-01
+WI-0047,PRJ-LF01,Story,EPIC-02-F3,EPIC-02,Existing liabilities capture - implement edge case,P2-High,3,Medium,Done,2025-09-04,SPR-02,EMP-107,COMP-APPLY,"security,tech-debt,regulatory",REL-01
+WI-0048,PRJ-LF01,Spike,EPIC-02-F3,EPIC-02,Existing liabilities capture - implement edge case,P2-High,3,Medium,Done,2025-09-06,SPR-03,EMP-107,COMP-APPLY,"api,tech-debt",REL-01
+WI-0049,PRJ-LF01,Story,EPIC-02-F4,EPIC-02,Application save-and-resume - implement error handling,P2-High,2,High,Done,2025-09-06,SPR-01,EMP-105,COMP-APPLY,"regulatory,performance",REL-01
+WI-0050,PRJ-LF01,Story,EPIC-02-F4,EPIC-02,Application save-and-resume - integrate error handling,P3-Medium,2,Low,Done,2025-09-07,SPR-02,EMP-108,COMP-APPLY,"integration,security,ui",REL-01
+WI-0051,PRJ-LF01,Story,EPIC-02-F4,EPIC-02,Application save-and-resume - test UI flow,P3-Medium,1,Low,In Progress,2025-09-03,SPR-02,EMP-108,COMP-APPLY,"api,customer-facing,regulatory",REL-01
+WI-0052,PRJ-LF01,Task,EPIC-02-F4,EPIC-02,Application save-and-resume - validate API contract,P2-High,,High,Done,2025-09-01,SPR-02,EMP-104,COMP-APPLY,"ui,api",REL-01
+WI-0053,PRJ-LF01,Story,EPIC-02-F4,EPIC-02,Application save-and-resume - configure edge case,P1-Critical,13,High,Done,2025-09-04,SPR-01,EMP-106,COMP-APPLY,"api,data-migration,compliance",REL-01
+WI-0054,PRJ-LF01,Bug,EPIC-02-F4,EPIC-02,Application save-and-resume - implement edge case,P2-High,,High,Done,2025-09-03,SPR-01,EMP-105,COMP-APPLY,ui,REL-01
+WI-0055,PRJ-LF01,Story,EPIC-02-F5,EPIC-02,Application withdrawal - test edge case,P3-Medium,2,Low,Done,2025-09-05,SPR-04,EMP-106,COMP-APPLY,"tech-debt,compliance,customer-facing",REL-01
+WI-0056,PRJ-LF01,Story,EPIC-02-F5,EPIC-02,Application withdrawal - implement retry logic,P2-High,3,Low,Done,2025-09-06,SPR-03,EMP-105,COMP-APPLY,tech-debt,REL-01
+WI-0057,PRJ-LF01,Bug,EPIC-02-F5,EPIC-02,Application withdrawal - configure retry logic,P3-Medium,,Low,Done,2025-09-06,SPR-03,EMP-104,COMP-APPLY,performance,REL-01
+WI-0058,PRJ-LF01,Spike,EPIC-02-F5,EPIC-02,Application withdrawal - implement UI flow,P4-Low,1,Medium,Done,2025-09-19,SPR-04,EMP-105,COMP-APPLY,"integration,tech-debt",REL-01
+WI-0059,PRJ-LF01,Task,EPIC-02-F5,EPIC-02,Application withdrawal - validate API contract,P3-Medium,,Medium,Done,2025-09-06,SPR-02,EMP-105,COMP-APPLY,data-migration,REL-01
+WI-0060,PRJ-LF01,Task,EPIC-02-F5,EPIC-02,Application withdrawal - validate retry logic,P4-Low,,Medium,Done,2025-09-02,SPR-03,EMP-106,COMP-APPLY,"regulatory,customer-facing",REL-01
+WI-0061,PRJ-LF01,Story,EPIC-02-F6,EPIC-02,Multi-channel application intake (web/app) - test error handling,P2-High,8,Medium,Done,2025-09-20,SPR-04,EMP-107,COMP-APPLY,"compliance,security",REL-01
+WI-0062,PRJ-LF01,Story,EPIC-02-F6,EPIC-02,Multi-channel application intake (web/app) - validate API contract,P1-Critical,8,Low,Done,2025-09-07,SPR-03,EMP-106,COMP-APPLY,"performance,security",REL-01
+WI-0063,PRJ-LF01,Story,EPIC-02-F6,EPIC-02,Multi-channel application intake (web/app) - configure edge case,P4-Low,2,Medium,Done,2025-10-02,SPR-04,EMP-108,COMP-APPLY,regulatory,REL-01
+WI-0064,PRJ-LF01,Task,EPIC-02-F6,EPIC-02,Multi-channel application intake (web/app) - handle edge case for retry logic,P3-Medium,,High,Done,2025-09-15,SPR-03,EMP-107,COMP-APPLY,"integration,regulatory",REL-01
+WI-0065,PRJ-LF01,Task,EPIC-02-F6,EPIC-02,Multi-channel application intake (web/app) - test happy path,P1-Critical,,Low,Done,2025-09-07,SPR-04,EMP-107,COMP-APPLY,"ui,customer-facing",REL-01
+WI-0066,PRJ-LF01,Bug,EPIC-02-F6,EPIC-02,Multi-channel application intake (web/app) - integrate error handling,P2-High,,Medium,Done,2025-09-03,SPR-03,EMP-106,COMP-APPLY,"performance,data-migration",REL-01
+WI-0067,PRJ-LF01,Bug,EPIC-03-F1,EPIC-03,"Document upload (salary slips, bank statements) - handle edge case for retry logic",P3-Medium,,Medium,Done,2025-09-19,SPR-03,EMP-114,COMP-DOCS,customer-facing,REL-01
+WI-0068,PRJ-LF01,Bug,EPIC-03-F1,EPIC-03,"Document upload (salary slips, bank statements) - configure UI flow",P2-High,,Medium,Done,2025-09-07,SPR-01,EMP-104,COMP-DOCS,"integration,customer-facing",REL-01
+WI-0069,PRJ-LF01,Story,EPIC-03-F1,EPIC-03,"Document upload (salary slips, bank statements) - integrate happy path",P2-High,2,Medium,Done,2025-09-02,SPR-02,EMP-105,COMP-DOCS,"data-migration,tech-debt",REL-01
+WI-0070,PRJ-LF01,Task,EPIC-03-F1,EPIC-03,"Document upload (salary slips, bank statements) - integrate error handling",P2-High,,Medium,Done,2025-09-03,SPR-04,EMP-107,COMP-DOCS,ui,REL-01
+WI-0071,PRJ-LF01,Story,EPIC-03-F1,EPIC-03,"Document upload (salary slips, bank statements) - integrate API contract",P3-Medium,3,High,Done,2025-09-15,SPR-03,EMP-108,COMP-DOCS,performance,REL-01
+WI-0072,PRJ-LF01,Task,EPIC-03-F2,EPIC-03,Document OCR extraction - configure edge case,P3-Medium,,High,Done,2025-10-01,SPR-04,EMP-104,COMP-DOCS,regulatory,REL-01
+WI-0073,PRJ-LF01,Story,EPIC-03-F2,EPIC-03,Document OCR extraction - configure UI flow,P4-Low,8,Medium,Done,2025-09-18,SPR-04,EMP-105,COMP-DOCS,compliance,REL-01
+WI-0074,PRJ-LF01,Story,EPIC-03-F2,EPIC-03,Document OCR extraction - implement API contract,P3-Medium,13,Medium,Removed,2025-09-02,SPR-02,EMP-105,COMP-DOCS,api,REL-01
+WI-0075,PRJ-LF01,Bug,EPIC-03-F2,EPIC-03,Document OCR extraction - implement API contract,P3-Medium,,High,Done,2025-09-03,SPR-01,EMP-111,COMP-DOCS,"performance,api,integration",REL-01
+WI-0076,PRJ-LF01,Bug,EPIC-03-F2,EPIC-03,Document OCR extraction - integrate UI flow,P2-High,,Medium,Done,2025-09-02,SPR-01,EMP-111,COMP-DOCS,data-migration,REL-01
+WI-0077,PRJ-LF01,Story,EPIC-03-F3,EPIC-03,Document authenticity checks - handle edge case for API contract,P3-Medium,8,High,Done,2025-09-06,SPR-03,EMP-106,COMP-DOCS,"api,tech-debt",REL-01
+WI-0078,PRJ-LF01,Story,EPIC-03-F3,EPIC-03,Document authenticity checks - handle edge case for happy path,P1-Critical,8,Medium,Done,2025-09-06,SPR-01,EMP-108,COMP-DOCS,"integration,compliance,performance",REL-01
+WI-0079,PRJ-LF01,Story,EPIC-03-F3,EPIC-03,Document authenticity checks - implement API contract,P2-High,5,Medium,Done,2025-09-16,SPR-04,EMP-108,COMP-DOCS,"integration,tech-debt",REL-01
+WI-0080,PRJ-LF01,Story,EPIC-03-F3,EPIC-03,Document authenticity checks - configure error handling,P2-High,13,High,Done,2025-09-02,SPR-03,EMP-108,COMP-DOCS,ui,REL-01
+WI-0081,PRJ-LF01,Story,EPIC-03-F3,EPIC-03,Document authenticity checks - configure UI flow,P2-High,2,High,Removed,2025-09-19,SPR-03,EMP-108,COMP-DOCS,"integration,regulatory",REL-01
+WI-0082,PRJ-LF01,Spike,EPIC-03-F4,EPIC-03,Document checklist by loan type - implement UI flow,P2-High,8,High,Done,2025-09-04,SPR-02,EMP-105,COMP-DOCS,"regulatory,customer-facing,integration",REL-01
+WI-0083,PRJ-LF01,Story,EPIC-03-F4,EPIC-03,Document checklist by loan type - validate edge case,P2-High,2,Low,Removed,2025-09-20,SPR-03,EMP-104,COMP-DOCS,"ui,regulatory,performance",REL-01
+WI-0084,PRJ-LF01,Bug,EPIC-03-F4,EPIC-03,Document checklist by loan type - configure error handling,P1-Critical,,High,Removed,2025-09-20,SPR-04,EMP-104,COMP-DOCS,"compliance,security",REL-01
+WI-0085,PRJ-LF01,Story,EPIC-03-F4,EPIC-03,Document checklist by loan type - validate retry logic,P2-High,13,Medium,Removed,2025-09-02,SPR-01,EMP-105,COMP-DOCS,"compliance,regulatory",REL-01
+WI-0086,PRJ-LF01,Bug,EPIC-03-F4,EPIC-03,Document checklist by loan type - configure error handling,P2-High,,Low,Done,2025-09-02,SPR-02,EMP-108,COMP-DOCS,"regulatory,integration",REL-01
+WI-0087,PRJ-LF01,Story,EPIC-03-F5,EPIC-03,Document re-upload workflow - configure happy path,P3-Medium,1,High,Done,2025-09-05,SPR-04,EMP-104,COMP-DOCS,"tech-debt,compliance",REL-01
+WI-0088,PRJ-LF01,Task,EPIC-03-F5,EPIC-03,Document re-upload workflow - integrate happy path,P2-High,,Low,Done,2025-09-17,SPR-03,EMP-106,COMP-DOCS,"security,performance,api",REL-01
+WI-0089,PRJ-LF01,Story,EPIC-03-F5,EPIC-03,Document re-upload workflow - implement retry logic,P3-Medium,1,Medium,In Progress,2025-09-07,SPR-01,EMP-106,COMP-DOCS,"performance,integration",REL-01
+WI-0090,PRJ-LF01,Task,EPIC-03-F5,EPIC-03,Document re-upload workflow - test edge case,P3-Medium,,High,Done,2025-09-05,SPR-02,EMP-105,COMP-DOCS,"tech-debt,security,api",REL-01
+WI-0091,PRJ-LF01,Story,EPIC-03-F5,EPIC-03,Document re-upload workflow - validate error handling,P2-High,13,Low,Done,2025-09-07,SPR-01,EMP-105,COMP-DOCS,ui,REL-01
+WI-0092,PRJ-LF01,Story,EPIC-04-F1,EPIC-04,CIBIL bureau pull integration - handle edge case for UI flow,P1-Critical,2,High,Removed,2025-11-01,SPR-06,EMP-104,COMP-BUREAU,"ui,data-migration",REL-02
+WI-0093,PRJ-LF01,Story,EPIC-04-F1,EPIC-04,CIBIL bureau pull integration - test error handling,P3-Medium,8,Low,Done,2025-09-02,SPR-04,EMP-106,COMP-BUREAU,performance,REL-02
+WI-0094,PRJ-LF01,Story,EPIC-04-F1,EPIC-04,CIBIL bureau pull integration - test edge case,P2-High,5,High,Done,2025-10-16,SPR-07,EMP-106,COMP-BUREAU,tech-debt,REL-02
+WI-0095,PRJ-LF01,Story,EPIC-04-F1,EPIC-04,CIBIL bureau pull integration - configure edge case,P4-Low,3,Low,Done,2025-10-05,SPR-05,EMP-106,COMP-BUREAU,"tech-debt,compliance,ui",REL-02
+WI-0096,PRJ-LF01,Tech Debt,EPIC-04-F1,EPIC-04,CIBIL bureau pull integration - validate retry logic,P4-Low,1,High,Done,2025-09-15,SPR-03,EMP-108,COMP-BUREAU,"tech-debt,compliance",REL-02
+WI-0097,PRJ-LF01,Story,EPIC-04-F2,EPIC-04,Experian bureau pull integration - handle edge case for UI flow,P4-Low,3,Medium,To Do,2025-10-15,SPR-07,EMP-105,COMP-BUREAU,"performance,regulatory,compliance",REL-02
+WI-0098,PRJ-LF01,Bug,EPIC-04-F2,EPIC-04,Experian bureau pull integration - handle edge case for edge case,P2-High,,High,Done,2025-12-10,SPR-08,EMP-108,COMP-BUREAU,"regulatory,tech-debt",REL-02
+WI-0099,PRJ-LF01,Task,EPIC-04-F2,EPIC-04,Experian bureau pull integration - validate UI flow,P2-High,,High,Done,2025-09-30,SPR-05,EMP-107,COMP-BUREAU,ui,REL-02
+WI-0100,PRJ-LF01,Story,EPIC-04-F2,EPIC-04,Experian bureau pull integration - configure API contract,P3-Medium,8,Low,Done,2025-09-15,SPR-03,EMP-106,COMP-BUREAU,"compliance,customer-facing,integration",REL-02
+WI-0101,PRJ-LF01,Bug,EPIC-04-F2,EPIC-04,Experian bureau pull integration - configure happy path,P2-High,,Low,Done,2025-10-15,SPR-06,EMP-111,COMP-BUREAU,"integration,data-migration",REL-02
+WI-0102,PRJ-LF01,Story,EPIC-04-F3,EPIC-04,Bureau score caching & retry logic - configure error handling,P4-Low,3,Medium,Done,2025-10-13,SPR-05,EMP-106,COMP-BUREAU,integration,REL-02
+WI-0103,PRJ-LF01,Story,EPIC-04-F3,EPIC-04,Bureau score caching & retry logic - handle edge case for retry logic,P3-Medium,8,High,Done,2025-09-03,SPR-03,EMP-107,COMP-BUREAU,regulatory,REL-02
+WI-0104,PRJ-LF01,Story,EPIC-04-F3,EPIC-04,Bureau score caching & retry logic - integrate edge case,P3-Medium,8,High,Done,2025-11-17,SPR-08,EMP-108,COMP-BUREAU,security,REL-02
+WI-0105,PRJ-LF01,Story,EPIC-04-F3,EPIC-04,Bureau score caching & retry logic - implement retry logic,P3-Medium,3,High,To Do,2025-11-19,SPR-07,EMP-106,COMP-BUREAU,"customer-facing,regulatory",REL-02
+WI-0106,PRJ-LF01,Spike,EPIC-04-F3,EPIC-04,Bureau score caching & retry logic - test retry logic,P1-Critical,5,Low,Done,2025-10-16,SPR-06,EMP-105,COMP-BUREAU,"customer-facing,tech-debt,integration",REL-02
+WI-0107,PRJ-LF01,Story,EPIC-04-F4,EPIC-04,Bureau data reconciliation - validate happy path,P2-High,8,Low,Done,2025-09-03,SPR-04,EMP-105,COMP-BUREAU,integration,REL-02
+WI-0108,PRJ-LF01,Story,EPIC-04-F4,EPIC-04,Bureau data reconciliation - validate happy path,P4-Low,3,Low,Removed,2025-09-16,SPR-04,EMP-106,COMP-BUREAU,security,REL-02
+WI-0109,PRJ-LF01,Story,EPIC-04-F4,EPIC-04,Bureau data reconciliation - test edge case,P3-Medium,8,Medium,Done,2025-10-13,SPR-07,EMP-105,COMP-BUREAU,"tech-debt,integration,api",REL-02
+WI-0110,PRJ-LF01,Bug,EPIC-04-F4,EPIC-04,Bureau data reconciliation - implement happy path,P3-Medium,,Medium,Done,2025-10-27,SPR-06,EMP-109,COMP-BUREAU,"tech-debt,ui",REL-02
+WI-0111,PRJ-LF01,Bug,EPIC-04-F4,EPIC-04,Bureau data reconciliation - configure happy path,P1-Critical,,Medium,In Progress,2025-10-19,SPR-06,EMP-107,COMP-BUREAU,"security,compliance",REL-02
+WI-0112,PRJ-LF01,Story,EPIC-05-F1,EPIC-05,Credit scoring rules engine - validate happy path,P4-Low,1,Medium,Done,2025-11-17,SPR-08,EMP-107,COMP-UNDERWRITE,"api,compliance,regulatory",REL-02
+WI-0113,PRJ-LF01,Bug,EPIC-05-F1,EPIC-05,Credit scoring rules engine - implement UI flow,P3-Medium,,High,Done,2025-10-04,SPR-06,EMP-108,COMP-UNDERWRITE,customer-facing,REL-02
+WI-0114,PRJ-LF01,Tech Debt,EPIC-05-F1,EPIC-05,Credit scoring rules engine - validate API contract,P3-Medium,5,High,Removed,2025-10-18,SPR-06,EMP-106,COMP-UNDERWRITE,security,REL-02
+WI-0115,PRJ-LF01,Story,EPIC-05-F1,EPIC-05,Credit scoring rules engine - integrate edge case,P4-Low,3,Medium,Done,2025-09-17,SPR-05,EMP-105,COMP-UNDERWRITE,performance,REL-02
+WI-0116,PRJ-LF01,Story,EPIC-05-F1,EPIC-05,Credit scoring rules engine - integrate UI flow,P2-High,3,Medium,Done,2025-11-01,SPR-06,EMP-108,COMP-UNDERWRITE,tech-debt,REL-02
+WI-0117,PRJ-LF01,Story,EPIC-05-F1,EPIC-05,Credit scoring rules engine - configure error handling,P3-Medium,5,Medium,Done,2025-09-18,SPR-04,EMP-104,COMP-UNDERWRITE,api,REL-02
+WI-0118,PRJ-LF01,Story,EPIC-05-F2,EPIC-05,Underwriting decision matrix - integrate API contract,P4-Low,8,High,Done,2025-09-30,SPR-05,EMP-105,COMP-UNDERWRITE,"api,integration",REL-02
+WI-0119,PRJ-LF01,Bug,EPIC-05-F2,EPIC-05,Underwriting decision matrix - handle edge case for UI flow,P2-High,,Medium,Done,2025-09-17,SPR-05,EMP-106,COMP-UNDERWRITE,ui,REL-02
+WI-0120,PRJ-LF01,Story,EPIC-05-F2,EPIC-05,Underwriting decision matrix - integrate edge case,P2-High,1,Low,Done,2025-11-19,SPR-07,EMP-106,COMP-UNDERWRITE,"security,regulatory,api",REL-02
+WI-0121,PRJ-LF01,Story,EPIC-05-F2,EPIC-05,Underwriting decision matrix - handle edge case for happy path,P2-High,8,High,Done,2025-10-18,SPR-05,EMP-108,COMP-UNDERWRITE,"regulatory,data-migration,api",REL-02
+WI-0122,PRJ-LF01,Story,EPIC-05-F2,EPIC-05,Underwriting decision matrix - handle edge case for UI flow,P2-High,5,Low,Done,2025-10-04,SPR-05,EMP-108,COMP-UNDERWRITE,"data-migration,customer-facing",REL-02
+WI-0123,PRJ-LF01,Story,EPIC-05-F2,EPIC-05,Underwriting decision matrix - implement error handling,P3-Medium,8,Medium,Done,2025-10-18,SPR-07,EMP-106,COMP-UNDERWRITE,compliance,REL-02
+WI-0124,PRJ-LF01,Bug,EPIC-05-F3,EPIC-05,Risk-based pricing engine - handle edge case for happy path,P1-Critical,,Low,Done,2025-11-01,SPR-08,EMP-110,COMP-UNDERWRITE,"data-migration,ui",REL-02
+WI-0125,PRJ-LF01,Story,EPIC-05-F3,EPIC-05,Risk-based pricing engine - implement happy path,P1-Critical,8,High,Done,2025-11-01,SPR-07,EMP-108,COMP-UNDERWRITE,"customer-facing,tech-debt",REL-02
+WI-0126,PRJ-LF01,Story,EPIC-05-F3,EPIC-05,Risk-based pricing engine - test error handling,P2-High,1,High,Done,2025-09-15,SPR-03,EMP-104,COMP-UNDERWRITE,"data-migration,api,integration",REL-02
+WI-0127,PRJ-LF01,Task,EPIC-05-F3,EPIC-05,Risk-based pricing engine - handle edge case for API contract,P1-Critical,,Low,Done,2025-10-04,SPR-04,EMP-108,COMP-UNDERWRITE,"api,regulatory",REL-02
+WI-0128,PRJ-LF01,Story,EPIC-05-F3,EPIC-05,Risk-based pricing engine - test retry logic,P2-High,8,High,Done,2025-10-27,SPR-06,EMP-105,COMP-UNDERWRITE,"tech-debt,regulatory",REL-02
+WI-0129,PRJ-LF01,Story,EPIC-05-F3,EPIC-05,Risk-based pricing engine - handle edge case for API contract,P3-Medium,5,Medium,Done,2025-11-23,SPR-08,EMP-106,COMP-UNDERWRITE,"api,performance,data-migration",REL-02
+WI-0130,PRJ-LF01,Bug,EPIC-05-F4,EPIC-05,Manual underwriting override workflow - implement error handling,P2-High,,High,To Do,2025-10-01,SPR-04,EMP-107,COMP-UNDERWRITE,"tech-debt,customer-facing,security",REL-02
+WI-0131,PRJ-LF01,Story,EPIC-05-F4,EPIC-05,Manual underwriting override workflow - configure API contract,P4-Low,5,Low,Done,2025-10-14,SPR-06,EMP-106,COMP-UNDERWRITE,"ui,data-migration,regulatory",REL-02
+WI-0132,PRJ-LF01,Task,EPIC-05-F4,EPIC-05,Manual underwriting override workflow - handle edge case for error handling,P2-High,,Low,Done,2025-10-03,SPR-06,EMP-107,COMP-UNDERWRITE,data-migration,REL-02
+WI-0133,PRJ-LF01,Task,EPIC-05-F4,EPIC-05,Manual underwriting override workflow - implement UI flow,P4-Low,,Medium,Done,2025-09-02,SPR-04,EMP-104,COMP-UNDERWRITE,regulatory,REL-02
+WI-0134,PRJ-LF01,Story,EPIC-05-F4,EPIC-05,Manual underwriting override workflow - test happy path,P1-Critical,1,Low,Done,2025-10-05,SPR-04,EMP-107,COMP-UNDERWRITE,"tech-debt,api",REL-02
+WI-0135,PRJ-LF01,Task,EPIC-05-F4,EPIC-05,Manual underwriting override workflow - validate error handling,P1-Critical,,High,Done,2025-09-07,SPR-03,EMP-106,COMP-UNDERWRITE,"compliance,performance,ui",REL-02
+WI-0136,PRJ-LF01,Story,EPIC-05-F5,EPIC-05,Fraud check integration - handle edge case for retry logic,P2-High,3,Medium,Done,2025-09-06,SPR-03,EMP-105,COMP-UNDERWRITE,"performance,regulatory",REL-02
+WI-0137,PRJ-LF01,Bug,EPIC-05-F5,EPIC-05,Fraud check integration - integrate UI flow,P3-Medium,,Medium,Done,2025-09-17,SPR-05,EMP-111,COMP-UNDERWRITE,"regulatory,integration,data-migration",REL-02
+WI-0138,PRJ-LF01,Story,EPIC-05-F5,EPIC-05,Fraud check integration - implement UI flow,P3-Medium,5,Low,Done,2025-09-02,SPR-03,EMP-108,COMP-UNDERWRITE,data-migration,REL-02
+WI-0139,PRJ-LF01,Task,EPIC-05-F5,EPIC-05,Fraud check integration - validate edge case,P3-Medium,,High,Done,2025-09-07,SPR-04,EMP-104,COMP-UNDERWRITE,security,REL-02
+WI-0140,PRJ-LF01,Story,EPIC-05-F5,EPIC-05,Fraud check integration - integrate edge case,P4-Low,3,Low,Removed,2025-10-15,SPR-06,EMP-105,COMP-UNDERWRITE,"data-migration,customer-facing",REL-02
+WI-0141,PRJ-LF01,Story,EPIC-05-F5,EPIC-05,Fraud check integration - implement API contract,P3-Medium,3,Medium,Done,2025-10-01,SPR-04,EMP-106,COMP-UNDERWRITE,"api,compliance,security",REL-02
+WI-0142,PRJ-LF01,Story,EPIC-06-F1,EPIC-06,Loan offer generation - test happy path,P2-High,2,Medium,Done,2025-10-31,SPR-06,EMP-105,COMP-OFFER,"integration,api",REL-02
+WI-0143,PRJ-LF01,Story,EPIC-06-F1,EPIC-06,Loan offer generation - validate UI flow,P3-Medium,3,Low,To Do,2025-10-19,SPR-06,EMP-104,COMP-OFFER,"regulatory,security,api",REL-02
+WI-0144,PRJ-LF01,Story,EPIC-06-F1,EPIC-06,Loan offer generation - validate retry logic,P2-High,13,Medium,Done,2025-10-14,SPR-06,EMP-105,COMP-OFFER,"tech-debt,customer-facing,security",REL-02
+WI-0145,PRJ-LF01,Story,EPIC-06-F1,EPIC-06,Loan offer generation - handle edge case for edge case,P3-Medium,3,Low,Done,2025-12-08,SPR-08,EMP-104,COMP-OFFER,customer-facing,REL-02
+WI-0146,PRJ-LF01,Spike,EPIC-06-F1,EPIC-06,Loan offer generation - handle edge case for error handling,P2-High,5,High,Done,2025-12-12,SPR-08,EMP-107,COMP-OFFER,"compliance,customer-facing",REL-02
+WI-0147,PRJ-LF01,Spike,EPIC-06-F2,EPIC-06,Offer negotiation/counter-offer - validate edge case,P3-Medium,3,Medium,Done,2025-09-07,SPR-03,EMP-107,COMP-OFFER,"tech-debt,compliance",REL-02
+WI-0148,PRJ-LF01,Bug,EPIC-06-F2,EPIC-06,Offer negotiation/counter-offer - configure retry logic,P1-Critical,,Medium,Done,2025-09-04,SPR-03,EMP-111,COMP-OFFER,"tech-debt,api",REL-02
+WI-0149,PRJ-LF01,Tech Debt,EPIC-06-F2,EPIC-06,Offer negotiation/counter-offer - handle edge case for UI flow,P3-Medium,8,High,Done,2025-10-14,SPR-05,EMP-108,COMP-OFFER,"tech-debt,integration,api",REL-02
+WI-0150,PRJ-LF01,Task,EPIC-06-F2,EPIC-06,Offer negotiation/counter-offer - test happy path,P3-Medium,,Medium,Done,2025-11-20,SPR-08,EMP-104,COMP-OFFER,"compliance,integration",REL-02
+WI-0151,PRJ-LF01,Story,EPIC-06-F2,EPIC-06,Offer negotiation/counter-offer - configure retry logic,P3-Medium,3,Low,Done,2025-10-18,SPR-06,EMP-105,COMP-OFFER,"api,customer-facing",REL-02
+WI-0152,PRJ-LF01,Task,EPIC-06-F3,EPIC-06,E-sign integration (DocuSign) - configure happy path,P1-Critical,,Low,Done,2025-10-15,SPR-05,EMP-105,COMP-OFFER,customer-facing,REL-02
+WI-0153,PRJ-LF01,Bug,EPIC-06-F3,EPIC-06,E-sign integration (DocuSign) - integrate retry logic,P3-Medium,,Low,Done,2025-09-05,SPR-04,EMP-105,COMP-OFFER,"api,regulatory",REL-02
+WI-0154,PRJ-LF01,Bug,EPIC-06-F3,EPIC-06,E-sign integration (DocuSign) - test retry logic,P2-High,,Low,Done,2025-09-15,SPR-05,EMP-104,COMP-OFFER,integration,REL-02
+WI-0155,PRJ-LF01,Story,EPIC-06-F3,EPIC-06,E-sign integration (DocuSign) - handle edge case for edge case,P2-High,5,High,Done,2025-09-20,SPR-03,EMP-104,COMP-OFFER,compliance,REL-02
+WI-0156,PRJ-LF01,Story,EPIC-06-F3,EPIC-06,E-sign integration (DocuSign) - implement error handling,P2-High,5,Medium,Done,2025-10-28,SPR-06,EMP-108,COMP-OFFER,"tech-debt,integration,ui",REL-02
+WI-0157,PRJ-LF01,Story,EPIC-06-F4,EPIC-06,Offer expiry handling - test error handling,P3-Medium,2,Low,In Progress,2025-10-02,SPR-04,EMP-106,COMP-OFFER,"tech-debt,customer-facing,security",REL-02
+WI-0158,PRJ-LF01,Bug,EPIC-06-F4,EPIC-06,Offer expiry handling - integrate API contract,P2-High,,Medium,Removed,2025-10-02,SPR-06,EMP-104,COMP-OFFER,"tech-debt,performance",REL-02
+WI-0159,PRJ-LF01,Bug,EPIC-06-F4,EPIC-06,Offer expiry handling - test error handling,P3-Medium,,Low,Removed,2025-12-08,SPR-08,EMP-109,COMP-OFFER,"security,tech-debt",REL-02
+WI-0160,PRJ-LF01,Bug,EPIC-06-F4,EPIC-06,Offer expiry handling - integrate API contract,P1-Critical,,Medium,Done,2025-10-02,SPR-05,EMP-104,COMP-OFFER,performance,REL-02
+WI-0161,PRJ-LF01,Task,EPIC-06-F4,EPIC-06,Offer expiry handling - handle edge case for error handling,P3-Medium,,Medium,In Progress,2025-09-16,SPR-03,EMP-105,COMP-OFFER,"data-migration,regulatory,api",REL-02
+WI-0162,PRJ-LF01,Spike,EPIC-07-F1,EPIC-07,Core banking disbursement API - implement UI flow,P2-High,5,High,Done,2025-10-29,SPR-08,EMP-106,COMP-DISBURSE,ui,REL-02
+WI-0163,PRJ-LF01,Story,EPIC-07-F1,EPIC-07,Core banking disbursement API - integrate error handling,P3-Medium,3,Low,To Do,2025-09-29,SPR-04,EMP-106,COMP-DISBURSE,"compliance,api,performance",REL-02
+WI-0164,PRJ-LF01,Story,EPIC-07-F1,EPIC-07,Core banking disbursement API - test retry logic,P3-Medium,3,High,Done,2025-11-02,SPR-08,EMP-104,COMP-DISBURSE,"compliance,performance,integration",REL-02
+WI-0165,PRJ-LF01,Story,EPIC-07-F1,EPIC-07,Core banking disbursement API - implement retry logic,P3-Medium,8,High,Done,2025-09-04,SPR-04,EMP-107,COMP-DISBURSE,"ui,tech-debt,data-migration",REL-02
+WI-0166,PRJ-LF01,Story,EPIC-07-F2,EPIC-07,Disbursement approval workflow - handle edge case for retry logic,P3-Medium,1,Medium,Done,2025-11-19,SPR-07,EMP-107,COMP-DISBURSE,"performance,ui,security",REL-02
+WI-0167,PRJ-LF01,Story,EPIC-07-F2,EPIC-07,Disbursement approval workflow - handle edge case for API contract,P3-Medium,2,High,Done,2025-12-13,SPR-08,EMP-108,COMP-DISBURSE,"regulatory,security,compliance",REL-02
+WI-0168,PRJ-LF01,Story,EPIC-07-F2,EPIC-07,Disbursement approval workflow - test retry logic,P3-Medium,3,Medium,Done,2025-10-31,SPR-06,EMP-106,COMP-DISBURSE,security,REL-02
+WI-0169,PRJ-LF01,Story,EPIC-07-F2,EPIC-07,Disbursement approval workflow - validate edge case,P2-High,13,Medium,Done,2025-10-16,SPR-07,EMP-105,COMP-DISBURSE,"api,regulatory",REL-02
+WI-0170,PRJ-LF01,Task,EPIC-07-F3,EPIC-07,NACH/e-mandate setup - configure edge case,P3-Medium,,Medium,In Progress,2025-09-29,SPR-05,EMP-104,COMP-DISBURSE,"security,tech-debt,ui",REL-02
+WI-0171,PRJ-LF01,Bug,EPIC-07-F3,EPIC-07,NACH/e-mandate setup - handle edge case for error handling,P3-Medium,,Low,Done,2025-09-29,SPR-05,EMP-104,COMP-DISBURSE,regulatory,REL-02
+WI-0172,PRJ-LF01,Story,EPIC-07-F3,EPIC-07,NACH/e-mandate setup - implement retry logic,P2-High,8,High,Done,2025-10-19,SPR-07,EMP-104,COMP-DISBURSE,tech-debt,REL-02
+WI-0173,PRJ-LF01,Task,EPIC-07-F3,EPIC-07,NACH/e-mandate setup - integrate UI flow,P2-High,,High,In Progress,2025-11-01,SPR-06,EMP-108,COMP-DISBURSE,"data-migration,compliance,tech-debt",REL-02
+WI-0174,PRJ-LF01,Story,EPIC-07-F4,EPIC-07,Disbursement failure handling & retries - validate happy path,P3-Medium,8,High,Done,2025-12-11,SPR-08,EMP-106,COMP-DISBURSE,"compliance,regulatory",REL-02
+WI-0175,PRJ-LF01,Story,EPIC-07-F4,EPIC-07,Disbursement failure handling & retries - handle edge case for edge case,P2-High,5,High,Done,2025-09-15,SPR-04,EMP-107,COMP-DISBURSE,"regulatory,integration",REL-02
+WI-0176,PRJ-LF01,Story,EPIC-07-F4,EPIC-07,Disbursement failure handling & retries - integrate happy path,P3-Medium,1,Medium,Done,2025-11-02,SPR-07,EMP-108,COMP-DISBURSE,"integration,ui,compliance",REL-02
+WI-0177,PRJ-LF01,Story,EPIC-07-F4,EPIC-07,Disbursement failure handling & retries - configure UI flow,P1-Critical,3,Low,Done,2025-10-04,SPR-06,EMP-107,COMP-DISBURSE,"tech-debt,customer-facing",REL-02
+WI-0178,PRJ-LF01,Story,EPIC-08-F1,EPIC-08,Delinquency bucket classification - implement error handling,P4-Low,2,High,Removed,2025-10-31,SPR-07,EMP-106,COMP-COLLECTIONS,"regulatory,performance",REL-03
+WI-0179,PRJ-LF01,Bug,EPIC-08-F1,EPIC-08,Delinquency bucket classification - validate happy path,P2-High,,Low,Done,2025-12-11,SPR-08,EMP-104,COMP-COLLECTIONS,"customer-facing,compliance,performance",REL-03
+WI-0180,PRJ-LF01,Bug,EPIC-08-F1,EPIC-08,Delinquency bucket classification - handle edge case for happy path,P3-Medium,,High,Done,2026-03-06,SPR-12,EMP-111,COMP-COLLECTIONS,regulatory,REL-03
+WI-0181,PRJ-LF01,Task,EPIC-08-F2,EPIC-08,Collections agent workqueue - handle edge case for API contract,P3-Medium,,Medium,Done,2026-02-13,SPR-12,EMP-108,COMP-COLLECTIONS,"regulatory,security,api",REL-03
+WI-0182,PRJ-LF01,Spike,EPIC-08-F2,EPIC-08,Collections agent workqueue - validate error handling,P4-Low,8,High,Done,2026-02-12,SPR-12,EMP-106,COMP-COLLECTIONS,"customer-facing,integration",REL-03
+WI-0183,PRJ-LF01,Story,EPIC-08-F2,EPIC-08,Collections agent workqueue - integrate edge case,P2-High,5,High,In Progress,2025-12-13,SPR-10,EMP-104,COMP-COLLECTIONS,"data-migration,security,regulatory",REL-03
+WI-0184,PRJ-LF01,Task,EPIC-08-F3,EPIC-08,Repayment reminder engine - validate retry logic,P2-High,,Medium,Done,2026-02-12,SPR-11,EMP-107,COMP-COLLECTIONS,"tech-debt,ui,performance",REL-03
+WI-0185,PRJ-LF01,Bug,EPIC-08-F3,EPIC-08,Repayment reminder engine - validate UI flow,P4-Low,,High,Done,2025-11-21,SPR-09,EMP-106,COMP-COLLECTIONS,"customer-facing,data-migration",REL-03
+WI-0186,PRJ-LF01,Story,EPIC-08-F3,EPIC-08,Repayment reminder engine - implement UI flow,P3-Medium,8,Medium,Done,2026-02-15,SPR-11,EMP-105,COMP-COLLECTIONS,tech-debt,REL-03
+WI-0187,PRJ-LF01,Story,EPIC-08-F4,EPIC-08,Settlement & restructuring workflow - validate edge case,P3-Medium,8,High,Done,2025-11-22,SPR-07,EMP-104,COMP-COLLECTIONS,"ui,api",REL-03
+WI-0188,PRJ-LF01,Story,EPIC-08-F4,EPIC-08,Settlement & restructuring workflow - integrate UI flow,P4-Low,2,Low,Done,2025-11-19,SPR-09,EMP-104,COMP-COLLECTIONS,"ui,api",REL-03
+WI-0189,PRJ-LF01,Story,EPIC-08-F4,EPIC-08,Settlement & restructuring workflow - validate API contract,P2-High,3,Low,Done,2025-11-01,SPR-08,EMP-105,COMP-COLLECTIONS,"security,integration,customer-facing",REL-03
+WI-0190,PRJ-LF01,Story,EPIC-09-F1,EPIC-09,RBI regulatory report generation - handle edge case for API contract,P3-Medium,5,High,To Do,2026-01-02,SPR-10,EMP-105,COMP-COMPLIANCE,security,REL-03
+WI-0191,PRJ-LF01,Story,EPIC-09-F1,EPIC-09,RBI regulatory report generation - implement happy path,P1-Critical,5,Low,Done,2025-11-20,SPR-09,EMP-105,COMP-COMPLIANCE,"data-migration,tech-debt",REL-03
+WI-0192,PRJ-LF01,Story,EPIC-09-F1,EPIC-09,RBI regulatory report generation - configure UI flow,P3-Medium,8,High,Done,2025-12-11,SPR-09,EMP-108,COMP-COMPLIANCE,"regulatory,security",REL-03
+WI-0193,PRJ-LF01,Story,EPIC-09-F1,EPIC-09,RBI regulatory report generation - implement happy path,P3-Medium,8,Low,Done,2025-11-01,SPR-08,EMP-104,COMP-COMPLIANCE,"ui,compliance",REL-03
+WI-0194,PRJ-LF01,Task,EPIC-09-F2,EPIC-09,AML/sanctions screening - test happy path,P2-High,,Low,To Do,2026-03-04,SPR-12,EMP-106,COMP-COMPLIANCE,compliance,REL-03
+WI-0195,PRJ-LF01,Spike,EPIC-09-F2,EPIC-09,AML/sanctions screening - configure error handling,P2-High,13,High,Done,2026-02-13,SPR-12,EMP-106,COMP-COMPLIANCE,"tech-debt,customer-facing,regulatory",REL-03
+WI-0196,PRJ-LF01,Spike,EPIC-09-F2,EPIC-09,AML/sanctions screening - implement happy path,P2-High,1,Low,To Do,2025-11-17,SPR-09,EMP-107,COMP-COMPLIANCE,"ui,regulatory,compliance",REL-03
+WI-0197,PRJ-LF01,Story,EPIC-09-F2,EPIC-09,AML/sanctions screening - handle edge case for UI flow,P3-Medium,3,Low,Done,2025-11-18,SPR-07,EMP-106,COMP-COMPLIANCE,ui,REL-03
+WI-0198,PRJ-LF01,Story,EPIC-09-F3,EPIC-09,Suspicious transaction reporting - configure retry logic,P2-High,8,High,Done,2025-11-22,SPR-09,EMP-108,COMP-COMPLIANCE,regulatory,REL-03
+WI-0199,PRJ-LF01,Story,EPIC-09-F3,EPIC-09,Suspicious transaction reporting - validate happy path,P4-Low,1,Medium,Done,2025-11-22,SPR-08,EMP-108,COMP-COMPLIANCE,"customer-facing,ui,compliance",REL-03
+WI-0200,PRJ-LF01,Task,EPIC-09-F3,EPIC-09,Suspicious transaction reporting - configure edge case,P2-High,,High,Done,2026-01-20,SPR-10,EMP-108,COMP-COMPLIANCE,"compliance,security",REL-03
+WI-0201,PRJ-LF01,Story,EPIC-09-F3,EPIC-09,Suspicious transaction reporting - configure UI flow,P4-Low,1,Medium,Done,2025-10-31,SPR-08,EMP-105,COMP-COMPLIANCE,performance,REL-03
+WI-0202,PRJ-LF01,Story,EPIC-09-F4,EPIC-09,Audit trail & data retention - integrate edge case,P2-High,3,High,Done,2025-11-21,SPR-08,EMP-108,COMP-COMPLIANCE,"ui,compliance",REL-03
+WI-0203,PRJ-LF01,Story,EPIC-09-F4,EPIC-09,Audit trail & data retention - integrate happy path,P3-Medium,2,Low,Done,2025-12-11,SPR-10,EMP-108,COMP-COMPLIANCE,api,REL-03
+WI-0204,PRJ-LF01,Story,EPIC-09-F4,EPIC-09,Audit trail & data retention - validate edge case,P2-High,2,Medium,Done,2025-12-12,SPR-09,EMP-106,COMP-COMPLIANCE,tech-debt,REL-03
+WI-0205,PRJ-LF01,Story,EPIC-09-F4,EPIC-09,Audit trail & data retention - implement API contract,P4-Low,8,High,To Do,2026-01-02,SPR-09,EMP-105,COMP-COMPLIANCE,"regulatory,ui,security",REL-03
+WI-0206,PRJ-LF01,Story,EPIC-10-F1,EPIC-10,SMS/email notification service - configure happy path,P4-Low,5,High,Done,2026-01-22,SPR-11,EMP-108,COMP-NOTIFY,"data-migration,customer-facing",REL-03
+WI-0207,PRJ-LF01,Story,EPIC-10-F1,EPIC-10,SMS/email notification service - test error handling,P2-High,13,High,Done,2025-11-17,SPR-08,EMP-106,COMP-NOTIFY,data-migration,REL-03
+WI-0208,PRJ-LF01,Bug,EPIC-10-F1,EPIC-10,SMS/email notification service - integrate API contract,P3-Medium,,High,Done,2025-12-30,SPR-09,EMP-107,COMP-NOTIFY,"performance,tech-debt,regulatory",REL-03
+WI-0209,PRJ-LF01,Story,EPIC-10-F1,EPIC-10,SMS/email notification service - test happy path,P3-Medium,13,Medium,Done,2026-03-06,SPR-12,EMP-104,COMP-NOTIFY,"performance,ui",REL-03
+WI-0210,PRJ-LF01,Story,EPIC-10-F2,EPIC-10,In-app notification center - test edge case,P2-High,8,Low,Done,2025-12-08,SPR-10,EMP-106,COMP-NOTIFY,"regulatory,customer-facing",REL-03
+WI-0211,PRJ-LF01,Bug,EPIC-10-F2,EPIC-10,In-app notification center - configure UI flow,P1-Critical,,Medium,Done,2026-02-15,SPR-11,EMP-108,COMP-NOTIFY,"tech-debt,security,integration",REL-03
+WI-0212,PRJ-LF01,Story,EPIC-10-F2,EPIC-10,In-app notification center - test retry logic,P2-High,5,High,To Do,2025-11-01,SPR-07,EMP-107,COMP-NOTIFY,"api,customer-facing,regulatory",REL-03
+WI-0213,PRJ-LF01,Story,EPIC-10-F2,EPIC-10,In-app notification center - validate happy path,P2-High,3,Low,Done,2025-11-18,SPR-07,EMP-108,COMP-NOTIFY,regulatory,REL-03
+WI-0214,PRJ-LF01,Story,EPIC-10-F3,EPIC-10,Customer statement generation - integrate API contract,P3-Medium,3,Low,Done,2026-01-24,SPR-12,EMP-106,COMP-NOTIFY,ui,REL-03
+WI-0215,PRJ-LF01,Story,EPIC-10-F3,EPIC-10,Customer statement generation - implement retry logic,P3-Medium,3,Low,Done,2025-11-01,SPR-07,EMP-106,COMP-NOTIFY,"compliance,data-migration",REL-03
+WI-0216,PRJ-LF01,Story,EPIC-10-F3,EPIC-10,Customer statement generation - validate error handling,P3-Medium,13,Medium,Done,2025-11-18,SPR-08,EMP-108,COMP-NOTIFY,"integration,customer-facing,regulatory",REL-03
+WI-0217,PRJ-LF01,Task,EPIC-10-F3,EPIC-10,Customer statement generation - integrate UI flow,P1-Critical,,High,Done,2025-12-11,SPR-10,EMP-108,COMP-NOTIFY,"security,integration",REL-03
+WI-0218,PRJ-LF01,Story,EPIC-10-F4,EPIC-10,Consent & preference management - integrate edge case,P3-Medium,8,Low,To Do,2026-01-02,SPR-09,EMP-106,COMP-NOTIFY,security,REL-03
+WI-0219,PRJ-LF01,Story,EPIC-10-F4,EPIC-10,Consent & preference management - configure API contract,P3-Medium,5,Medium,Done,2026-01-24,SPR-12,EMP-105,COMP-NOTIFY,api,REL-03
+WI-0220,PRJ-LF01,Story,EPIC-10-F4,EPIC-10,Consent & preference management - test happy path,P2-High,8,Medium,Done,2026-01-03,SPR-09,EMP-106,COMP-NOTIFY,"ui,regulatory",REL-03
+WI-0221,PRJ-LF01,Task,EPIC-10-F4,EPIC-10,Consent & preference management - integrate edge case,P4-Low,,Low,To Do,2025-10-17,SPR-07,EMP-104,COMP-NOTIFY,"api,regulatory",REL-03
+WI-0222,PRJ-LF01,Story,EPIC-11-F1,EPIC-11,Load & performance testing - implement edge case,P1-Critical,1,Medium,Done,2025-12-29,SPR-11,EMP-108,COMP-PLATFORM,"customer-facing,compliance,regulatory",REL-03
+WI-0223,PRJ-LF01,Story,EPIC-11-F1,EPIC-11,Load & performance testing - integrate UI flow,P4-Low,5,Medium,Done,2026-01-24,SPR-11,EMP-107,COMP-PLATFORM,api,REL-03
+WI-0224,PRJ-LF01,Story,EPIC-11-F1,EPIC-11,Load & performance testing - handle edge case for error handling,P3-Medium,8,Low,Done,2026-01-04,SPR-09,EMP-104,COMP-PLATFORM,"performance,ui,tech-debt",REL-03
+WI-0225,PRJ-LF01,Bug,EPIC-11-F2,EPIC-11,Penetration testing remediation - configure UI flow,P2-High,,Medium,Done,2025-11-18,SPR-08,EMP-106,COMP-PLATFORM,"performance,regulatory",REL-03
+WI-0226,PRJ-LF01,Story,EPIC-11-F2,EPIC-11,Penetration testing remediation - configure UI flow,P2-High,3,Medium,Done,2025-10-31,SPR-08,EMP-105,COMP-PLATFORM,tech-debt,REL-03
+WI-0227,PRJ-LF01,Story,EPIC-11-F2,EPIC-11,Penetration testing remediation - validate edge case,P1-Critical,8,High,Done,2025-11-22,SPR-09,EMP-105,COMP-PLATFORM,api,REL-03
+WI-0228,PRJ-LF01,Story,EPIC-11-F3,EPIC-11,Disaster recovery setup - integrate retry logic,P3-Medium,8,Medium,Done,2026-01-03,SPR-09,EMP-107,COMP-PLATFORM,"compliance,api,tech-debt",REL-03
+WI-0229,PRJ-LF01,Tech Debt,EPIC-11-F3,EPIC-11,Disaster recovery setup - test edge case,P2-High,3,High,Done,2026-01-23,SPR-12,EMP-104,COMP-PLATFORM,"data-migration,performance,compliance",REL-03
+WI-0230,PRJ-LF01,Bug,EPIC-11-F3,EPIC-11,Disaster recovery setup - test API contract,P3-Medium,,Low,Done,2026-03-05,SPR-12,EMP-108,COMP-PLATFORM,integration,REL-03
+WI-0231,PRJ-LF01,Task,EPIC-11-F4,EPIC-11,API rate limiting & throttling - integrate happy path,P3-Medium,,Low,Done,2025-10-16,SPR-07,EMP-105,COMP-PLATFORM,integration,REL-03
+WI-0232,PRJ-LF01,Task,EPIC-11-F4,EPIC-11,API rate limiting & throttling - configure API contract,P3-Medium,,Low,Done,2025-11-18,SPR-09,EMP-104,COMP-PLATFORM,"performance,security",REL-03
+WI-0233,PRJ-LF01,Story,EPIC-11-F4,EPIC-11,API rate limiting & throttling - implement API contract,P3-Medium,8,Medium,Done,2026-02-13,SPR-11,EMP-104,COMP-PLATFORM,"ui,performance",REL-03
+WI-0234,PRJ-LF01,Story,EPIC-11-F5,EPIC-11,Encryption at rest/in transit - configure UI flow,P2-High,3,Medium,Done,2025-12-14,SPR-09,EMP-108,COMP-PLATFORM,"data-migration,tech-debt",REL-03
+WI-0235,PRJ-LF01,Spike,EPIC-11-F5,EPIC-11,Encryption at rest/in transit - implement happy path,P1-Critical,8,Low,To Do,2025-12-09,SPR-08,EMP-108,COMP-PLATFORM,"performance,api",REL-03
+WI-0236,PRJ-LF01,Bug,EPIC-11-F5,EPIC-11,Encryption at rest/in transit - integrate API contract,P3-Medium,,Medium,Done,2026-01-25,SPR-11,EMP-110,COMP-PLATFORM,"security,regulatory",REL-03
+WI-0237,PRJ-LF01,Story,EPIC-12-F1,EPIC-12,CI/CD pipeline setup - implement retry logic,P2-High,2,Medium,Done,2025-09-01,SPR-01,EMP-106,COMP-DEVOPS,"api,customer-facing,tech-debt",REL-01
+WI-0238,PRJ-LF01,Spike,EPIC-12-F1,EPIC-12,CI/CD pipeline setup - integrate UI flow,P2-High,8,Low,Done,2025-09-16,SPR-04,EMP-108,COMP-DEVOPS,"compliance,customer-facing,security",REL-01
+WI-0239,PRJ-LF01,Story,EPIC-12-F1,EPIC-12,CI/CD pipeline setup - implement API contract,P4-Low,5,Low,Done,2025-09-03,SPR-01,EMP-106,COMP-DEVOPS,"api,integration",REL-01
+WI-0240,PRJ-LF01,Bug,EPIC-12-F1,EPIC-12,CI/CD pipeline setup - validate retry logic,P2-High,,Low,Done,2025-09-15,SPR-03,EMP-105,COMP-DEVOPS,"data-migration,compliance,security",REL-01
+WI-0241,PRJ-LF01,Story,EPIC-12-F1,EPIC-12,CI/CD pipeline setup - implement edge case,P3-Medium,8,Low,Done,2025-09-05,SPR-01,EMP-105,COMP-DEVOPS,performance,REL-01
+WI-0242,PRJ-LF01,Story,EPIC-12-F2,EPIC-12,Environment provisioning (dev/QA/UAT) - validate error handling,P3-Medium,1,Low,Done,2025-09-04,SPR-01,EMP-108,COMP-DEVOPS,"performance,api,customer-facing",REL-01
+WI-0243,PRJ-LF01,Story,EPIC-12-F2,EPIC-12,Environment provisioning (dev/QA/UAT) - integrate UI flow,P1-Critical,2,High,Done,2025-09-15,SPR-04,EMP-104,COMP-DEVOPS,customer-facing,REL-01
+WI-0244,PRJ-LF01,Spike,EPIC-12-F2,EPIC-12,Environment provisioning (dev/QA/UAT) - implement API contract,P1-Critical,8,Low,Done,2025-09-02,SPR-04,EMP-106,COMP-DEVOPS,"customer-facing,tech-debt",REL-01
+WI-0245,PRJ-LF01,Story,EPIC-12-F2,EPIC-12,Environment provisioning (dev/QA/UAT) - implement UI flow,P1-Critical,1,High,Done,2025-09-01,SPR-02,EMP-105,COMP-DEVOPS,"data-migration,integration",REL-01
+WI-0246,PRJ-LF01,Story,EPIC-12-F2,EPIC-12,Environment provisioning (dev/QA/UAT) - implement retry logic,P1-Critical,8,High,Done,2025-09-07,SPR-02,EMP-107,COMP-DEVOPS,tech-debt,REL-01
+WI-0247,PRJ-LF01,Story,EPIC-12-F3,EPIC-12,Monitoring & alerting setup - configure edge case,P2-High,5,Medium,Done,2025-09-05,SPR-02,EMP-107,COMP-DEVOPS,"compliance,tech-debt",REL-01
+WI-0248,PRJ-LF01,Bug,EPIC-12-F3,EPIC-12,Monitoring & alerting setup - test retry logic,P1-Critical,,High,Done,2025-09-06,SPR-02,EMP-111,COMP-DEVOPS,customer-facing,REL-01
+WI-0249,PRJ-LF01,Story,EPIC-12-F3,EPIC-12,Monitoring & alerting setup - handle edge case for retry logic,P3-Medium,3,High,Done,2025-09-16,SPR-04,EMP-107,COMP-DEVOPS,"api,integration",REL-01
+WI-0250,PRJ-LF01,Story,EPIC-12-F3,EPIC-12,Monitoring & alerting setup - handle edge case for UI flow,P2-High,2,High,Done,2025-09-06,SPR-01,EMP-107,COMP-DEVOPS,"performance,security",REL-01
+WI-0251,PRJ-LF01,Story,EPIC-12-F3,EPIC-12,Monitoring & alerting setup - handle edge case for error handling,P2-High,5,High,Done,2025-09-07,SPR-01,EMP-105,COMP-DEVOPS,tech-debt,REL-01
+WI-0252,PRJ-LF01,Story,EPIC-12-F4,EPIC-12,API gateway configuration - validate error handling,P2-High,13,High,Done,2025-09-06,SPR-02,EMP-106,COMP-DEVOPS,"integration,data-migration,tech-debt",REL-01
+WI-0253,PRJ-LF01,Story,EPIC-12-F4,EPIC-12,API gateway configuration - configure API contract,P2-High,13,Low,Done,2025-10-05,SPR-04,EMP-104,COMP-DEVOPS,"data-migration,ui",REL-01
+WI-0254,PRJ-LF01,Story,EPIC-12-F4,EPIC-12,API gateway configuration - integrate UI flow,P2-High,13,High,Done,2025-09-01,SPR-03,EMP-104,COMP-DEVOPS,"api,compliance,performance",REL-01
+WI-0255,PRJ-LF01,Bug,EPIC-12-F4,EPIC-12,API gateway configuration - integrate error handling,P2-High,,Medium,Done,2025-10-01,SPR-04,EMP-104,COMP-DEVOPS,"compliance,customer-facing,tech-debt",REL-01
+WI-0256,PRJ-LF01,Story,EPIC-12-F4,EPIC-12,API gateway configuration - handle edge case for UI flow,P3-Medium,2,High,Done,2025-09-06,SPR-01,EMP-104,COMP-DEVOPS,performance,REL-01

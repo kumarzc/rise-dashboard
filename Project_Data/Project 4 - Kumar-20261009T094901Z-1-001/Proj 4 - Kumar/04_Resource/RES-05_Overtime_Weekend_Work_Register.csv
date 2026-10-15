@@ -1,0 +1,81 @@
+resource_id,work_date,extra_hrs,reason,approved_by,comp_off_flag
+EMP-104,2025-09-09,4.0,Weekend deployment support,EMP-100,True
+EMP-105,2025-09-06,2.4,Defect triage/fix,EMP-100,True
+EMP-100,2025-09-27,3.2,Defect triage/fix,EMP-100,False
+EMP-108,2025-09-21,2.5,Defect triage/fix,EMP-100,False
+EMP-101,2025-10-04,1.6,Weekend deployment support,EMP-100,False
+EMP-111,2025-10-08,4.1,Release hardening crunch,EMP-100,True
+EMP-106,2025-10-15,3.9,Release hardening crunch,EMP-100,True
+EMP-113,2025-10-20,3.8,UAT support,EMP-100,True
+EMP-112,2025-10-16,1.9,UAT support,EMP-100,False
+EMP-111,2025-10-26,3.3,Release hardening crunch,EMP-100,False
+EMP-112,2025-10-22,2.2,UAT support,EMP-100,False
+EMP-102,2025-10-24,2.1,Weekend deployment support,EMP-100,False
+EMP-109,2025-11-16,3.0,Defect triage/fix,EMP-100,False
+EMP-114,2025-11-20,3.0,Backfill knowledge transfer,EMP-100,True
+EMP-109,2025-11-22,4.7,Backfill knowledge transfer,EMP-100,True
+EMP-113,2025-11-01,2.5,Weekend deployment support,EMP-100,False
+EMP-109,2025-11-18,3.2,Release hardening crunch,EMP-100,False
+EMP-107,2025-11-15,2.0,Release hardening crunch,EMP-100,True
+EMP-112,2025-12-04,4.1,Defect triage/fix,EMP-100,True
+EMP-102,2025-11-29,3.4,Weekend deployment support,EMP-100,True
+EMP-110,2025-11-28,1.6,Backfill knowledge transfer,EMP-100,False
+EMP-107,2025-11-24,3.6,Release hardening crunch,EMP-100,False
+EMP-114,2025-12-11,3.8,Release hardening crunch,EMP-100,False
+EMP-112,2025-12-08,4.1,Weekend deployment support,EMP-100,False
+EMP-101,2025-12-16,2.3,UAT support,EMP-100,False
+EMP-103,2025-11-24,2.4,Backfill knowledge transfer,EMP-100,False
+EMP-110,2025-12-04,1.9,Release hardening crunch,EMP-100,True
+EMP-106,2025-12-17,2.5,Weekend deployment support,EMP-100,False
+EMP-105,2025-12-10,4.8,Backfill knowledge transfer,EMP-100,False
+EMP-114,2025-12-02,4.6,Defect triage/fix,EMP-100,True
+EMP-114,2025-12-05,4.0,Release hardening crunch,EMP-100,False
+EMP-110,2025-12-14,3.8,Backfill knowledge transfer,EMP-100,False
+EMP-111,2026-01-07,4.0,Backfill knowledge transfer,EMP-100,False
+EMP-110,2025-12-31,3.3,UAT support,EMP-100,True
+EMP-113,2025-12-27,4.1,Release hardening crunch,EMP-100,True
+EMP-104,2026-01-03,3.1,Release hardening crunch,EMP-100,True
+EMP-100,2025-12-23,4.3,Defect triage/fix,EMP-100,False
+EMP-104,2026-01-05,4.1,Backfill knowledge transfer,EMP-100,True
+EMP-114,2025-12-27,4.6,UAT support,EMP-100,False
+EMP-101,2025-12-25,2.8,Release hardening crunch,EMP-100,False
+EMP-111,2026-01-03,4.9,Release hardening crunch,EMP-100,False
+EMP-107,2025-12-30,2.4,Weekend deployment support,EMP-100,True
+EMP-107,2025-12-24,2.2,Defect triage/fix,EMP-100,False
+EMP-106,2025-12-25,4.0,Defect triage/fix,EMP-100,False
+EMP-112,2025-12-20,3.8,UAT support,EMP-100,False
+EMP-100,2025-12-31,4.2,Backfill knowledge transfer,EMP-100,False
+EMP-106,2026-01-31,4.2,Defect triage/fix,EMP-100,False
+EMP-101,2026-01-28,2.5,Defect triage/fix,EMP-100,False
+EMP-112,2026-01-29,2.6,Weekend deployment support,EMP-100,True
+EMP-101,2026-01-17,4.3,Weekend deployment support,EMP-100,False
+EMP-105,2026-01-28,3.6,Backfill knowledge transfer,EMP-100,False
+EMP-102,2026-01-30,4.2,Backfill knowledge transfer,EMP-100,False
+EMP-105,2026-01-26,4.3,Backfill knowledge transfer,EMP-100,False
+EMP-106,2026-01-16,3.6,Release hardening crunch,EMP-100,False
+EMP-110,2026-01-17,4.1,Defect triage/fix,EMP-100,False
+EMP-100,2026-01-31,4.3,UAT support,EMP-100,True
+EMP-104,2026-01-24,4.7,Backfill knowledge transfer,EMP-100,False
+EMP-105,2026-01-30,4.1,Release hardening crunch,EMP-100,False
+EMP-111,2026-02-02,4.5,Backfill knowledge transfer,EMP-100,True
+EMP-104,2026-01-17,3.9,Backfill knowledge transfer,EMP-100,True
+EMP-105,2026-02-17,4.1,Release hardening crunch,EMP-100,False
+EMP-100,2026-02-11,3.1,Backfill knowledge transfer,EMP-100,True
+EMP-110,2026-02-13,3.8,Defect triage/fix,EMP-100,False
+EMP-103,2026-02-20,3.7,UAT support,EMP-100,True
+EMP-112,2026-02-25,2.3,UAT support,EMP-100,True
+EMP-110,2026-02-25,4.2,UAT support,EMP-100,False
+EMP-105,2026-03-04,3.8,Weekend deployment support,EMP-100,False
+EMP-100,2026-03-16,3.2,Weekend deployment support,EMP-100,True
+EMP-109,2026-03-15,1.8,Weekend deployment support,EMP-100,False
+EMP-105,2026-03-09,2.7,Release hardening crunch,EMP-100,False
+EMP-104,2026-03-10,3.5,Weekend deployment support,EMP-100,True
+EMP-100,2026-03-05,1.8,Weekend deployment support,EMP-100,False
+EMP-109,2026-03-30,4.4,UAT support,EMP-100,False
+EMP-104,2026-03-23,3.9,UAT support,EMP-100,True
+EMP-106,2026-03-22,4.9,Backfill knowledge transfer,EMP-100,False
+EMP-110,2026-03-26,2.6,Backfill knowledge transfer,EMP-100,True
+EMP-110,2026-03-24,2.4,Defect triage/fix,EMP-100,False
+EMP-111,2026-03-27,2.4,UAT support,EMP-100,True
+EMP-109,2026-04-11,3.0,UAT support,EMP-100,False
+EMP-108,2026-04-22,4.7,Weekend deployment support,EMP-100,False

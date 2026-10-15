@@ -1,0 +1,13 @@
+repo_id,repo_name,component_id,component_name,language,owner_id,baseline_loc,criticality
+REPO-01,lendflow-onboarding,COMP-ONBOARD,Applicant Onboarding & eKYC,Java/Spring Boot,EMP-104,18500,High
+REPO-02,lendflow-application,COMP-APPLY,Loan Application Intake,Java/Spring Boot,EMP-105,15200,High
+REPO-03,lendflow-docs,COMP-DOCS,Document Management,Java/Spring Boot,EMP-106,9800,Medium
+REPO-04,lendflow-bureau,COMP-BUREAU,Credit Bureau Integration,Java/Spring Boot,EMP-108,7600,High
+REPO-05,lendflow-underwriting,COMP-UNDERWRITE,Credit Scoring & Underwriting,Java/Spring Boot,EMP-103,12400,Critical
+REPO-06,lendflow-offer,COMP-OFFER,Loan Offer & E-Sign,Java/Spring Boot,EMP-107,6200,Medium
+REPO-07,lendflow-disbursement,COMP-DISBURSE,Disbursement & Core Banking,Java/Spring Boot,EMP-108,8900,Critical
+REPO-08,lendflow-collections,COMP-COLLECTIONS,Collections & Delinquency,Java/Spring Boot,EMP-105,7100,Medium
+REPO-09,lendflow-compliance,COMP-COMPLIANCE,Regulatory Reporting & AML,Java/Spring Boot,EMP-103,5400,Critical
+REPO-10,lendflow-notify,COMP-NOTIFY,Notifications,Node.js,EMP-106,3800,Low
+REPO-11,lendflow-web,COMP-PLATFORM,Web/Platform Frontend,React/TypeScript,EMP-113,21000,High
+REPO-12,lendflow-infra,COMP-DEVOPS,Platform & DevOps Foundation,Terraform/YAML,EMP-112,4200,High

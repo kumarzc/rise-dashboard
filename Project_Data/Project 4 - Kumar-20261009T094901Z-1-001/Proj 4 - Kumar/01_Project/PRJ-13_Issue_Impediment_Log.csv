@@ -1,0 +1,27 @@
+issue_id,raised_date,description,issue_type,severity,owner,affected_items,resolution_date,days_open
+ISS-0001,2025-09-10,DevOps pipeline failure blocking deploys,Blocker,High,EMP-100,WI-0224,2025-09-14,4
+ISS-0002,2025-09-20,DevOps pipeline failure blocking deploys,Dependency delay,Low,EMP-112,"WI-0111,WI-0185",2025-09-24,4
+ISS-0003,2025-10-05,Awaiting compliance clarification on AML rule,Dependency delay,Medium,EMP-103,"WI-0253,WI-0022,WI-0075",2025-10-15,10
+ISS-0004,2025-10-18,QA environment unstable,Impediment,Low,EMP-100,"WI-0158,WI-0081",2025-10-21,3
+ISS-0005,2025-10-21,Awaiting compliance clarification on AML rule,Dependency delay,Low,EMP-100,WI-0200,2025-10-29,8
+ISS-0006,2025-11-04,Resource unavailable due to leave/attrition backfill gap,Impediment,Medium,EMP-112,"WI-0011,WI-0093",2025-11-12,8
+ISS-0007,2025-11-02,Bureau sandbox API intermittently down,Impediment,High,EMP-112,WI-0043,2025-11-07,5
+ISS-0008,2025-12-01,Awaiting compliance clarification on AML rule,Dependency delay,Medium,EMP-112,WI-0236,2026-01-11,41
+ISS-0009,2025-11-24,Blocked waiting on client sign-off,Impediment,Low,EMP-103,WI-0204,2025-12-21,27
+ISS-0010,2025-11-27,Awaiting compliance clarification on AML rule,Impediment,High,EMP-101,WI-0094,2025-12-08,11
+ISS-0011,2025-11-24,Blocked waiting on client sign-off,Blocker,Medium,EMP-103,WI-0060,2025-11-29,5
+ISS-0012,2025-12-23,Awaiting compliance clarification on AML rule,Dependency delay,Low,EMP-103,WI-0090,2026-01-09,17
+ISS-0013,2025-12-26,Resource unavailable due to leave/attrition backfill gap,Blocker,Low,EMP-100,"WI-0209,WI-0093",2026-01-06,11
+ISS-0014,2025-12-24,Blocked waiting on client sign-off,Dependency delay,High,EMP-112,"WI-0031,WI-0232,WI-0024",2025-12-25,1
+ISS-0015,2025-12-21,QA environment unstable,Blocker,Medium,EMP-100,"WI-0030,WI-0255,WI-0116",2026-01-16,26
+ISS-0016,2026-01-14,Resource unavailable due to leave/attrition backfill gap,Impediment,High,EMP-101,"WI-0100,WI-0168",2026-02-13,30
+ISS-0017,2026-01-21,DevOps pipeline failure blocking deploys,Impediment,High,EMP-100,WI-0007,2026-03-08,46
+ISS-0018,2026-01-13,DevOps pipeline failure blocking deploys,Impediment,Medium,EMP-101,"WI-0080,WI-0007",2026-02-18,36
+ISS-0019,2026-01-20,Bureau sandbox API intermittently down,Dependency delay,Low,EMP-112,WI-0184,2026-02-11,22
+ISS-0020,2026-02-15,DevOps pipeline failure blocking deploys,Impediment,Low,EMP-100,WI-0240,2026-03-10,23
+ISS-0021,2026-02-16,DevOps pipeline failure blocking deploys,Dependency delay,High,EMP-100,WI-0114,2026-02-28,12
+ISS-0022,2026-03-04,Blocked waiting on client sign-off,Dependency delay,Low,EMP-103,WI-0031,2026-03-15,11
+ISS-0023,2026-03-08,Resource unavailable due to leave/attrition backfill gap,Impediment,Medium,EMP-100,WI-0065,2026-03-15,7
+ISS-0024,2026-03-21,Awaiting compliance clarification on AML rule,Blocker,High,EMP-103,WI-0054,2026-04-22,32
+ISS-0025,2026-03-21,Resource unavailable due to leave/attrition backfill gap,Dependency delay,Medium,EMP-100,"WI-0079,WI-0009,WI-0061",2026-03-28,7
+ISS-0026,2026-04-10,QA environment unstable,Dependency delay,Medium,EMP-100,"WI-0226,WI-0130",2026-04-11,1

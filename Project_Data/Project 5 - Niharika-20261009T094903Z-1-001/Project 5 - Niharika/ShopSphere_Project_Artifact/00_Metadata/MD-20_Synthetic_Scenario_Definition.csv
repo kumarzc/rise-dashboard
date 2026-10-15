@@ -1,0 +1,9 @@
+scenario_id,project_id,target_health_profile,event_type,event_sprint_id,event_magnitude,description
+EVT-01,PRJ-SS01,Healthy start (Green),Baseline,SPR-01,n/a,Full team of 12 onboarded day 1; stable backlog; capacity-based commitments
+EVT-02,PRJ-SS01,Amber (minor),Client dependency delay,SPR-04,Medium,"Client Azure AD B2C tenant late; SSO story slips, stub IdP added mid-sprint, 1 story de-scoped; REL-01 still on time"
+EVT-03,PRJ-SS01,Green,Compliance CR,SPR-03,Low,CR-003 WCAG 2.2 AA fixes added mid-sprint (2 days)
+EVT-04,PRJ-SS01,Green (watch),Non-regretted attrition,SPR-07,Low,Developer EMP-206 resigns 27-Mar (relocation); backfill EMP-212 joins 13-Apr with 2-week overlap
+EVT-05,PRJ-SS01,Amber,Performance defect + scope CR,SPR-08,Medium,Checkout p95 4.1s at load (SEV1) and BNPL CR-001 push REL-02 by 5 days; overtime spike; non-team cost for load-test tooling
+EVT-06,PRJ-SS01,Green (watch) - recovering,Production escape,SPR-09,Medium,Discount rounding SEV2 escapes to production -> L1 escalation & complaint; hotfix in 2 days
+EVT-07,PRJ-SS01,Green,Corrective action,SPR-10,Low,TD-02 coverage paydown; automation focus; backfill fully productive
+EVT-08,PRJ-SS01,Green,Stabilisation / GA,SPR-12,n/a,GA on baseline date; cumulative cost within ~3% of baseline

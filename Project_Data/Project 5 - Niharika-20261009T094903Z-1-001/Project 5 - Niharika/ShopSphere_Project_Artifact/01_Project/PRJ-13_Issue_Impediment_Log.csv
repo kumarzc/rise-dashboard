@@ -1,0 +1,11 @@
+issue_id,raised_date,description,issue_type,severity,owner,affected_items,resolution_date,days_open
+ISS-0001,2026-01-14,QA environment provisioning delayed by AWS quota,Environment,Medium,EMP-210,"WI-0008,WI-0004",2026-01-19,5
+ISS-0002,2026-02-10,Awaiting client Azure AD B2C tenant configuration,Dependency delay,High,EMP-200,"WI-0023,WI-0024",2026-02-23,13
+ISS-0003,2026-02-19,Unclear VAT treatment for bundled items,Requirement clarification,Medium,EMP-202,"WI-0038,WI-0039",2026-02-24,5
+ISS-0004,2026-03-11,PSP sandbox rate-limits load tests,Dependency delay,Medium,EMP-203,"WI-0047,WI-0046",2026-03-17,6
+ISS-0005,2026-04-14,Checkout p95 latency 4.1s in load test,Blocker,Critical,EMP-203,"WI-0078,WI-0074",2026-04-22,8
+ISS-0006,2026-04-21,OMS UAT instance unavailable for 1 day,Environment,High,EMP-210,"WI-0077,WI-0074",2026-04-22,1
+ISS-0007,2026-04-23,BNPL provider contract terms pending sign-off,Dependency delay,Medium,EMP-200,"WI-0084,WI-0077",2026-04-29,6
+ISS-0008,2026-05-06,Production discount rounding defect - hotfix needed,Blocker,High,EMP-204,"WI-0094,WI-0092",2026-05-08,2
+ISS-0009,2026-05-19,Backfill developer access to PSP portal pending,Access,Low,EMP-201,"WI-0101,WI-0102",2026-05-21,2
+ISS-0010,2026-06-01,Cutover rehearsal overran by 40 min,Process,Low,EMP-210,"WI-0112,WI-0109",2026-06-03,2

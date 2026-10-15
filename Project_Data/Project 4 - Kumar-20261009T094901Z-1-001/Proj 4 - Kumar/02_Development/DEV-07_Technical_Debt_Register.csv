@@ -1,0 +1,6 @@
+debt_id,component_id,debt_type,source,description,est_remediation_hrs,severity,raised_date,planned_sprint_id,resolved_date,status
+TD-01,COMP-UNDERWRITE,Design shortcut,Deliberate (time pressure),"Underwriting rules hardcoded instead of externalized in rules engine, done to hit Release 1 MVP date",40,High,2025-10-13,SPR-10,2026-03-17,Resolved
+TD-02,COMP-DISBURSE,Missing test coverage,Tool-measured (SonarQube),Disbursement retry logic shipped with <40% unit coverage ahead of Release 2,24,Critical,2025-12-17,SPR-09,2026-02-26,Resolved
+TD-03,COMP-BUREAU,Knowledge debt,Deliberate (attrition impact),Bureau integration module lightly documented; backfill developer relying on tribal knowledge,16,Medium,2025-12-18,SPR-11,2026-04-03,Resolved
+TD-04,COMP-COMPLIANCE,Design shortcut,Deliberate (regulatory CR pressure),AML screening step bolted on synchronously instead of async queue-based design,32,Medium,2025-11-22,SPR-12,,Open - carried to hypercare backlog
+TD-05,COMP-PLATFORM,Duplication,Tool-measured (SonarQube),Duplicated form-validation logic across onboarding and application intake front-end modules,12,Low,2025-10-30,SPR-10,2026-03-17,Resolved

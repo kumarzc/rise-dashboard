@@ -1,0 +1,13 @@
+sprint_number,baseline_start,baseline_end,length_days,sprint_id,health,slip_days,actual_end,actual_start,release_id,sprint_goal,project_id
+1,2025-09-01,2025-09-14,14,SPR-01,Green,0,2025-09-14,2025-09-01,,Kick off onboarding module; environment setup,PRJ-LF01
+2,2025-09-15,2025-09-28,14,SPR-02,Green,0,2025-09-28,2025-09-15,,Complete eKYC integration (happy path),PRJ-LF01
+3,2025-09-29,2025-10-12,14,SPR-03,Green,1,2025-10-13,2025-09-29,,Application intake end-to-end for salaried applicants,PRJ-LF01
+4,2025-10-13,2025-10-26,14,SPR-04,Amber,4,2025-10-30,2025-10-14,REL-01,Document management; MVP hardening for Release 1,PRJ-LF01
+5,2025-10-27,2025-11-16,21,SPR-05,Amber,6,2025-11-22,2025-10-31,,Start credit bureau integration; RBI compliance requirement added mid-sprint,PRJ-LF01
+6,2025-11-17,2025-12-07,21,SPR-06,Red,10,2025-12-17,2025-11-23,,Underwriting rules engine; absorb key developer's exit,PRJ-LF01
+7,2025-12-08,2025-12-28,21,SPR-07,Red,14,2026-01-11,2025-12-18,,Disbursement workflow; onboard backfill developer,PRJ-LF01
+8,2025-12-29,2026-01-18,21,SPR-08,Red,18,2026-02-05,2026-01-12,REL-02,E-sign integration; Release 2 hardening amid defect backlog,PRJ-LF01
+9,2026-01-19,2026-02-08,21,SPR-09,Amber,18,2026-02-26,2026-02-06,,Stabilize Release 2 issues; start collections module,PRJ-LF01
+10,2026-02-09,2026-03-01,21,SPR-10,Amber,16,2026-03-17,2026-02-27,,Collections workflow; technical debt paydown sprint,PRJ-LF01
+11,2026-03-02,2026-03-22,21,SPR-11,Amber,12,2026-04-03,2026-03-18,,Regulatory reporting; QA backfill ramp-up,PRJ-LF01
+12,2026-03-23,2026-04-12,21,SPR-12,Green,11,2026-04-23,2026-04-04,REL-03,"GA hardening, NFR closure and Release 3 go-live",PRJ-LF01

@@ -1,0 +1,39 @@
+week_start,overall_rag,scope_rag,schedule_rag,budget_rag,quality_rag,resource_rag,customer_rag,commentary,key_risks,asks
+2025-09-01,Green,Green,Green,Green,Green,Green,Green,Sprint progressing to plan; no material risks.,RSK-05,None
+2025-09-08,Green,Green,Green,Green,Green,Green,Green,Sprint progressing to plan; no material risks.,RSK-05,None
+2025-09-15,Green,Green,Green,Green,Green,Green,Green,Sprint progressing to plan; no material risks.,RSK-05,None
+2025-09-22,Green,Green,Green,Green,Green,Green,Green,Sprint progressing to plan; no material risks.,RSK-05,None
+2025-09-29,Green,Green,Green,Green,Green,Green,Green,Sprint progressing to plan; no material risks.,RSK-05,None
+2025-10-06,Green,Green,Green,Green,Green,Green,Green,Sprint progressing to plan; no material risks.,RSK-05,None
+2025-10-13,Green,Green,Green,Green,Green,Green,Green,Sprint progressing to plan; no material risks.,RSK-05,None
+2025-10-14,Amber,Amber,Amber,Amber,Amber,Amber,Amber,Velocity below plan; monitoring scope changes and dependency delays closely.,RSK-05,Client sign-off on backfill plan / compliance scope
+2025-10-21,Amber,Amber,Amber,Amber,Amber,Amber,Amber,Velocity below plan; monitoring scope changes and dependency delays closely.,RSK-05,Client sign-off on backfill plan / compliance scope
+2025-10-28,Amber,Amber,Amber,Amber,Amber,Amber,Amber,Velocity below plan; monitoring scope changes and dependency delays closely.,RSK-05,Client sign-off on backfill plan / compliance scope
+2025-10-31,Amber,Amber,Amber,Amber,Amber,Amber,Amber,Velocity below plan; monitoring scope changes and dependency delays closely.,"RSK-01,RSK-02",Client sign-off on backfill plan / compliance scope
+2025-11-07,Amber,Amber,Amber,Amber,Amber,Amber,Amber,Velocity below plan; monitoring scope changes and dependency delays closely.,"RSK-01,RSK-02",Client sign-off on backfill plan / compliance scope
+2025-11-14,Amber,Amber,Amber,Amber,Amber,Amber,Amber,Velocity below plan; monitoring scope changes and dependency delays closely.,"RSK-01,RSK-02",Client sign-off on backfill plan / compliance scope
+2025-11-21,Amber,Amber,Amber,Amber,Amber,Amber,Amber,Velocity below plan; monitoring scope changes and dependency delays closely.,"RSK-01,RSK-02",Client sign-off on backfill plan / compliance scope
+2025-11-23,Red,Amber,Red,Amber,Red,Red,Red,Significant slippage; key risks materialized (attrition/quality escape). Recovery plan in motion.,"RSK-01,RSK-02",Client sign-off on backfill plan / compliance scope
+2025-11-30,Red,Amber,Red,Amber,Red,Red,Red,Significant slippage; key risks materialized (attrition/quality escape). Recovery plan in motion.,"RSK-01,RSK-02",Client sign-off on backfill plan / compliance scope
+2025-12-07,Red,Amber,Red,Amber,Red,Red,Red,Significant slippage; key risks materialized (attrition/quality escape). Recovery plan in motion.,"RSK-01,RSK-02",Client sign-off on backfill plan / compliance scope
+2025-12-14,Red,Amber,Red,Amber,Red,Red,Red,Significant slippage; key risks materialized (attrition/quality escape). Recovery plan in motion.,"RSK-01,RSK-02",Client sign-off on backfill plan / compliance scope
+2025-12-18,Red,Amber,Red,Amber,Red,Red,Red,Significant slippage; key risks materialized (attrition/quality escape). Recovery plan in motion.,"RSK-03,RSK-04",Client sign-off on backfill plan / compliance scope
+2025-12-25,Red,Amber,Red,Amber,Red,Red,Red,Significant slippage; key risks materialized (attrition/quality escape). Recovery plan in motion.,"RSK-03,RSK-04",Client sign-off on backfill plan / compliance scope
+2026-01-01,Red,Amber,Red,Amber,Red,Red,Red,Significant slippage; key risks materialized (attrition/quality escape). Recovery plan in motion.,"RSK-03,RSK-04",Client sign-off on backfill plan / compliance scope
+2026-01-08,Red,Amber,Red,Amber,Red,Red,Red,Significant slippage; key risks materialized (attrition/quality escape). Recovery plan in motion.,"RSK-03,RSK-04",Client sign-off on backfill plan / compliance scope
+2026-01-12,Red,Amber,Red,Amber,Red,Red,Red,Significant slippage; key risks materialized (attrition/quality escape). Recovery plan in motion.,"RSK-03,RSK-04",Client sign-off on backfill plan / compliance scope
+2026-01-19,Red,Amber,Red,Amber,Red,Red,Red,Significant slippage; key risks materialized (attrition/quality escape). Recovery plan in motion.,"RSK-03,RSK-04",Client sign-off on backfill plan / compliance scope
+2026-01-26,Red,Amber,Red,Amber,Red,Red,Red,Significant slippage; key risks materialized (attrition/quality escape). Recovery plan in motion.,"RSK-03,RSK-04",Client sign-off on backfill plan / compliance scope
+2026-02-02,Red,Amber,Red,Amber,Red,Red,Red,Significant slippage; key risks materialized (attrition/quality escape). Recovery plan in motion.,"RSK-03,RSK-04",Client sign-off on backfill plan / compliance scope
+2026-02-06,Amber,Green,Amber,Amber,Amber,Amber,Amber,Velocity below plan; monitoring scope changes and dependency delays closely.,RSK-05,Client sign-off on backfill plan / compliance scope
+2026-02-13,Amber,Green,Amber,Amber,Amber,Amber,Amber,Velocity below plan; monitoring scope changes and dependency delays closely.,RSK-05,Client sign-off on backfill plan / compliance scope
+2026-02-20,Amber,Green,Amber,Amber,Amber,Amber,Amber,Velocity below plan; monitoring scope changes and dependency delays closely.,RSK-05,Client sign-off on backfill plan / compliance scope
+2026-02-27,Amber,Amber,Amber,Amber,Amber,Amber,Amber,Velocity below plan; monitoring scope changes and dependency delays closely.,RSK-05,Client sign-off on backfill plan / compliance scope
+2026-03-06,Amber,Amber,Amber,Amber,Amber,Amber,Amber,Velocity below plan; monitoring scope changes and dependency delays closely.,RSK-05,Client sign-off on backfill plan / compliance scope
+2026-03-13,Amber,Amber,Amber,Amber,Amber,Amber,Amber,Velocity below plan; monitoring scope changes and dependency delays closely.,RSK-05,Client sign-off on backfill plan / compliance scope
+2026-03-18,Amber,Amber,Amber,Amber,Amber,Amber,Amber,Velocity below plan; monitoring scope changes and dependency delays closely.,RSK-05,Client sign-off on backfill plan / compliance scope
+2026-03-25,Amber,Amber,Amber,Amber,Amber,Amber,Amber,Velocity below plan; monitoring scope changes and dependency delays closely.,RSK-05,Client sign-off on backfill plan / compliance scope
+2026-04-01,Amber,Amber,Amber,Amber,Amber,Amber,Amber,Velocity below plan; monitoring scope changes and dependency delays closely.,RSK-05,Client sign-off on backfill plan / compliance scope
+2026-04-04,Green,Green,Green,Green,Green,Green,Green,Sprint progressing to plan; no material risks.,RSK-05,None
+2026-04-11,Green,Green,Green,Green,Green,Green,Green,Sprint progressing to plan; no material risks.,RSK-05,None
+2026-04-18,Green,Green,Green,Green,Green,Green,Green,Sprint progressing to plan; no material risks.,RSK-05,None

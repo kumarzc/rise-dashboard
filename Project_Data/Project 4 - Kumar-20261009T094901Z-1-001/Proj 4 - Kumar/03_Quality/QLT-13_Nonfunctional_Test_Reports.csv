@@ -1,0 +1,6 @@
+test_id,nfr_type,test_date,scenario,target,result,findings_critical,findings_high,findings_medium,status
+NFR-01,Performance,2025-10-30,Loan application submission - 200 concurrent users,p95 < 2s,Passed (p95 1.7s),0,0,1,Closed
+NFR-02,Performance,2026-02-05,Disbursement batch processing - 500 concurrent,p95 < 3s,Failed (p95 5.4s under load),1,2,2,Retested and closed in SPR-09
+NFR-03,Security,2026-01-11,Penetration test - onboarding & bureau integration endpoints,No critical/high findings,"2 high findings (auth token exposure, missing rate limiting)",0,2,3,Remediated by SPR-09
+NFR-04,Security,2026-04-03,Pre-GA penetration retest,No critical/high findings,Passed - no critical/high findings,0,0,1,Closed
+NFR-05,Resilience,2026-03-17,Disaster recovery failover drill,RTO < 4 hrs,Passed (RTO 3.2 hrs),0,0,0,Closed

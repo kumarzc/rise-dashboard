@@ -1,0 +1,4 @@
+milestone_id,release_id,baseline_date,forecast_date,actual_date,status,slip_days,slip_reason
+MS-REL-01,REL-01,2026-02-27,2026-02-27,2026-02-27,Completed,0,
+MS-REL-02,REL-02,2026-04-24,2026-04-29,2026-04-29,Completed,5,Checkout performance fix (SEV1 under load) + BNPL CR-001 absorbed
+MS-REL-03,REL-03,2026-06-19,2026-06-19,2026-06-19,Completed,0,

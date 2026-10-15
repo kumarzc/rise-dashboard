@@ -1,0 +1,5 @@
+debt_id,component_id,debt_type,source,description,est_remediation_hrs,severity,raised_date,planned_sprint_id,resolved_date,status
+TD-01,COMP-CART,Design shortcut,Deliberate (time pressure),UK VAT rules hardcoded in cart price calculation to hit REL-01; to be externalised,24,Medium,2026-02-02,SPR-06,2026-03-26,Resolved
+TD-02,COMP-PAY,Missing test coverage,Tool-measured (SonarQube),Payment retry/idempotency paths below 80% new-code coverage at REL-02 hardening,20,High,2026-04-20,SPR-10,2026-05-20,Resolved
+TD-03,COMP-CAT,Operational,Deliberate,Search index rebuild is a manual script; needs scheduled job,12,Low,2026-03-04,SPR-11,2026-06-03,Resolved
+TD-04,COMP-OMS,Design shortcut,Deliberate (client OMS constraint),OMS status sync uses 5-min polling instead of events; accepted until client OMS upgrade,32,Medium,2026-03-30,,,Accepted - post-GA backlog

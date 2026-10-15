@@ -1,0 +1,4 @@
+incident_id,environment_id,outage_start,outage_end,cause,teams_impacted,hours_lost
+INC-01,ENV-QA,2026-01-18,2026-01-18,Botched infrastructure/network change during Release 2 hardening,"QA, Development",14
+INC-02,ENV-STG,2025-11-26,2025-11-27,Database migration script failure,Development,12
+INC-03,ENV-UAT,2026-03-26,2026-03-26,Certificate expiry on UAT load balancer,"QA, Client UAT testers",5

@@ -1,0 +1,35 @@
+rca_id,defect_id,root_cause_category,phase_introduced,phase_detected,corrective_action,owner,closure_date
+RCA-001,DEF-0009,Third-party integration,Design,UAT,Peer-review checklist updated,EMP-108,2025-10-26
+RCA-002,DEF-0014,Design gap,Requirements,DEV,Peer-review checklist updated,EMP-108,2025-11-25
+RCA-003,DEF-0017,Environment/config,Design,SIT,Added monitoring/alerting,EMP-108,2025-11-15
+RCA-004,DEF-0022,Third-party integration,Coding,SIT,Requirement clarified with client,EMP-108,2025-12-13
+RCA-005,DEF-0023,Environment/config,Design,DEV,Requirement clarified with client,EMP-104,2025-12-18
+RCA-006,DEF-0025,Requirement gap,Design,SIT,Added monitoring/alerting,EMP-107,2025-12-07
+RCA-007,DEF-0027,Regression,Requirements,UAT,Requirement clarified with client,EMP-108,2025-11-26
+RCA-008,DEF-0028,Regression,Test planning,DEV,Added monitoring/alerting,EMP-108,2025-12-13
+RCA-009,DEF-0029,Requirement gap,Coding,SIT,Added regression test case,EMP-105,2025-12-07
+RCA-010,DEF-0030,Design gap,Test planning,UAT,Updated Definition of Done,EMP-106,2025-12-05
+RCA-011,DEF-0032,Requirement gap,Requirements,SIT,Requirement clarified with client,EMP-105,2025-12-29
+RCA-012,DEF-0033,Requirement gap,Requirements,DEV,Updated Definition of Done,EMP-106,2025-12-23
+RCA-013,DEF-0035,Third-party integration,Test planning,PROD,Updated Definition of Done,EMP-105,2026-01-06
+RCA-014,DEF-0036,Requirement gap,Test planning,SIT,Refactored module,EMP-108,2026-01-15
+RCA-015,DEF-0038,Third-party integration,Requirements,DEV,Refactored module,EMP-105,2026-01-14
+RCA-016,DEF-0040,Third-party integration,Requirements,UAT,Refactored module,EMP-104,2026-01-17
+RCA-017,DEF-0041,Third-party integration,Test planning,SIT,Refactored module,EMP-108,2025-12-31
+RCA-018,DEF-0044,Third-party integration,Requirements,PROD,Added regression test case,EMP-104,2026-02-05
+RCA-019,DEF-0046,Regression,Coding,PROD,Added regression test case,EMP-108,2026-01-22
+RCA-020,DEF-0047,Environment/config,Design,DEV,Added regression test case,EMP-106,2026-02-08
+RCA-021,DEF-0048,Design gap,Coding,SIT,Peer-review checklist updated,EMP-104,2026-02-13
+RCA-022,DEF-0052,Environment/config,Design,SIT,Peer-review checklist updated,EMP-105,2026-01-24
+RCA-023,DEF-0053,Third-party integration,Test planning,SIT,Updated Definition of Done,EMP-104,2026-01-24
+RCA-024,DEF-0054,Requirement gap,Test planning,SIT,Added monitoring/alerting,EMP-108,2026-02-02
+RCA-025,DEF-0055,Environment/config,Requirements,DEV,Requirement clarified with client,EMP-107,2026-01-26
+RCA-026,DEF-0056,Requirement gap,Requirements,SIT,Requirement clarified with client,EMP-106,2026-02-04
+RCA-027,DEF-0057,Coding error,Design,DEV,Peer-review checklist updated,EMP-108,2026-02-19
+RCA-028,DEF-0061,Requirement gap,Design,SIT,Added monitoring/alerting,EMP-105,2026-02-21
+RCA-029,DEF-0065,Environment/config,Coding,SIT,Added monitoring/alerting,EMP-108,2026-02-23
+RCA-030,DEF-0070,Coding error,Design,UAT,Refactored module,EMP-105,2026-03-10
+RCA-031,DEF-0073,Environment/config,Test planning,UAT,Peer-review checklist updated,EMP-105,2026-04-04
+RCA-032,DEF-0074,Design gap,Design,SIT,Updated Definition of Done,EMP-106,2026-03-23
+RCA-033,DEF-0080,Third-party integration,Requirements,DEV,Updated Definition of Done,EMP-104,2026-04-25
+RCA-034,DEF-CRIT-01,Coding error,Design,UAT,Refactored module,EMP-108,2026-01-02

@@ -1,0 +1,4 @@
+release_id,release_name,version,planned_date,actual_date,scope_summary,release_type,slip_days,project_id
+REL-01,Release 1 - Loan Origination MVP,1.0,2025-10-26,2025-10-30,"Applicant onboarding, eKYC, application intake, document upload",MVP,4,PRJ-LF01
+REL-02,Release 2 - Credit Decisioning & Disbursement,2.0,2026-01-18,2026-02-05,"Credit bureau integration, scoring, underwriting rules, disbursement, e-sign",Major,18,PRJ-LF01
+REL-03,"Release 3 - Collections, Compliance & GA",3.0,2026-04-12,2026-04-23,"Collections workflow, regulatory reporting, delinquency management, GA hardening",GA,11,PRJ-LF01

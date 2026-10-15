@@ -1,0 +1,85 @@
+query_id,raised_date,raised_by_id,directed_to_id,related_work_item_id,blocking_flag,answered_date,response_hrs,channel
+QRY-0001,2025-09-03,EMP-108,Client Product Owner,WI-0054,False,2025-09-03,15.5,Teams chat
+QRY-0002,2025-09-13,EMP-100,Client Product Owner,WI-0030,False,2025-09-13,16.1,Backlog comment
+QRY-0003,2025-09-11,EMP-107,Client Product Owner,WI-0068,False,2025-09-11,20.5,Email
+QRY-0004,2025-09-02,EMP-108,Client Product Owner,WI-0251,False,2025-09-02,10.6,Email
+QRY-0005,2025-09-24,EMP-103,Client Product Owner,WI-0086,False,2025-09-24,5.8,Backlog comment
+QRY-0006,2025-09-20,EMP-108,Client Product Owner,WI-0044,False,2025-09-20,7.2,Teams chat
+QRY-0007,2025-09-28,EMP-111,Client Product Owner,WI-0090,False,2025-09-28,8.0,Backlog comment
+QRY-0008,2025-09-21,EMP-103,Client Product Owner,WI-0252,True,2025-09-21,7.3,Teams chat
+QRY-0009,2025-10-10,EMP-113,Client Product Owner,WI-0081,False,2025-10-10,8.3,Teams chat
+QRY-0010,2025-10-01,EMP-105,Client Product Owner,WI-0135,False,2025-10-01,13.1,Backlog comment
+QRY-0011,2025-10-03,EMP-112,Client Product Owner,WI-0081,False,2025-10-03,16.2,Backlog comment
+QRY-0012,2025-10-03,EMP-114,Client Product Owner,WI-0023,False,2025-10-03,11.9,Email
+QRY-0013,2025-10-29,EMP-100,Client Product Owner,WI-0157,False,2025-10-29,15.7,Email
+QRY-0014,2025-10-26,EMP-104,Client Product Owner,WI-0108,False,2025-10-28,51.2,Teams chat
+QRY-0015,2025-10-24,EMP-105,Client Product Owner,WI-0087,False,2025-10-24,2.5,Backlog comment
+QRY-0016,2025-10-28,EMP-105,Client Product Owner,WI-0249,False,2025-10-28,6.1,Teams chat
+QRY-0017,2025-10-21,EMP-100,Client Product Owner,WI-0238,True,2025-10-24,80.4,Teams chat
+QRY-0018,2025-10-19,EMP-109,Client Product Owner,WI-0084,False,2025-10-20,35.7,Teams chat
+QRY-0019,2025-10-26,EMP-109,Client Product Owner,WI-0063,False,2025-10-26,24.0,Backlog comment
+QRY-0020,2025-11-11,EMP-113,Client Product Owner,WI-0160,False,2025-11-12,39.8,Email
+QRY-0021,2025-11-08,EMP-113,Client Product Owner,WI-0152,False,2025-11-09,31.7,Teams chat
+QRY-0022,2025-11-02,EMP-104,Client Product Owner,WI-0115,False,2025-11-04,49.8,Backlog comment
+QRY-0023,2025-11-10,EMP-112,Client Product Owner,WI-0121,False,2025-11-11,43.6,Email
+QRY-0024,2025-11-20,EMP-107,Client Product Owner,WI-0154,False,2025-11-21,40.6,Backlog comment
+QRY-0025,2025-11-02,EMP-109,Client Product Owner,WI-0170,False,2025-11-03,41.9,Backlog comment
+QRY-0026,2025-11-05,EMP-110,Client Product Owner,WI-0154,False,2025-11-06,32.0,Email
+QRY-0027,2025-11-24,EMP-104,Client Product Owner,WI-0156,True,2025-11-25,39.0,Email
+QRY-0028,2025-12-10,EMP-103,Client Product Owner,WI-0144,True,2025-12-11,33.8,Email
+QRY-0029,2025-12-15,EMP-108,Client Product Owner,WI-0113,False,2025-12-19,104.7,Email
+QRY-0030,2025-12-11,EMP-107,Client Product Owner,WI-0177,True,2025-12-12,24.5,Teams chat
+QRY-0031,2025-12-08,EMP-101,Client Product Owner,WI-0101,True,2025-12-12,99.1,Teams chat
+QRY-0032,2025-12-12,EMP-108,Client Product Owner,WI-0131,False,2025-12-13,37.0,Teams chat
+QRY-0033,2025-11-29,EMP-101,Client Product Owner,WI-0116,False,2025-11-30,31.0,Teams chat
+QRY-0034,2025-12-09,EMP-109,Client Product Owner,WI-0151,False,2025-12-09,22.9,Backlog comment
+QRY-0035,2025-12-10,EMP-101,Client Product Owner,WI-0113,False,2025-12-15,128.4,Email
+QRY-0036,2025-12-02,EMP-107,Client Product Owner,WI-0140,True,2025-12-02,21.5,Email
+QRY-0037,2025-11-23,EMP-104,Client Product Owner,WI-0140,False,2025-11-25,64.4,Email
+QRY-0038,2025-12-23,EMP-102,Client Product Owner,WI-0172,False,2025-12-27,113.3,Backlog comment
+QRY-0039,2026-01-10,EMP-110,Client Product Owner,WI-0212,False,2026-01-12,54.6,Email
+QRY-0040,2026-01-05,EMP-102,Client Product Owner,WI-0123,True,2026-01-06,35.7,Backlog comment
+QRY-0041,2025-12-19,EMP-106,Client Product Owner,WI-0109,False,2025-12-24,124.1,Backlog comment
+QRY-0042,2025-12-30,EMP-105,Client Product Owner,WI-0094,False,2025-12-31,28.0,Teams chat
+QRY-0043,2025-12-22,EMP-103,Client Product Owner,WI-0169,False,2025-12-23,33.8,Backlog comment
+QRY-0044,2025-12-29,EMP-114,Client Product Owner,WI-0120,False,2025-12-30,40.2,Teams chat
+QRY-0045,2025-12-25,EMP-110,Client Product Owner,WI-0213,False,2025-12-28,86.2,Email
+QRY-0046,2025-12-29,EMP-103,Client Product Owner,WI-0172,True,2026-01-02,106.6,Teams chat
+QRY-0047,2026-01-09,EMP-110,Client Product Owner,WI-0221,False,2026-01-13,106.7,Backlog comment
+QRY-0048,2026-01-08,EMP-109,Client Product Owner,WI-0212,True,2026-01-10,55.0,Teams chat
+QRY-0049,2026-01-17,EMP-112,Client Product Owner,WI-0199,False,2026-01-18,31.4,Email
+QRY-0050,2026-01-26,EMP-110,Client Product Owner,WI-0174,True,2026-01-27,35.6,Backlog comment
+QRY-0051,2026-01-21,EMP-112,Client Product Owner,WI-0216,False,2026-01-23,68.9,Backlog comment
+QRY-0052,2026-01-20,EMP-104,Client Product Owner,WI-0179,True,2026-01-24,106.5,Backlog comment
+QRY-0053,2026-02-04,EMP-112,Client Product Owner,WI-0112,True,2026-02-05,36.5,Email
+QRY-0054,2026-01-13,EMP-105,Client Product Owner,WI-0167,False,2026-01-15,57.5,Email
+QRY-0055,2026-01-29,EMP-102,Client Product Owner,WI-0098,False,2026-01-30,31.3,Teams chat
+QRY-0056,2026-01-22,EMP-114,Client Product Owner,WI-0098,False,2026-01-22,13.9,Email
+QRY-0057,2026-01-17,EMP-102,Client Product Owner,WI-0124,False,2026-01-17,1.3,Backlog comment
+QRY-0058,2026-01-30,EMP-102,Client Product Owner,WI-0199,False,2026-02-01,62.8,Backlog comment
+QRY-0059,2026-01-26,EMP-107,Client Product Owner,WI-0226,False,2026-01-31,125.4,Email
+QRY-0060,2026-02-15,EMP-101,Client Product Owner,WI-0188,False,2026-02-17,56.5,Backlog comment
+QRY-0061,2026-02-17,EMP-111,Client Product Owner,WI-0198,False,2026-02-18,31.8,Email
+QRY-0062,2026-02-15,EMP-104,Client Product Owner,WI-0227,False,2026-02-16,29.7,Backlog comment
+QRY-0063,2026-02-18,EMP-113,Client Product Owner,WI-0234,True,2026-02-18,20.1,Email
+QRY-0064,2026-02-18,EMP-113,Client Product Owner,WI-0228,False,2026-02-19,26.1,Email
+QRY-0065,2026-02-10,EMP-109,Client Product Owner,WI-0208,True,2026-02-11,28.2,Email
+QRY-0066,2026-02-11,EMP-113,Client Product Owner,WI-0188,False,2026-02-11,6.5,Email
+QRY-0067,2026-03-15,EMP-106,Client Product Owner,WI-0203,True,2026-03-17,64.0,Backlog comment
+QRY-0068,2026-03-06,EMP-100,Client Product Owner,WI-0183,False,2026-03-07,28.4,Backlog comment
+QRY-0069,2026-03-01,EMP-105,Client Product Owner,WI-0217,False,2026-03-02,43.5,Teams chat
+QRY-0070,2026-03-01,EMP-100,Client Product Owner,WI-0217,False,2026-03-02,38.9,Teams chat
+QRY-0071,2026-03-10,EMP-104,Client Product Owner,WI-0210,False,2026-03-12,51.2,Backlog comment
+QRY-0072,2026-03-16,EMP-112,Client Product Owner,WI-0200,False,2026-03-16,17.1,Backlog comment
+QRY-0073,2026-03-15,EMP-113,Client Product Owner,WI-0200,False,2026-03-15,20.1,Backlog comment
+QRY-0074,2026-03-31,EMP-111,Client Product Owner,WI-0236,False,2026-03-31,23.3,Email
+QRY-0075,2026-03-25,EMP-113,Client Product Owner,WI-0223,True,2026-03-25,8.2,Teams chat
+QRY-0076,2026-03-31,EMP-112,Client Product Owner,WI-0211,False,2026-03-31,14.7,Teams chat
+QRY-0077,2026-03-25,EMP-114,Client Product Owner,WI-0186,False,2026-03-25,7.3,Teams chat
+QRY-0078,2026-03-28,EMP-106,Client Product Owner,WI-0184,False,2026-03-28,12.6,Email
+QRY-0079,2026-03-30,EMP-102,Client Product Owner,WI-0223,True,2026-03-30,15.9,Email
+QRY-0080,2026-03-23,EMP-109,Client Product Owner,WI-0222,False,2026-03-23,15.1,Teams chat
+QRY-0081,2026-04-23,EMP-114,Client Product Owner,WI-0214,False,2026-04-23,10.3,Email
+QRY-0082,2026-04-16,EMP-108,Client Product Owner,WI-0229,False,2026-04-16,7.4,Backlog comment
+QRY-0083,2026-04-14,EMP-103,Client Product Owner,WI-0214,False,2026-04-14,20.7,Email
+QRY-0084,2026-04-09,EMP-110,Client Product Owner,WI-0214,False,2026-04-09,17.2,Email

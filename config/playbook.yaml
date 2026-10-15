@@ -1,88 +1,106 @@
-# Mitigation playbook: what RISE recommends when a metric is a top risk driver.
-# Edit freely; each metric can have several actions (the first is the default). keywords steer the retrieval of supporting documents.
+# Mitigation playbook: indicative fixes RISE proposes when a metric is an issue.
+# Each action has a fix_type and a term (Short = this/next sprint, Long = structural, 2+ sprints).
+# Drawn from common agile / PMO practice (Scrum Guide, PMBOK risk responses, DORA/DevOps, ISTQB testing practice, standard RAG project-health dashboards).
+# They are INDICATIVE starting points to discuss with the project team, not verified root-cause fixes. Edit freely.
+# fix_type values: Coding & engineering | Resource change | QA cycle & testing | Process & planning | Scope & change control |
+#                  Stakeholder & communication | Tooling & automation | Governance & escalation | Training & skills | Budget & finance
 velocity_vs_runrate_pct:
   keywords: velocity throughput capacity slowed blocked delivery pace
   actions:
-    - {action: "Run a velocity-recovery review: list the stories that stalled, remove or split blockers, and re-baseline the sprint commitment to the last 3-sprint run-rate", owner: "Scrum Master", effort: "Low", horizon: "This sprint"}
-    - {action: "Cut work in progress and swarm on the oldest in-flight items before pulling new scope", owner: "Delivery Lead", effort: "Low", horizon: "This sprint"}
+    - {fix_type: "Process & planning", term: "Short", owner: "Scrum Master", effort: "Low", action: "Run a velocity-recovery review: list stalled stories, remove or split blockers and re-baseline the next commitment to the last 3-sprint run-rate"}
+    - {fix_type: "Resource change", term: "Long", owner: "Delivery Manager", effort: "Medium", action: "Check whether sustained velocity loss is a capacity problem (leave, attrition, part-time allocation) and plan staffing for the coming 2-3 sprints"}
 story_completion_pct:
   keywords: committed completed carry-over spillover planning estimate
   actions:
-    - {action: "Right-size sprint commitments to demonstrated capacity and enforce a ready-definition so only estimated, unblocked stories enter the sprint", owner: "Product Owner + Scrum Master", effort: "Low", horizon: "Next planning"}
-    - {action: "Hold a mid-sprint scope check; move at-risk stories out early rather than carrying them over", owner: "Scrum Master", effort: "Low", horizon: "This sprint"}
+    - {fix_type: "Process & planning", term: "Short", owner: "Product Owner + Scrum Master", effort: "Low", action: "Right-size sprint commitments to demonstrated capacity and enforce a definition of ready so only estimated, unblocked stories enter the sprint"}
+    - {fix_type: "Process & planning", term: "Long", owner: "Scrum Master", effort: "Medium", action: "Improve estimation: refinement sessions, story splitting, reference-story sizing; track say-do ratio every sprint"}
 scope_change_pct:
   keywords: scope change request CR added requirement creep
   actions:
-    - {action: "Freeze scope for the next sprint and route every addition through a change-control gate with a stated trade-off (what drops out)", owner: "Product Owner", effort: "Low", horizon: "This sprint"}
-    - {action: "Re-estimate cumulative change requests and agree the schedule/budget impact with the sponsor before accepting more", owner: "Project Manager", effort: "Medium", horizon: "2 sprints"}
+    - {fix_type: "Scope & change control", term: "Short", owner: "Product Owner", effort: "Low", action: "Freeze scope for the next sprint and route every addition through change control with a stated trade-off (what drops out)"}
+    - {fix_type: "Governance & escalation", term: "Long", owner: "Project Manager", effort: "Medium", action: "Re-estimate cumulative change requests and agree the schedule and budget impact with the sponsor before accepting more"}
 schedule_variance_days:
   keywords: milestone slip delay late critical path replan
   actions:
-    - {action: "Re-plan the critical path, identify what can be descoped or parallelised, and take a recovery plan to the steering committee", owner: "Project Manager", effort: "Medium", horizon: "This sprint"}
-    - {action: "Agree an explicit scope/date trade-off with the sponsor now, before the next milestone is missed", owner: "Sponsor + PM", effort: "Medium", horizon: "2 sprints"}
+    - {fix_type: "Process & planning", term: "Short", owner: "Project Manager", effort: "Medium", action: "Re-plan the critical path, identify what can be descoped or parallelised and take a recovery plan to the steering committee"}
+    - {fix_type: "Scope & change control", term: "Long", owner: "Sponsor + PM", effort: "Medium", action: "Agree an explicit scope/date trade-off now, before the next milestone is missed (reduce scope, add capacity or move the date)"}
 budget_variance_pct:
   keywords: budget cost overrun burn forecast EAC contingency
   actions:
-    - {action: "Refresh the estimate-at-completion, identify the cost lines driving the variance and agree contingency use or scope reduction with the budget owner", owner: "Project Manager + Finance", effort: "Medium", horizon: "This sprint"}
-    - {action: "Put a weekly burn-vs-plan check in the status report until the variance is below 5%", owner: "Project Manager", effort: "Low", horizon: "Ongoing"}
+    - {fix_type: "Budget & finance", term: "Short", owner: "Project Manager + Finance", effort: "Medium", action: "Refresh the estimate-at-completion, identify the cost lines driving the variance and agree contingency use with the budget owner"}
+    - {fix_type: "Scope & change control", term: "Long", owner: "Project Manager", effort: "Medium", action: "Reduce or defer scope, or re-baseline the budget formally through change control if the overrun is structural"}
 commit_activity_pct:
   keywords: commits activity engineering throughput repository
   actions:
-    - {action: "Check whether engineering effort is blocked (environments, access, unclear requirements) and unblock; confirm people are allocated to build work", owner: "Tech Lead", effort: "Low", horizon: "This sprint"}
+    - {fix_type: "Coding & engineering", term: "Short", owner: "Tech Lead", effort: "Low", action: "Check whether engineers are blocked (environments, access, unclear requirements) and unblock; confirm people are allocated to build work"}
+    - {fix_type: "Resource change", term: "Long", owner: "Delivery Manager", effort: "Medium", action: "Review allocation: confirm build capacity against plan and rebalance people between workstreams"}
 pr_cycle_time_hrs:
   keywords: pull request review merge cycle time reviewer
   actions:
-    - {action: "Set a review SLA (first review within one working day), rotate a daily reviewer and cap PR size", owner: "Tech Lead", effort: "Low", horizon: "This sprint"}
+    - {fix_type: "Process & planning", term: "Short", owner: "Tech Lead", effort: "Low", action: "Set a review SLA (first review within one working day), rotate a daily reviewer and cap pull-request size"}
+    - {fix_type: "Tooling & automation", term: "Long", owner: "Tech Lead", effort: "Medium", action: "Automate checks (lint, tests, review assignment) so reviewers focus on design, and track PR cycle time as a team metric"}
 code_issue_density:
   keywords: static analysis issues code smells sonar findings
   actions:
-    - {action: "Make the static-analysis quality gate blocking for new code and schedule a fix-up pass on critical findings", owner: "Tech Lead", effort: "Medium", horizon: "2 sprints"}
+    - {fix_type: "Coding & engineering", term: "Short", owner: "Tech Lead", effort: "Medium", action: "Schedule a fix-up pass on critical and high static-analysis findings in the hotspots"}
+    - {fix_type: "Tooling & automation", term: "Long", owner: "Tech Lead", effort: "Medium", action: "Make the static-analysis quality gate blocking for new code and add coding standards to the definition of done"}
 tech_debt_ratio_pct:
   keywords: technical debt refactor remediation legacy
   actions:
-    - {action: "Reserve 15-20% of sprint capacity for debt remediation, starting with the highest-interest items on the debt register", owner: "Tech Lead + Product Owner", effort: "Medium", horizon: "Next 3 sprints"}
+    - {fix_type: "Coding & engineering", term: "Long", owner: "Tech Lead + Product Owner", effort: "Medium", action: "Reserve 15-20% of sprint capacity for debt remediation, starting with the highest-interest items on the debt register"}
+    - {fix_type: "Process & planning", term: "Short", owner: "Tech Lead", effort: "Low", action: "Triage the debt register: tag items that block delivery and agree an owner and date for each"}
 defect_density_per_100sp:
   keywords: defects bugs quality escaped regression root cause
   actions:
-    - {action: "Run a defect root-cause review on the top defect clusters; add acceptance-test and code-review gates where the defects originate", owner: "QA Lead", effort: "Medium", horizon: "2 sprints"}
-    - {action: "Stop-the-line on Critical/Major defects: no new feature work for the affected component until they are fixed", owner: "Delivery Lead", effort: "Medium", horizon: "This sprint"}
+    - {fix_type: "QA cycle & testing", term: "Short", owner: "QA Lead", effort: "Medium", action: "Add an extra QA cycle or defect bash on the highest-defect components and stop new feature work there until Critical/Major defects are fixed"}
+    - {fix_type: "Coding & engineering", term: "Long", owner: "Tech Lead", effort: "Medium", action: "Run a root-cause review of the top defect clusters and add code-review and acceptance-test gates where defects originate"}
 defect_leakage_pct:
   keywords: leakage UAT production escaped defects environment testing
   actions:
-    - {action: "Strengthen pre-UAT testing: add regression for the escaped areas, exit criteria per environment and a pre-release defect-bash", owner: "QA Lead", effort: "Medium", horizon: "2 sprints"}
+    - {fix_type: "QA cycle & testing", term: "Short", owner: "QA Lead", effort: "Medium", action: "Add pre-UAT regression for the escaped areas and a release exit checklist per environment"}
+    - {fix_type: "Tooling & automation", term: "Long", owner: "QA Lead", effort: "High", action: "Shift testing left: automate regression in CI and strengthen test-environment parity with production"}
 test_coverage_pct:
   keywords: coverage unit tests testing gap
   actions:
-    - {action: "Enforce a coverage gate on new code (>=80%) and assign test-writing for the lowest-coverage components first", owner: "Tech Lead + QA Lead", effort: "Medium", horizon: "2-3 sprints"}
+    - {fix_type: "Coding & engineering", term: "Short", owner: "Tech Lead", effort: "Medium", action: "Assign test-writing for the lowest-coverage components and require tests with every new pull request"}
+    - {fix_type: "Tooling & automation", term: "Long", owner: "Tech Lead + QA Lead", effort: "Medium", action: "Enforce a coverage gate on new code (80% is a common target) in the pipeline"}
 automation_coverage_pct:
   keywords: automation regression automated tests manual
   actions:
-    - {action: "Automate the highest-risk regression flows first and run them in CI on every merge", owner: "QA Lead", effort: "High", horizon: "3-4 sprints"}
+    - {fix_type: "Tooling & automation", term: "Long", owner: "QA Lead", effort: "High", action: "Automate the highest-risk regression flows first and run them in CI on every merge"}
+    - {fix_type: "Training & skills", term: "Short", owner: "QA Lead", effort: "Low", action: "Upskill or add an SDET to unblock the automation backlog"}
 team_utilization_pct:
   keywords: overtime overload utilisation capacity burnout workload
   actions:
-    - {action: "Rebalance workload: cap sustained utilisation near 85-95%, move work off overloaded people and review staffing for the next 2 sprints", owner: "Resource Manager", effort: "Medium", horizon: "This sprint"}
+    - {fix_type: "Resource change", term: "Short", owner: "Resource Manager", effort: "Medium", action: "Rebalance workload: move work off overloaded people, cap sustained utilisation near 85-95% and review staffing for the next 2 sprints"}
+    - {fix_type: "Process & planning", term: "Long", owner: "Delivery Manager", effort: "Medium", action: "Plan capacity with buffers for leave and unplanned work; flag sustained overtime early"}
 attrition_rate_pct:
   keywords: resignation attrition leaving exit retention backfill
   actions:
-    - {action: "Open a backfill now, document the leaver's knowledge, and run retention conversations with the remaining critical people", owner: "Delivery Manager + HR", effort: "Medium", horizon: "This sprint"}
+    - {fix_type: "Resource change", term: "Short", owner: "Delivery Manager + HR", effort: "Medium", action: "Open a backfill now, document the leaver's knowledge and hand over critical work"}
+    - {fix_type: "Stakeholder & communication", term: "Long", owner: "Delivery Manager", effort: "Medium", action: "Run retention conversations with the remaining critical people and address the causes raised in pulse surveys"}
 skill_gap_index:
   keywords: skill gap training expertise capability onboarding
   actions:
-    - {action: "Pair or bring in specialist capacity for the critical skill gaps and schedule targeted training; reassign work that depends on the missing skill", owner: "Resource Manager", effort: "Medium", horizon: "2 sprints"}
+    - {fix_type: "Resource change", term: "Short", owner: "Resource Manager", effort: "Medium", action: "Bring in specialist capacity or pair for the critical skill gaps and reassign work that depends on the missing skill"}
+    - {fix_type: "Training & skills", term: "Long", owner: "Resource Manager", effort: "Medium", action: "Schedule targeted training and certification for the identified gaps"}
 resource_availability_pct:
   keywords: availability allocation leave shared capacity staffing
   actions:
-    - {action: "Confirm committed allocation with line managers, plan around known absences and request backfill for shared or part-time critical roles", owner: "Resource Manager", effort: "Low", horizon: "This sprint"}
+    - {fix_type: "Resource change", term: "Short", owner: "Resource Manager", effort: "Low", action: "Confirm committed allocation with line managers, plan around known absences and request backfill for shared or part-time critical roles"}
+    - {fix_type: "Process & planning", term: "Long", owner: "Delivery Manager", effort: "Medium", action: "Negotiate dedicated allocation for critical roles for the remainder of the project"}
 escalation_score:
   keywords: escalation sponsor escalated blocked decision steering
   actions:
-    - {action: "Close open escalations: assign a decision owner and date for each and review them in the weekly sponsor sync", owner: "Project Manager", effort: "Low", horizon: "This sprint"}
+    - {fix_type: "Governance & escalation", term: "Short", owner: "Project Manager", effort: "Low", action: "Close open escalations: assign a decision owner and a date for each and review them in a weekly sponsor sync"}
+    - {fix_type: "Governance & escalation", term: "Long", owner: "Sponsor", effort: "Medium", action: "Fix the underlying cause of repeat escalations (decision rights, dependencies on other teams) and agree a standing decision forum"}
 complaint_score:
   keywords: complaint dissatisfaction feedback stakeholder unhappy client concern
   actions:
-    - {action: "Hold a stakeholder reset meeting, agree a visible improvement plan for the top complaints and report progress each sprint", owner: "Project Manager + Account Lead", effort: "Low", horizon: "This sprint"}
+    - {fix_type: "Stakeholder & communication", term: "Short", owner: "Project Manager + Account Lead", effort: "Low", action: "Hold a stakeholder reset meeting, acknowledge the top complaints and agree a visible improvement plan"}
+    - {fix_type: "Stakeholder & communication", term: "Long", owner: "Account Lead", effort: "Medium", action: "Add a regular stakeholder satisfaction pulse (CSAT/NPS) and report progress on complaints every sprint review"}
 collaboration_index:
   keywords: collaboration communication meetings response chat
   actions:
-    - {action: "Re-establish team rhythm: fix meeting attendance, agree response-time norms and reduce after-hours coordination", owner: "Scrum Master", effort: "Low", horizon: "This sprint"}
+    - {fix_type: "Process & planning", term: "Short", owner: "Scrum Master", effort: "Low", action: "Re-establish team rhythm: fix meeting attendance and agree response-time norms"}
+    - {fix_type: "Stakeholder & communication", term: "Long", owner: "Delivery Manager", effort: "Medium", action: "Reduce after-hours coordination, improve documentation habits and review team health in retros"}

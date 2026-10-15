@@ -1,0 +1,7 @@
+release_id,release_name,baseline_start,baseline_end,target_epic_ids,revision_no,revision_date,revised_by,revision_reason
+REL-01,Release 1 - Loan Origination MVP,2025-09-01,2025-10-26,"EPIC-01,EPIC-02,EPIC-03,EPIC-12",0,2025-09-01,EMP-100,Initial baseline
+REL-01,Release 1 - Loan Origination MVP,2025-09-01,2025-10-30,"EPIC-01,EPIC-02,EPIC-03,EPIC-12",1,2025-10-19,EMP-100,Re-baselined due to slippage (4 days) - see risk/CR register
+REL-02,Release 2 - Credit Decisioning & Disbursement,2025-09-01,2026-01-18,"EPIC-04,EPIC-05,EPIC-06,EPIC-07",0,2025-09-01,EMP-100,Initial baseline
+REL-02,Release 2 - Credit Decisioning & Disbursement,2025-09-01,2026-02-05,"EPIC-04,EPIC-05,EPIC-06,EPIC-07",1,2026-01-11,EMP-100,Re-baselined due to slippage (18 days) - see risk/CR register
+REL-03,"Release 3 - Collections, Compliance & GA",2025-09-01,2026-04-12,"EPIC-08,EPIC-09,EPIC-10,EPIC-11",0,2025-09-01,EMP-100,Initial baseline
+REL-03,"Release 3 - Collections, Compliance & GA",2025-09-01,2026-04-23,"EPIC-08,EPIC-09,EPIC-10,EPIC-11",1,2026-04-05,EMP-100,Re-baselined due to slippage (11 days) - see risk/CR register

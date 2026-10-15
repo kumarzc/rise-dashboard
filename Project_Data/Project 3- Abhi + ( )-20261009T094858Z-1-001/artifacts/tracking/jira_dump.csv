@@ -1,0 +1,56 @@
+Key,Summary,Type,Status,Priority,Assignee,Sprint,Story Points,Created,Updated,Due Date,Epic Link,Labels
+KAI-1,Email Qualification & Case Intake,Epic,In Progress,Highest,Priya Nair,,34,2026-06-08,2026-09-04,2026-09-25,,phase-0
+KAI-2,Agentic Fan-out Orchestration,Epic,In Progress,Highest,Wei Chen,,21,2026-06-08,2026-09-05,2026-10-09,,phase-1
+KAI-3,BU System Integrations (n8n),Epic,In Progress,High,Rajesh Patel,,55,2026-06-08,2026-09-05,2026-10-23,,phase-2
+KAI-4,Case Closure & Requester Communication,Epic,To Do,High,Amelia Brooks,,18,2026-06-15,2026-08-20,2026-11-20,,phase-4
+KAI-5,Privacy Office Console Audit & Compliance,Epic,In Progress,High,Luca Moretti,,29,2026-06-08,2026-09-03,2026-11-06,,console
+KAI-10,Classify inbound mailbox emails as opt-out vs other,Story,Done,High,Tomasz Kowalski,Sprint 4,8,2026-06-22,2026-07-30,2026-07-31,KAI-1,ml
+KAI-11,Extract requester email identity X from qualified emails,Story,Done,High,Tomasz Kowalski,Sprint 5,5,2026-06-22,2026-08-13,2026-08-14,KAI-1,ml
+KAI-12,Create case record and spreadsheet tab for X,Story,Done,Medium,Sarah O'Connor,Sprint 5,5,2026-06-22,2026-08-14,2026-08-14,KAI-1,intake
+KAI-13,HITL review queue for low-confidence classifications,Story,Done,High,Amelia Brooks,Sprint 6,8,2026-07-06,2026-08-27,2026-08-28,KAI-1,hitl
+KAI-14,Mailbox polling and Microsoft Graph connector,Story,Done,Medium,Sarah O'Connor,Sprint 3,5,2026-06-15,2026-07-16,2026-07-17,KAI-1,graph
+KAI-15,False-negative audit sampling for missed opt-outs,Story,In Progress,High,Daniel Okonkwo,Sprint 7,5,2026-08-03,2026-09-05,2026-09-11,KAI-1,compliance
+KAI-16,Handle multi-product SSO identities (same person different product emails),Story,To Do,High,Tomasz Kowalski,Sprint 8,8,2026-08-17,2026-09-02,2026-09-25,KAI-1,sso
+KAI-17,Training set labelling of 18 months of privacyoffice mailbox,Task,Done,Medium,Tomasz Kowalski,Sprint 3,5,2026-06-15,2026-07-16,2026-07-17,KAI-1,ml
+KAI-18,Prompt and model eval harness for qualification F1,Task,Done,Medium,Tomasz Kowalski,Sprint 4,3,2026-06-22,2026-07-29,2026-07-31,KAI-1,ml
+KAI-19,Deduplicate repeat opt-out requests for same X,Task,In Progress,Low,Sarah O'Connor,Sprint 7,3,2026-08-17,2026-09-04,2026-09-11,KAI-1,intake
+KAI-20,Orchestrator agent to spawn per-BU work items,Story,In Progress,Highest,Wei Chen,Sprint 7,8,2026-07-20,2026-09-05,2026-09-11,KAI-2,orchestrator
+KAI-21,BU agent contract (input X output DELETED|CROSSED|NA + timestamp),Story,Done,High,Wei Chen,Sprint 6,5,2026-07-20,2026-08-26,2026-08-28,KAI-2,contract
+KAI-22,Eliminate Phase 3 chasing — SLA timers and auto-nudge,Story,To Do,High,Wei Chen,Sprint 9,5,2026-07-20,2026-08-28,2026-10-09,KAI-2,phase-3
+KAI-23,Fan-out idempotency and retry policy,Story,In Progress,Medium,Sarah O'Connor,Sprint 7,5,2026-08-03,2026-09-04,2026-09-11,KAI-2,orchestrator
+KAI-24,Shared spreadsheet S dual-write during transition,Story,In Progress,Medium,Amelia Brooks,Sprint 7,5,2026-07-06,2026-09-03,2026-09-11,KAI-2,transition
+KAI-30,n8n workflow skeleton for BU lookup/mutate/report,Story,Done,High,Rajesh Patel,Sprint 5,8,2026-07-06,2026-08-13,2026-08-14,KAI-3,n8n
+KAI-31,nzNews CRM (Salesforce) connector — search suppress report,Story,Done,Highest,Rajesh Patel,Sprint 6,8,2026-07-06,2026-08-28,2026-08-28,KAI-3,salesforce
+KAI-32,nzRadio mailing list (Braze) connector,Story,In Progress,High,Rajesh Patel,Sprint 7,8,2026-07-20,2026-09-05,2026-09-11,KAI-3,braze
+KAI-33,nzVideo CLM / Adobe Campaign connector,Story,In Progress,High,Rajesh Patel,Sprint 7,8,2026-07-20,2026-09-04,2026-09-11,KAI-3,adobe
+KAI-34,Marketing Cloud / corporate newsletter lists,Story,To Do,High,Rajesh Patel,Sprint 8,5,2026-07-20,2026-08-28,2026-09-25,KAI-3,eloqua
+KAI-35,Events and ticketing mailing lists,Story,To Do,Medium,Sarah O'Connor,Sprint 8,5,2026-07-20,2026-08-28,2026-09-25,KAI-3,events
+KAI-36,Advertising / sales outreach CRM,Story,To Do,Medium,Rajesh Patel,Sprint 9,5,2026-07-20,2026-08-28,2026-10-09,KAI-3,sales-cloud
+KAI-37,Customer Care Zendesk suppressions,Story,To Do,Medium,Amelia Brooks,Sprint 9,5,2026-07-20,2026-08-28,2026-10-09,KAI-3,zendesk
+KAI-38,Regional News / Sports / Lifestyle shared Mailchimp,Story,To Do,Medium,Rajesh Patel,Sprint 10,5,2026-07-20,2026-08-28,2026-10-23,KAI-3,mailchimp
+KAI-39,Partnerships and B2B lists (no API — RPA fallback),Story,To Do,High,Wei Chen,Sprint 10,8,2026-07-20,2026-08-28,2026-10-23,KAI-3,rpa
+KAI-40,CRM change-freeze conflict with Grant Holloway,Task,In Progress,High,Rajesh Patel,Sprint 7,3,2026-08-24,2026-09-05,2026-09-11,KAI-3,salesforce
+KAI-41,Credential vault for 15 BU system secrets,Story,Done,Highest,Sarah O'Connor,Sprint 4,5,2026-06-22,2026-07-30,2026-07-31,KAI-3,security
+KAI-42,Mutation dry-run mode (no write) for UAT,Story,Done,High,Hannah Kim,Sprint 6,3,2026-07-20,2026-08-27,2026-08-28,KAI-3,uat
+KAI-50,Compile BU action summary for Privacy Office,Story,To Do,High,Amelia Brooks,Sprint 10,5,2026-08-03,2026-08-20,2026-10-23,KAI-4,closure
+KAI-51,Draft requester confirmation email for PO review,Story,To Do,High,Luca Moretti,Sprint 10,5,2026-08-03,2026-08-20,2026-10-23,KAI-4,closure
+KAI-52,Close thread with BUs and archive case,Story,To Do,Medium,Amelia Brooks,Sprint 11,3,2026-08-03,2026-08-20,2026-11-06,KAI-4,closure
+KAI-53,30-day SLA clock and legal hold on overdue cases,Story,To Do,Highest,Wei Chen,Sprint 8,5,2026-08-03,2026-09-01,2026-09-25,KAI-4,sla
+KAI-60,Privacy Office console — case list and status by BU,Story,In Progress,High,Amelia Brooks,Sprint 7,8,2026-07-06,2026-09-05,2026-09-11,KAI-5,console
+KAI-61,Audit log (who/what/when for every mutation),Story,In Progress,Highest,Sarah O'Connor,Sprint 7,8,2026-07-06,2026-09-04,2026-09-11,KAI-5,audit
+KAI-62,Role-based access (PO champion auditor AI CoE),Story,Done,High,Amelia Brooks,Sprint 5,5,2026-07-06,2026-08-13,2026-08-14,KAI-5,rbac
+KAI-63,Evidence pack export for OPC / Privacy Act request,Story,To Do,High,Daniel Okonkwo,Sprint 11,5,2026-07-20,2026-08-20,2026-11-06,KAI-5,compliance
+KAI-64,Accessibility and PO console UX for Fiona's team,Story,In Progress,Medium,Luca Moretti,Sprint 7,5,2026-07-20,2026-09-03,2026-09-11,KAI-5,a11y
+KAI-65,NZ data residency — no PII leaves Auckland region,Story,Done,Highest,Wei Chen,Sprint 3,5,2026-06-15,2026-07-16,2026-07-17,KAI-5,residency
+KAI-70,Classifier labels complaint emails as opt-out (false positive),Bug,In Progress,High,Tomasz Kowalski,Sprint 7,3,2026-08-31,2026-09-05,2026-09-11,KAI-1,ml
+KAI-71,nzNews Salesforce suppress writes to wrong business unit,Bug,Review,Highest,Rajesh Patel,Sprint 7,5,2026-09-01,2026-09-05,2026-09-08,KAI-3,salesforce
+KAI-72,Spreadsheet dual-write duplicates tabs when Graph retry fires,Bug,To Do,Medium,Sarah O'Connor,Sprint 7,2,2026-09-02,2026-09-04,2026-09-11,KAI-1,graph
+KAI-73,Console times out loading 15-BU matrix,Bug,To Do,Low,Amelia Brooks,Sprint 8,2,2026-09-03,2026-09-03,2026-09-25,KAI-5,console
+KAI-80,Sprint 7 UAT with Helen Croft (nzNews),Task,In Progress,High,Hannah Kim,Sprint 7,3,2026-08-24,2026-09-05,2026-09-11,KAI-3,uat
+KAI-81,Threat model for mailbox to LLM pipeline,Task,Done,High,Wei Chen,Sprint 4,5,2026-06-22,2026-07-30,2026-07-31,KAI-5,security
+KAI-82,Runbook for Privacy Office hypercare,Task,To Do,Medium,James MacKenzie,Sprint 12,3,2026-08-17,2026-08-20,2026-11-20,KAI-5,handover
+KAI-83,Legal review of automated DELETE vs CROSSED semantics,Task,In Progress,Highest,Daniel Okonkwo,Sprint 7,5,2026-08-10,2026-09-04,2026-09-18,KAI-3,legal
+KAI-84,Labelling guidelines v2 after Fiona Walsh feedback,Task,Done,Medium,Priya Nair,Sprint 5,2,2026-07-27,2026-08-12,2026-08-14,KAI-1,ml
+KAI-85,BigQuery audience-list legal determination (BU 10),Task,To Do,Medium,Anaru Te Rangi,Sprint 8,2,2026-08-24,2026-09-01,2026-09-25,KAI-3,legal
+KAI-86,Load test intake at 50 cases/day,Task,To Do,Medium,Hannah Kim,Sprint 11,3,2026-08-17,2026-08-20,2026-11-06,KAI-1,nfr
+KAI-87,te reo Māori qualification coverage,Story,To Do,Medium,Tomasz Kowalski,Sprint 8,5,2026-08-28,2026-09-04,2026-09-25,KAI-1,i18n

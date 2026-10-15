@@ -1,0 +1,13 @@
+sprint_number,baseline_start,baseline_end,length_days,sprint_id,health,slip_days,actual_end,actual_start,release_id,sprint_goal,project_id
+1,2026-01-05,2026-01-16,14,SPR-01,Green,0,2026-01-16,2026-01-05,,"Platform foundation, catalogue listing & PDP",PRJ-SS01
+2,2026-01-19,2026-01-30,14,SPR-02,Green,0,2026-01-30,2026-01-19,,"Search, cart basics and CI quality gates",PRJ-SS01
+3,2026-02-02,2026-02-13,14,SPR-03,Green,0,2026-02-13,2026-02-02,,"Cart completion, accounts & registration",PRJ-SS01
+4,2026-02-16,2026-02-27,14,SPR-04,Amber,0,2026-02-27,2026-02-16,REL-01,"SSO, wishlist and REL-01 hardening",PRJ-SS01
+5,2026-03-02,2026-03-13,14,SPR-05,Green,0,2026-03-13,2026-03-02,,Checkout flow and tokenised card payments,PRJ-SS01
+6,2026-03-16,2026-03-27,14,SPR-06,Green,0,2026-03-27,2026-03-16,,OMS order export & status sync,PRJ-SS01
+7,2026-03-30,2026-04-10,14,SPR-07,Green,0,2026-04-10,2026-03-30,,"3-D Secure, wallets, click-and-collect",PRJ-SS01
+8,2026-04-13,2026-04-24,14,SPR-08,Amber,0,2026-04-24,2026-04-13,REL-02,"REL-02 hardening, performance fixes, BNPL (CR-001)",PRJ-SS01
+9,2026-04-27,2026-05-08,14,SPR-09,Green,0,2026-05-08,2026-04-27,,REL-02 stabilisation; loyalty earn/redeem,PRJ-SS01
+10,2026-05-11,2026-05-22,14,SPR-10,Green,0,2026-05-22,2026-05-11,,Promotions engine & recommendations,PRJ-SS01
+11,2026-05-25,2026-06-05,14,SPR-11,Green,0,2026-06-05,2026-05-25,,"Personalisation, load test to 2x peak",PRJ-SS01
+12,2026-06-08,2026-06-19,14,SPR-12,Green,0,2026-06-19,2026-06-08,REL-03,"GA hardening, cutover and hypercare readiness",PRJ-SS01

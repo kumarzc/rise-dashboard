@@ -1,0 +1,11 @@
+skill_id,skill_name,category,proficiency_scale
+SK-01,Java / Spring Boot,Engineering,1-5
+SK-02,React / TypeScript,Engineering,1-5
+SK-03,Azure Cloud,Platform,1-5
+SK-04,Credit Risk / Underwriting Domain,Domain (BFSI),1-5
+SK-05,RBI / AML Regulatory Compliance,Domain (BFSI),1-5
+SK-06,Test Automation (Selenium),Quality,1-5
+SK-07,Core Banking Integration,Domain (BFSI),1-5
+SK-08,DevOps / CI-CD,Platform,1-5
+SK-09,Business Analysis,Delivery,1-5
+SK-10,UX Design,Delivery,1-5

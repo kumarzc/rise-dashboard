@@ -1,0 +1,61 @@
+change_id,work_item_id,change_type,change_date,old_value,new_value,sprint_id,initiated_by,reason
+CHG-0001,WI-0030,Removed,2025-09-10,5,8,SPR-01,EMP-101,Underestimated complexity
+CHG-0002,WI-0030,Re-prioritized,2025-09-10,8,2,SPR-01,EMP-100,Dependency discovered
+CHG-0003,WI-0026,Scope expanded,2025-09-24,5,5,SPR-02,EMP-100,Dependency discovered
+CHG-0004,WI-0248,Re-estimated,2025-09-16,3,3,SPR-02,EMP-100,Dependency discovered
+CHG-0005,WI-0024,Re-estimated,2025-10-05,5,5,SPR-03,EMP-100,Underestimated complexity
+CHG-0006,WI-0083,Re-prioritized,2025-10-07,2,13,SPR-03,EMP-102,Reprioritized by PO
+CHG-0007,WI-0084,Added mid-sprint,2025-10-22,8,2,SPR-04,EMP-100,Underestimated complexity
+CHG-0008,WI-0016,Re-prioritized,2025-10-17,5,13,SPR-04,EMP-100,Reprioritized by PO
+CHG-0009,WI-0165,Re-prioritized,2025-10-20,1,3,SPR-04,EMP-100,Compliance requirement change
+CHG-0010,WI-0149,Added mid-sprint,2025-11-04,8,2,SPR-05,EMP-100,Compliance requirement change
+CHG-0011,WI-0118,Added mid-sprint,2025-11-06,8,2,SPR-05,EMP-102,Client clarification
+CHG-0012,WI-0121,Split,2025-11-02,2,2,SPR-05,EMP-102,Underestimated complexity
+CHG-0013,WI-0115,Added mid-sprint,2025-11-07,1,13,SPR-05,EMP-101,Dependency discovered
+CHG-0014,WI-0102,Added mid-sprint,2025-11-02,5,2,SPR-05,EMP-101,Client clarification
+CHG-0015,WI-0160,Scope expanded,2025-11-08,5,13,SPR-05,EMP-102,Underestimated complexity
+CHG-0016,WI-0122,Added mid-sprint,2025-11-10,2,3,SPR-05,EMP-101,Client clarification
+CHG-0017,WI-0095,Added mid-sprint,2025-11-06,2,3,SPR-05,EMP-100,Reprioritized by PO
+CHG-0018,WI-0177,Removed,2025-12-02,1,5,SPR-06,EMP-102,Dependency discovered
+CHG-0019,WI-0140,Added mid-sprint,2025-11-25,8,5,SPR-06,EMP-101,Reprioritized by PO
+CHG-0020,WI-0144,Re-prioritized,2025-11-24,5,3,SPR-06,EMP-102,Underestimated complexity
+CHG-0021,WI-0131,Scope expanded,2025-12-01,1,5,SPR-06,EMP-101,Reprioritized by PO
+CHG-0022,WI-0140,Re-prioritized,2025-12-02,1,13,SPR-06,EMP-102,Compliance requirement change
+CHG-0023,WI-0116,Re-prioritized,2025-11-30,1,5,SPR-06,EMP-102,Underestimated complexity
+CHG-0024,WI-0132,Added mid-sprint,2025-11-30,1,3,SPR-06,EMP-100,Compliance requirement change
+CHG-0025,WI-0110,Re-prioritized,2025-11-25,2,5,SPR-06,EMP-102,Underestimated complexity
+CHG-0026,WI-0111,Added mid-sprint,2025-11-26,5,13,SPR-06,EMP-100,Reprioritized by PO
+CHG-0027,WI-0109,Split,2025-12-28,8,3,SPR-07,EMP-102,Client clarification
+CHG-0028,WI-0178,Re-estimated,2025-12-20,3,5,SPR-07,EMP-101,Compliance requirement change
+CHG-0029,WI-0105,Re-estimated,2025-12-22,8,13,SPR-07,EMP-100,Compliance requirement change
+CHG-0030,WI-0123,Re-prioritized,2025-12-20,3,3,SPR-07,EMP-100,Underestimated complexity
+CHG-0031,WI-0197,Added mid-sprint,2025-12-19,3,13,SPR-07,EMP-100,Underestimated complexity
+CHG-0032,WI-0187,Added mid-sprint,2025-12-27,5,3,SPR-07,EMP-101,Underestimated complexity
+CHG-0033,WI-0105,Scope expanded,2025-12-26,5,5,SPR-07,EMP-101,Dependency discovered
+CHG-0034,WI-0109,Scope expanded,2025-12-23,8,2,SPR-07,EMP-100,Underestimated complexity
+CHG-0035,WI-0125,Added mid-sprint,2025-12-20,1,3,SPR-07,EMP-102,Reprioritized by PO
+CHG-0036,WI-0176,Scope expanded,2025-12-26,1,13,SPR-07,EMP-100,Reprioritized by PO
+CHG-0037,WI-0199,Added mid-sprint,2026-01-14,2,5,SPR-08,EMP-101,Dependency discovered
+CHG-0038,WI-0098,Re-prioritized,2026-01-22,5,3,SPR-08,EMP-100,Client clarification
+CHG-0039,WI-0150,Re-prioritized,2026-01-20,2,8,SPR-08,EMP-102,Compliance requirement change
+CHG-0040,WI-0146,Scope expanded,2026-01-15,2,3,SPR-08,EMP-102,Compliance requirement change
+CHG-0041,WI-0167,Removed,2026-01-15,8,8,SPR-08,EMP-101,Dependency discovered
+CHG-0042,WI-0098,Removed,2026-01-14,2,8,SPR-08,EMP-101,Client clarification
+CHG-0043,WI-0189,Re-estimated,2026-01-15,3,8,SPR-08,EMP-102,Reprioritized by PO
+CHG-0044,WI-0202,Scope expanded,2026-01-22,5,3,SPR-08,EMP-102,Compliance requirement change
+CHG-0045,WI-0104,Added mid-sprint,2026-01-19,1,13,SPR-08,EMP-102,Client clarification
+CHG-0046,WI-0198,Split,2026-02-11,3,5,SPR-09,EMP-101,Reprioritized by PO
+CHG-0047,WI-0196,Added mid-sprint,2026-02-15,3,5,SPR-09,EMP-101,Dependency discovered
+CHG-0048,WI-0217,Re-prioritized,2026-03-05,1,13,SPR-10,EMP-101,Dependency discovered
+CHG-0049,WI-0203,Re-prioritized,2026-03-09,8,5,SPR-10,EMP-102,Compliance requirement change
+CHG-0050,WI-0200,Re-estimated,2026-03-08,5,8,SPR-10,EMP-101,Compliance requirement change
+CHG-0051,WI-0203,Re-estimated,2026-03-01,2,2,SPR-10,EMP-102,Underestimated complexity
+CHG-0052,WI-0186,Re-estimated,2026-03-26,8,5,SPR-11,EMP-100,Dependency discovered
+CHG-0053,WI-0233,Removed,2026-03-21,2,13,SPR-11,EMP-102,Reprioritized by PO
+CHG-0054,WI-0211,Re-prioritized,2026-03-28,1,13,SPR-11,EMP-102,Dependency discovered
+CHG-0055,WI-0223,Re-estimated,2026-03-20,1,2,SPR-11,EMP-100,Underestimated complexity
+CHG-0056,WI-0233,Re-prioritized,2026-03-22,3,13,SPR-11,EMP-101,Dependency discovered
+CHG-0057,WI-0206,Re-estimated,2026-03-20,5,8,SPR-11,EMP-101,Underestimated complexity
+CHG-0058,WI-0180,Re-prioritized,2026-04-06,1,8,SPR-12,EMP-100,Client clarification
+CHG-0059,WI-0181,Added mid-sprint,2026-04-05,5,2,SPR-12,EMP-100,Underestimated complexity
+CHG-0060,WI-0181,Re-estimated,2026-04-07,1,13,SPR-12,EMP-100,Compliance requirement change

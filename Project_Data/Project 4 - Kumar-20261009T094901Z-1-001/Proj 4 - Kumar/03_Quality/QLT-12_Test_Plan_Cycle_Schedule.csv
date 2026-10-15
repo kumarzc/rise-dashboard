@@ -1,0 +1,13 @@
+test_cycle_id,cycle_type,planned_start,planned_end,actual_start,actual_end,entry_criteria_met,exit_criteria_met
+CYC-SPR-01,Sprint regression + functional,2025-09-08,2025-09-14,2025-09-07,2025-09-14,True,True
+CYC-SPR-02,Sprint regression + functional,2025-09-22,2025-09-28,2025-09-21,2025-09-28,True,True
+CYC-SPR-03,Sprint regression + functional,2025-10-06,2025-10-12,2025-10-06,2025-10-13,True,True
+CYC-SPR-04,Sprint regression + functional,2025-10-20,2025-10-26,2025-10-22,2025-10-30,True,False
+CYC-SPR-05,Sprint regression + functional,2025-11-06,2025-11-16,2025-11-11,2025-11-22,True,False
+CYC-SPR-06,Sprint regression + functional,2025-11-27,2025-12-07,2025-12-05,2025-12-17,False,False
+CYC-SPR-07,Sprint regression + functional,2025-12-18,2025-12-28,2025-12-30,2026-01-11,False,False
+CYC-SPR-08,Sprint regression + functional,2026-01-08,2026-01-18,2026-01-24,2026-02-05,False,False
+CYC-SPR-09,Sprint regression + functional,2026-01-29,2026-02-08,2026-02-16,2026-02-26,True,False
+CYC-SPR-10,Sprint regression + functional,2026-02-19,2026-03-01,2026-03-08,2026-03-17,True,False
+CYC-SPR-11,Sprint regression + functional,2026-03-12,2026-03-22,2026-03-26,2026-04-03,True,False
+CYC-SPR-12,Sprint regression + functional,2026-04-02,2026-04-12,2026-04-13,2026-04-23,True,True

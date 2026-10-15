@@ -1,0 +1,5 @@
+assessment_date,skill_id,required_level,available_level,gap,criticality,mitigation,owner,status
+2025-10-31,SK-07,4,2,2,Critical,Expedite backfill hiring; engage architect for interim coverage,EMP-100,Open
+2025-10-31,SK-05,4,2,2,High,BA to complete AML/RBI compliance certification; engage external SME for 2 sprints,EMP-102,Mitigated by SPR-08
+2026-02-06,SK-06,4,3,1,Medium,Upskill QA-02 backfill on Selenium framework,EMP-109,Mitigated by SPR-11
+2025-12-18,SK-07,4,3,1,High,Backfill developer ramp-up via KT sessions with architect,EMP-103,Mitigated by SPR-09

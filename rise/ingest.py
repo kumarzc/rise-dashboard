@@ -26,15 +26,29 @@ def file_catalog(project_id: str, folder: Path) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+LOAD_ERRORS: list[str] = []      # projects found in Project_Data that could not be loaded (shown after a refresh)
+
+
 def load_bundles(only: list[str] | None = None):
     out = []
+    LOAD_ERRORS.clear()
     for p in load_config():
         if only and p["id"] not in only:
             continue
         if p["path"] is None:
-            print(f"  ! {p['id']}: data folder not found for pattern {p['folder']}")
+            msg = f"{p['id']} {p['name']}: data folder not found for pattern {p['folder']}"
+            print("  ! " + msg); LOAD_ERRORS.append(msg)
             continue
-        b = run_adapter(p["adapter"], p["id"], p["code"], p["name"], p["path"])
+        if not p.get("adapter"):
+            msg = f"{p['name']} ({p['folder']}): folder layout not recognised, so it was skipped. Use the artifact-blueprint layout (00_Metadata, 01_Project, ...) or add an adapter."
+            print("  ! " + msg); LOAD_ERRORS.append(msg)
+            continue
+        try:
+            b = run_adapter(p["adapter"], p["id"], p["code"], p["name"], p["path"])
+        except Exception as e:                      # one bad project must not stop the others
+            msg = f"{p['id']} {p['name']}: could not be read ({type(e).__name__}: {str(e)[:140]})"
+            print("  ! " + msg); LOAD_ERRORS.append(msg)
+            continue
         b.master["folder"] = str(p["path"])
         out.append(b)
     if not out:

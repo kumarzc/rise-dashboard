@@ -1,0 +1,17 @@
+metric_name,target_value,warning_threshold,critical_threshold,source,effective_from
+Story completion rate (completed/committed points),90%,80%,70%,Internal baseline,2026-01-05
+Release schedule variance (calendar days),0 days,7 days,14 days,SOW,2026-01-05
+Scope change rate ((added+removed pts)/committed pts),<=5%,10%,15%,SOW,2026-01-05
+"Budget variance (cumulative, cost-to-date vs plan-to-date)",0%,5%,10%,SOW / commercial contract,2026-01-05
+Defect density (defects detected per 100 completed story points),8.0,12.0,16.0,Internal QA standard (project-calibrated),2026-01-05
+Open Sev1+Sev2 defects at sprint end,0,2,4,Definition of Done,2026-01-05
+"Unit test coverage (new code, avg of components released)",80%,65%,50%,Engineering standard,2026-01-05
+Test pass rate (Pass / all executions),95%,90%,85%,Internal QA standard,2026-01-05
+"Automation coverage (regression, cumulative)",70%,50%,35%,Engineering standard,2026-01-05
+CI build success rate,95%,90%,80%,Engineering standard,2026-01-05
+"Defect leakage ((UAT+Prod)/total, by origin release)",<=10%,20%,30%,Internal QA standard,2026-01-05
+Team utilization (logged/available hrs),85-95%,100%,110%,Internal baseline,2026-01-05
+"Attrition rate (annualized, project-to-date)",<=12%,20%,30%,HR benchmark,2026-01-05
+"Team engagement (pulse, 1-5, latest)",4.0,3.5,3.0,HR benchmark,2026-01-05
+Escalation frequency (per sprint),0,2,4,Internal baseline,2026-01-05
+"CSAT score (latest, 1-5)",4.2,3.5,3.0,Contract / relationship review,2026-01-05

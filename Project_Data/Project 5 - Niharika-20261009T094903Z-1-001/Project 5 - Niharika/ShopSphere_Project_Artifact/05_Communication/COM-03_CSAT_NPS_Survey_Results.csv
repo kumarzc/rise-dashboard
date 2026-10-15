@@ -1,0 +1,6 @@
+survey_id,survey_date,respondent_stakeholder_id,csat_score,nps_score,dimension_scores,comments
+CSAT-SPR-04,2026-02-27,Client Sponsor + Product Owner,4.4,40,"Communication: 4.5, Quality: 4.3, Timeliness: 4.3",Good MVP; SSO dependency handled transparently
+CSAT-SPR-06,2026-03-27,Client Sponsor + Product Owner,4.3,38,"Communication: 4.4, Quality: 4.2, Timeliness: 4.3",Steady progress on checkout
+CSAT-SPR-08,2026-04-29,Client Sponsor + Product Owner,3.8,18,"Communication: 4.0, Quality: 3.6, Timeliness: 3.6",Performance issue and 5-day slip; appreciated early warning
+CSAT-SPR-10,2026-05-22,Client Sponsor + Product Owner,4.1,30,"Communication: 4.3, Quality: 4.0, Timeliness: 4.1",Quick hotfix on discount defect
+CSAT-SPR-12,2026-06-19,Client Sponsor + Product Owner,4.6,52,"Communication: 4.6, Quality: 4.5, Timeliness: 4.6",GA on the day; strong finish

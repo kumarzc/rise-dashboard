@@ -1,0 +1,7 @@
+survey_date,team_id,respondent_count,engagement_score,workload_score,clarity_score,manager_score,top_concerns
+2025-09-28,TEAM-LF-01,10,4.2,4.2,4.2,4.2,None significant
+2025-10-30,TEAM-LF-01,12,3.4,3.0,3.4,3.7,"Scope changes, unclear compliance requirements"
+2025-12-17,TEAM-LF-01,12,2.5,3.8,2.4,2.8,"Overtime/burnout, unclear ownership after attrition, release pressure"
+2026-02-05,TEAM-LF-01,14,2.9,3.8,2.7,2.6,"Overtime/burnout, unclear ownership after attrition, release pressure"
+2026-03-17,TEAM-LF-01,12,3.4,3.0,3.2,3.5,"Scope changes, unclear compliance requirements"
+2026-04-23,TEAM-LF-01,12,4.2,4.2,4.2,4.2,None significant

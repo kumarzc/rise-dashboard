@@ -1,0 +1,1271 @@
+timesheet_id,resource_id,work_date,sprint_id,work_item_id,activity_type,hours,billable_flag,approval_status
+TS-000001,EMP-200,2026-01-05,SPR-01,,Project management,7.7,True,Approved
+TS-000002,EMP-200,2026-01-06,SPR-01,,Project management,7.2,True,Approved
+TS-000003,EMP-200,2026-01-07,SPR-01,,Meetings,7.2,True,Approved
+TS-000004,EMP-200,2026-01-08,SPR-01,,Project management,7.2,True,Approved
+TS-000005,EMP-200,2026-01-09,SPR-01,,Meetings,7.7,True,Approved
+TS-000006,EMP-200,2026-01-12,SPR-01,,Meetings,7.6,True,Approved
+TS-000007,EMP-200,2026-01-13,SPR-01,,Project management,7.3,True,Approved
+TS-000008,EMP-200,2026-01-14,SPR-01,,Project management,7.6,True,Approved
+TS-000009,EMP-200,2026-01-15,SPR-01,,Meetings,7.7,True,Approved
+TS-000010,EMP-200,2026-01-16,SPR-01,,Project management,7.3,True,Approved
+TS-000011,EMP-201,2026-01-05,SPR-01,,Impediment removal,7.7,True,Approved
+TS-000012,EMP-201,2026-01-06,SPR-01,,Impediment removal,7.3,True,Approved
+TS-000013,EMP-201,2026-01-07,SPR-01,,Scrum ceremonies,7.3,True,Approved
+TS-000014,EMP-201,2026-01-08,SPR-01,,Scrum ceremonies,7.4,True,Approved
+TS-000015,EMP-201,2026-01-09,SPR-01,,Scrum ceremonies,7.5,True,Approved
+TS-000016,EMP-201,2026-01-12,SPR-01,,Impediment removal,6.9,True,Approved
+TS-000017,EMP-201,2026-01-13,SPR-01,,Impediment removal,7.1,True,Approved
+TS-000018,EMP-201,2026-01-14,SPR-01,,Scrum ceremonies,6.8,True,Approved
+TS-000019,EMP-201,2026-01-15,SPR-01,,Impediment removal,7.6,True,Approved
+TS-000020,EMP-201,2026-01-16,SPR-01,,Impediment removal,7.7,True,Approved
+TS-000021,EMP-202,2026-01-05,SPR-01,,UAT support,7.8,True,Approved
+TS-000022,EMP-202,2026-01-07,SPR-01,,Requirements/Backlog refinement,6.9,True,Approved
+TS-000023,EMP-202,2026-01-08,SPR-01,,UAT support,7.4,True,Approved
+TS-000024,EMP-202,2026-01-09,SPR-01,,Requirements/Backlog refinement,7.1,True,Approved
+TS-000025,EMP-202,2026-01-12,SPR-01,,Meetings,7.1,True,Approved
+TS-000026,EMP-202,2026-01-13,SPR-01,,Requirements/Backlog refinement,7.3,True,Approved
+TS-000027,EMP-202,2026-01-14,SPR-01,,Requirements/Backlog refinement,7.1,True,Approved
+TS-000028,EMP-202,2026-01-15,SPR-01,,UAT support,7.9,True,Approved
+TS-000029,EMP-202,2026-01-16,SPR-01,,Requirements/Backlog refinement,7.0,True,Approved
+TS-000030,EMP-203,2026-01-05,SPR-01,WI-0009,Development,7.2,True,Approved
+TS-000031,EMP-203,2026-01-06,SPR-01,,Meetings,7.4,True,Approved
+TS-000032,EMP-203,2026-01-07,SPR-01,,Design,7.4,True,Approved
+TS-000033,EMP-203,2026-01-08,SPR-01,,Design,7.4,True,Approved
+TS-000034,EMP-203,2026-01-09,SPR-01,,Design,7.1,True,Approved
+TS-000035,EMP-203,2026-01-12,SPR-01,,Design,7.5,True,Approved
+TS-000036,EMP-203,2026-01-13,SPR-01,,Meetings,7.5,True,Approved
+TS-000037,EMP-203,2026-01-14,SPR-01,,Design,7.6,True,Approved
+TS-000038,EMP-203,2026-01-15,SPR-01,,Meetings,7.4,True,Approved
+TS-000039,EMP-203,2026-01-16,SPR-01,,Meetings,7.6,True,Approved
+TS-000040,EMP-204,2026-01-05,SPR-01,WI-0005,Development,7.0,True,Approved
+TS-000041,EMP-204,2026-01-06,SPR-01,WI-0008,Code review,7.7,True,Approved
+TS-000042,EMP-204,2026-01-07,SPR-01,WI-0005,Code review,7.6,True,Approved
+TS-000043,EMP-204,2026-01-08,SPR-01,,Meetings,8.5,True,Approved
+TS-000044,EMP-204,2026-01-09,SPR-01,WI-0006,Development,7.5,True,Approved
+TS-000045,EMP-204,2026-01-13,SPR-01,WI-0006,Development,7.6,True,Approved
+TS-000046,EMP-204,2026-01-14,SPR-01,,Meetings,7.6,True,Approved
+TS-000047,EMP-204,2026-01-15,SPR-01,WI-0006,Development,7.1,True,Approved
+TS-000048,EMP-204,2026-01-16,SPR-01,WI-0005,Code review,7.7,True,Approved
+TS-000049,EMP-205,2026-01-05,SPR-01,WI-0001,Defect fix,7.5,True,Approved
+TS-000050,EMP-205,2026-01-06,SPR-01,WI-0003,Development,7.7,True,Approved
+TS-000051,EMP-205,2026-01-07,SPR-01,WI-0003,Defect fix,7.5,True,Approved
+TS-000052,EMP-205,2026-01-08,SPR-01,WI-0001,Development,7.2,True,Approved
+TS-000053,EMP-205,2026-01-09,SPR-01,WI-0003,Defect fix,7.1,True,Approved
+TS-000054,EMP-205,2026-01-12,SPR-01,WI-0001,Development,9.5,True,Approved
+TS-000055,EMP-205,2026-01-13,SPR-01,WI-0001,Development,7.7,True,Approved
+TS-000056,EMP-205,2026-01-14,SPR-01,WI-0001,Development,7.0,True,Approved
+TS-000057,EMP-205,2026-01-16,SPR-01,WI-0003,Code review,7.3,True,Approved
+TS-000058,EMP-206,2026-01-05,SPR-01,WI-0001,Development,7.7,True,Approved
+TS-000059,EMP-206,2026-01-06,SPR-01,WI-0006,Development,7.3,True,Approved
+TS-000060,EMP-206,2026-01-07,SPR-01,WI-0009,Development,7.8,True,Approved
+TS-000061,EMP-206,2026-01-08,SPR-01,WI-0004,Code review,7.6,True,Approved
+TS-000062,EMP-206,2026-01-09,SPR-01,WI-0002,Defect fix,7.7,True,Approved
+TS-000063,EMP-206,2026-01-12,SPR-01,WI-0006,Development,7.2,True,Approved
+TS-000064,EMP-206,2026-01-13,SPR-01,WI-0004,Development,7.9,True,Approved
+TS-000065,EMP-206,2026-01-14,SPR-01,WI-0007,Defect fix,7.6,True,Approved
+TS-000066,EMP-206,2026-01-16,SPR-01,WI-0002,Development,7.5,True,Approved
+TS-000067,EMP-207,2026-01-05,SPR-01,WI-0002,Code review,7.6,True,Approved
+TS-000068,EMP-207,2026-01-06,SPR-01,,Meetings,7.5,True,Approved
+TS-000069,EMP-207,2026-01-07,SPR-01,WI-0002,Development,7.8,True,Approved
+TS-000070,EMP-207,2026-01-08,SPR-01,WI-0002,Development,7.4,True,Approved
+TS-000071,EMP-207,2026-01-09,SPR-01,WI-0004,Development,7.3,True,Approved
+TS-000072,EMP-207,2026-01-12,SPR-01,WI-0002,Defect fix,7.4,True,Approved
+TS-000073,EMP-207,2026-01-13,SPR-01,WI-0004,Development,7.5,True,Approved
+TS-000074,EMP-207,2026-01-14,SPR-01,WI-0002,Code review,7.4,True,Approved
+TS-000075,EMP-207,2026-01-15,SPR-01,WI-0004,Development,7.0,True,Approved
+TS-000076,EMP-207,2026-01-16,SPR-01,WI-0004,Development,7.7,True,Approved
+TS-000077,EMP-208,2026-01-05,SPR-01,WI-0001,Test execution,7.2,True,Approved
+TS-000078,EMP-208,2026-01-06,SPR-01,WI-0002,Test design,7.3,True,Approved
+TS-000079,EMP-208,2026-01-07,SPR-01,WI-0005,Test design,7.3,True,Approved
+TS-000080,EMP-208,2026-01-08,SPR-01,WI-0009,Test execution,7.6,True,Approved
+TS-000081,EMP-208,2026-01-09,SPR-01,WI-0009,Test automation,6.9,True,Approved
+TS-000082,EMP-208,2026-01-12,SPR-01,WI-0003,Test execution,7.1,True,Approved
+TS-000083,EMP-208,2026-01-13,SPR-01,WI-0001,Test execution,8.0,True,Approved
+TS-000084,EMP-208,2026-01-14,SPR-01,WI-0004,Test execution,7.7,True,Approved
+TS-000085,EMP-208,2026-01-15,SPR-01,WI-0006,Test automation,7.8,True,Approved
+TS-000086,EMP-208,2026-01-16,SPR-01,WI-0008,Test design,7.3,True,Approved
+TS-000087,EMP-209,2026-01-05,SPR-01,WI-0008,Test automation,7.7,True,Approved
+TS-000088,EMP-209,2026-01-07,SPR-01,WI-0009,Test design,7.4,True,Approved
+TS-000089,EMP-209,2026-01-08,SPR-01,WI-0008,Test execution,7.3,True,Approved
+TS-000090,EMP-209,2026-01-09,SPR-01,WI-0006,Test design,7.0,True,Approved
+TS-000091,EMP-209,2026-01-12,SPR-01,WI-0008,Test execution,7.4,True,Approved
+TS-000092,EMP-209,2026-01-13,SPR-01,WI-0003,Test design,7.3,True,Approved
+TS-000093,EMP-209,2026-01-14,SPR-01,WI-0005,Test automation,6.9,True,Approved
+TS-000094,EMP-209,2026-01-15,SPR-01,WI-0008,Test execution,7.2,True,Approved
+TS-000095,EMP-209,2026-01-16,SPR-01,WI-0007,Test design,7.3,True,Approved
+TS-000096,EMP-210,2026-01-05,SPR-01,WI-0006,CI/CD & environments,7.1,True,Approved
+TS-000097,EMP-210,2026-01-06,SPR-01,WI-0008,CI/CD & environments,7.6,True,Approved
+TS-000098,EMP-210,2026-01-07,SPR-01,,Meetings,7.3,True,Approved
+TS-000099,EMP-210,2026-01-08,SPR-01,WI-0006,CI/CD & environments,7.5,True,Approved
+TS-000100,EMP-210,2026-01-09,SPR-01,WI-0001,CI/CD & environments,7.7,True,Approved
+TS-000101,EMP-210,2026-01-12,SPR-01,WI-0003,CI/CD & environments,7.5,True,Approved
+TS-000102,EMP-210,2026-01-13,SPR-01,,Meetings,7.1,True,Approved
+TS-000103,EMP-210,2026-01-14,SPR-01,WI-0007,CI/CD & environments,7.6,True,Approved
+TS-000104,EMP-210,2026-01-15,SPR-01,WI-0007,CI/CD & environments,7.3,True,Approved
+TS-000105,EMP-210,2026-01-16,SPR-01,WI-0008,CI/CD & environments,7.0,True,Approved
+TS-000106,EMP-211,2026-01-05,SPR-01,,User research,7.4,True,Approved
+TS-000107,EMP-211,2026-01-06,SPR-01,,UX design,7.5,True,Approved
+TS-000108,EMP-211,2026-01-07,SPR-01,,UX design,7.5,True,Approved
+TS-000109,EMP-211,2026-01-08,SPR-01,,User research,7.0,True,Approved
+TS-000110,EMP-211,2026-01-09,SPR-01,,UX design,7.4,True,Approved
+TS-000111,EMP-211,2026-01-12,SPR-01,,UX design,7.7,True,Approved
+TS-000112,EMP-211,2026-01-13,SPR-01,,UX design,7.2,True,Approved
+TS-000113,EMP-211,2026-01-14,SPR-01,,UX design,7.4,True,Approved
+TS-000114,EMP-211,2026-01-15,SPR-01,,Meetings,7.4,True,Approved
+TS-000115,EMP-211,2026-01-16,SPR-01,,UX design,7.5,True,Approved
+TS-000116,EMP-200,2026-01-19,SPR-02,,Project management,7.7,True,Approved
+TS-000117,EMP-200,2026-01-20,SPR-02,,Reporting,7.4,True,Approved
+TS-000118,EMP-200,2026-01-21,SPR-02,,Project management,7.1,True,Approved
+TS-000119,EMP-200,2026-01-23,SPR-02,,Project management,7.1,True,Approved
+TS-000120,EMP-200,2026-01-27,SPR-02,,Reporting,7.5,True,Approved
+TS-000121,EMP-200,2026-01-29,SPR-02,,Project management,6.9,True,Approved
+TS-000122,EMP-200,2026-01-30,SPR-02,,Meetings,7.4,True,Approved
+TS-000123,EMP-201,2026-01-19,SPR-02,,Meetings,7.4,True,Approved
+TS-000124,EMP-201,2026-01-20,SPR-02,,Impediment removal,7.5,True,Approved
+TS-000125,EMP-201,2026-01-21,SPR-02,,Scrum ceremonies,7.3,True,Approved
+TS-000126,EMP-201,2026-01-22,SPR-02,,Scrum ceremonies,7.4,True,Approved
+TS-000127,EMP-201,2026-01-23,SPR-02,,Scrum ceremonies,7.2,True,Approved
+TS-000128,EMP-201,2026-01-27,SPR-02,,Meetings,7.2,True,Approved
+TS-000129,EMP-201,2026-01-28,SPR-02,,Impediment removal,7.6,True,Approved
+TS-000130,EMP-201,2026-01-29,SPR-02,,Scrum ceremonies,7.3,True,Approved
+TS-000131,EMP-201,2026-01-30,SPR-02,,Scrum ceremonies,7.5,True,Approved
+TS-000132,EMP-202,2026-01-19,SPR-02,,Meetings,7.7,True,Approved
+TS-000133,EMP-202,2026-01-20,SPR-02,,Requirements/Backlog refinement,7.8,True,Approved
+TS-000134,EMP-202,2026-01-21,SPR-02,,Meetings,7.8,True,Approved
+TS-000135,EMP-202,2026-01-22,SPR-02,,Requirements/Backlog refinement,7.3,True,Approved
+TS-000136,EMP-202,2026-01-23,SPR-02,,Requirements/Backlog refinement,7.0,True,Approved
+TS-000137,EMP-202,2026-01-27,SPR-02,,Requirements/Backlog refinement,7.3,True,Approved
+TS-000138,EMP-202,2026-01-28,SPR-02,,Meetings,7.3,True,Approved
+TS-000139,EMP-202,2026-01-29,SPR-02,,Requirements/Backlog refinement,7.4,True,Approved
+TS-000140,EMP-202,2026-01-30,SPR-02,,Requirements/Backlog refinement,7.3,True,Approved
+TS-000141,EMP-203,2026-01-19,SPR-02,,Meetings,7.4,True,Approved
+TS-000142,EMP-203,2026-01-20,SPR-02,,Design,6.9,True,Approved
+TS-000143,EMP-203,2026-01-21,SPR-02,WI-0010,Code review,7.5,True,Approved
+TS-000144,EMP-203,2026-01-22,SPR-02,WI-0015,Code review,7.9,True,Approved
+TS-000145,EMP-203,2026-01-23,SPR-02,,Design,7.9,True,Approved
+TS-000146,EMP-203,2026-01-27,SPR-02,,Design,7.6,True,Approved
+TS-000147,EMP-203,2026-01-28,SPR-02,,Meetings,9.1,True,Approved
+TS-000148,EMP-203,2026-01-29,SPR-02,WI-0011,Code review,7.2,True,Approved
+TS-000149,EMP-204,2026-01-19,SPR-02,WI-0011,Development,7.3,True,Approved
+TS-000150,EMP-204,2026-01-20,SPR-02,WI-0011,Development,8.0,True,Approved
+TS-000151,EMP-204,2026-01-21,SPR-02,WI-0010,Development,7.5,True,Approved
+TS-000152,EMP-204,2026-01-22,SPR-02,WI-0011,Development,7.7,True,Approved
+TS-000153,EMP-204,2026-01-23,SPR-02,WI-0014,Development,7.4,True,Approved
+TS-000154,EMP-204,2026-01-27,SPR-02,WI-0006,Development,7.6,True,Approved
+TS-000155,EMP-204,2026-01-28,SPR-02,WI-0006,Development,7.6,True,Approved
+TS-000156,EMP-204,2026-01-30,SPR-02,WI-0014,Development,7.6,True,Approved
+TS-000157,EMP-205,2026-01-19,SPR-02,WI-0018,Development,7.1,True,Approved
+TS-000158,EMP-205,2026-01-20,SPR-02,WI-0018,Development,7.3,True,Approved
+TS-000159,EMP-205,2026-01-21,SPR-02,WI-0017,Development,8.0,True,Approved
+TS-000160,EMP-205,2026-01-22,SPR-02,WI-0018,Code review,7.4,True,Approved
+TS-000161,EMP-205,2026-01-23,SPR-02,WI-0018,Development,7.7,True,Approved
+TS-000162,EMP-205,2026-01-27,SPR-02,WI-0018,Development,7.4,True,Approved
+TS-000163,EMP-205,2026-01-28,SPR-02,WI-0018,Development,9.6,True,Approved
+TS-000164,EMP-205,2026-01-29,SPR-02,WI-0017,Defect fix,7.2,True,Approved
+TS-000165,EMP-205,2026-01-30,SPR-02,WI-0017,Development,7.0,True,Approved
+TS-000166,EMP-206,2026-01-19,SPR-02,WI-0012,Development,6.9,True,Approved
+TS-000167,EMP-206,2026-01-20,SPR-02,WI-0016,Development,7.3,True,Approved
+TS-000168,EMP-206,2026-01-21,SPR-02,WI-0015,Defect fix,7.2,True,Approved
+TS-000169,EMP-206,2026-01-22,SPR-02,WI-0016,Code review,7.1,True,Approved
+TS-000170,EMP-206,2026-01-23,SPR-02,WI-0016,Development,7.2,True,Approved
+TS-000171,EMP-206,2026-01-27,SPR-02,WI-0016,Code review,7.3,True,Approved
+TS-000172,EMP-206,2026-01-28,SPR-02,WI-0016,Code review,7.5,True,Approved
+TS-000173,EMP-206,2026-01-29,SPR-02,WI-0013,Development,7.5,True,Approved
+TS-000174,EMP-206,2026-01-30,SPR-02,WI-0012,Development,7.4,True,Approved
+TS-000175,EMP-207,2026-01-19,SPR-02,WI-0015,Development,7.7,True,Approved
+TS-000176,EMP-207,2026-01-20,SPR-02,WI-0014,Development,7.4,True,Approved
+TS-000177,EMP-207,2026-01-21,SPR-02,,Meetings,7.5,True,Approved
+TS-000178,EMP-207,2026-01-23,SPR-02,,Meetings,7.2,True,Approved
+TS-000179,EMP-207,2026-01-27,SPR-02,WI-0017,Development,7.2,True,Approved
+TS-000180,EMP-207,2026-01-28,SPR-02,WI-0010,Development,7.4,True,Approved
+TS-000181,EMP-207,2026-01-30,SPR-02,WI-0014,Development,7.3,True,Approved
+TS-000182,EMP-208,2026-01-19,SPR-02,WI-0006,Test execution,7.8,True,Approved
+TS-000183,EMP-208,2026-01-20,SPR-02,WI-0016,Test automation,7.6,True,Approved
+TS-000184,EMP-208,2026-01-21,SPR-02,WI-0006,Test design,7.6,True,Approved
+TS-000185,EMP-208,2026-01-22,SPR-02,WI-0014,Test execution,7.4,True,Approved
+TS-000186,EMP-208,2026-01-23,SPR-02,WI-0011,Test execution,7.5,True,Approved
+TS-000187,EMP-208,2026-01-27,SPR-02,WI-0015,Test execution,7.8,True,Approved
+TS-000188,EMP-208,2026-01-28,SPR-02,WI-0017,Test execution,7.2,True,Approved
+TS-000189,EMP-208,2026-01-29,SPR-02,WI-0018,Test automation,7.7,True,Approved
+TS-000190,EMP-208,2026-01-30,SPR-02,WI-0014,Test execution,7.0,True,Approved
+TS-000191,EMP-209,2026-01-19,SPR-02,WI-0011,Test automation,7.5,True,Approved
+TS-000192,EMP-209,2026-01-20,SPR-02,WI-0006,Test execution,7.7,True,Approved
+TS-000193,EMP-209,2026-01-21,SPR-02,WI-0012,Test design,7.7,True,Approved
+TS-000194,EMP-209,2026-01-22,SPR-02,,Meetings,7.6,True,Approved
+TS-000195,EMP-209,2026-01-23,SPR-02,WI-0010,Test execution,7.0,True,Approved
+TS-000196,EMP-209,2026-01-27,SPR-02,WI-0015,Test automation,7.3,True,Approved
+TS-000197,EMP-209,2026-01-28,SPR-02,,Meetings,7.8,True,Approved
+TS-000198,EMP-209,2026-01-29,SPR-02,WI-0017,Test execution,7.7,True,Approved
+TS-000199,EMP-209,2026-01-30,SPR-02,WI-0012,Test execution,7.3,True,Approved
+TS-000200,EMP-210,2026-01-19,SPR-02,WI-0010,CI/CD & environments,7.2,True,Approved
+TS-000201,EMP-210,2026-01-20,SPR-02,WI-0013,CI/CD & environments,7.5,True,Approved
+TS-000202,EMP-210,2026-01-21,SPR-02,WI-0015,CI/CD & environments,7.4,True,Approved
+TS-000203,EMP-210,2026-01-22,SPR-02,WI-0006,CI/CD & environments,7.4,True,Approved
+TS-000204,EMP-210,2026-01-23,SPR-02,WI-0014,CI/CD & environments,7.2,True,Approved
+TS-000205,EMP-210,2026-01-27,SPR-02,WI-0013,CI/CD & environments,7.5,True,Approved
+TS-000206,EMP-210,2026-01-28,SPR-02,WI-0011,CI/CD & environments,7.6,True,Approved
+TS-000207,EMP-210,2026-01-29,SPR-02,WI-0010,CI/CD & environments,7.4,True,Approved
+TS-000208,EMP-210,2026-01-30,SPR-02,,Release support,7.6,True,Approved
+TS-000209,EMP-211,2026-01-19,SPR-02,,Meetings,7.4,True,Approved
+TS-000210,EMP-211,2026-01-20,SPR-02,,UX design,8.0,True,Approved
+TS-000211,EMP-211,2026-01-21,SPR-02,,UX design,7.6,True,Approved
+TS-000212,EMP-211,2026-01-22,SPR-02,,Meetings,7.8,True,Approved
+TS-000213,EMP-211,2026-01-23,SPR-02,,UX design,7.0,True,Approved
+TS-000214,EMP-211,2026-01-27,SPR-02,,Meetings,7.2,True,Approved
+TS-000215,EMP-211,2026-01-28,SPR-02,,UX design,7.4,True,Approved
+TS-000216,EMP-211,2026-01-29,SPR-02,,UX design,7.2,True,Approved
+TS-000217,EMP-211,2026-01-30,SPR-02,,UX design,6.9,True,Approved
+TS-000218,EMP-200,2026-02-02,SPR-03,,Meetings,7.3,True,Approved
+TS-000219,EMP-200,2026-02-03,SPR-03,,Project management,7.8,True,Approved
+TS-000220,EMP-200,2026-02-04,SPR-03,,Meetings,7.5,True,Approved
+TS-000221,EMP-200,2026-02-05,SPR-03,,Project management,7.5,True,Approved
+TS-000222,EMP-200,2026-02-06,SPR-03,,Project management,7.7,True,Approved
+TS-000223,EMP-200,2026-02-09,SPR-03,,Reporting,7.4,True,Approved
+TS-000224,EMP-200,2026-02-10,SPR-03,,Project management,7.7,True,Approved
+TS-000225,EMP-200,2026-02-11,SPR-03,,Meetings,7.4,True,Approved
+TS-000226,EMP-200,2026-02-12,SPR-03,,Meetings,7.6,True,Approved
+TS-000227,EMP-200,2026-02-13,SPR-03,,Reporting,7.2,True,Approved
+TS-000228,EMP-201,2026-02-02,SPR-03,,Impediment removal,7.4,True,Approved
+TS-000229,EMP-201,2026-02-03,SPR-03,,Scrum ceremonies,7.5,True,Approved
+TS-000230,EMP-201,2026-02-04,SPR-03,,Impediment removal,7.2,True,Approved
+TS-000231,EMP-201,2026-02-05,SPR-03,,Impediment removal,7.1,True,Approved
+TS-000232,EMP-201,2026-02-06,SPR-03,,Scrum ceremonies,7.0,True,Approved
+TS-000233,EMP-201,2026-02-09,SPR-03,,Impediment removal,7.5,True,Approved
+TS-000234,EMP-201,2026-02-10,SPR-03,,Scrum ceremonies,7.5,True,Approved
+TS-000235,EMP-201,2026-02-11,SPR-03,,Scrum ceremonies,7.6,True,Approved
+TS-000236,EMP-201,2026-02-12,SPR-03,,Scrum ceremonies,7.5,True,Approved
+TS-000237,EMP-201,2026-02-13,SPR-03,,Meetings,7.9,True,Approved
+TS-000238,EMP-202,2026-02-02,SPR-03,,Requirements/Backlog refinement,7.5,True,Approved
+TS-000239,EMP-202,2026-02-03,SPR-03,,UAT support,7.6,True,Approved
+TS-000240,EMP-202,2026-02-04,SPR-03,,Meetings,7.5,True,Approved
+TS-000241,EMP-202,2026-02-05,SPR-03,,Requirements/Backlog refinement,7.4,True,Approved
+TS-000242,EMP-202,2026-02-06,SPR-03,,UAT support,7.3,True,Approved
+TS-000243,EMP-202,2026-02-09,SPR-03,,Meetings,7.6,True,Approved
+TS-000244,EMP-202,2026-02-10,SPR-03,,Requirements/Backlog refinement,7.4,True,Approved
+TS-000245,EMP-202,2026-02-11,SPR-03,,Requirements/Backlog refinement,7.1,True,Approved
+TS-000246,EMP-202,2026-02-12,SPR-03,,Requirements/Backlog refinement,7.4,True,Approved
+TS-000247,EMP-202,2026-02-13,SPR-03,,Requirements/Backlog refinement,7.1,True,Approved
+TS-000248,EMP-203,2026-02-03,SPR-03,,Design,7.5,True,Approved
+TS-000249,EMP-203,2026-02-04,SPR-03,,Meetings,8.7,True,Approved
+TS-000250,EMP-203,2026-02-05,SPR-03,,Design,7.6,True,Approved
+TS-000251,EMP-203,2026-02-06,SPR-03,,Design,9.6,True,Approved
+TS-000252,EMP-203,2026-02-09,SPR-03,WI-0028,Development,7.0,True,Approved
+TS-000253,EMP-203,2026-02-10,SPR-03,WI-0028,Code review,6.8,True,Approved
+TS-000254,EMP-203,2026-02-11,SPR-03,,Design,7.3,True,Approved
+TS-000255,EMP-203,2026-02-12,SPR-03,WI-0028,Development,7.4,True,Approved
+TS-000256,EMP-203,2026-02-13,SPR-03,,Design,6.9,True,Approved
+TS-000257,EMP-204,2026-02-02,SPR-03,WI-0021,Code review,7.2,True,Approved
+TS-000258,EMP-204,2026-02-03,SPR-03,,Meetings,7.0,True,Approved
+TS-000259,EMP-204,2026-02-04,SPR-03,WI-0021,Code review,7.2,True,Approved
+TS-000260,EMP-204,2026-02-05,SPR-03,,Meetings,7.7,True,Approved
+TS-000261,EMP-204,2026-02-06,SPR-03,WI-0021,Development,7.4,True,Approved
+TS-000262,EMP-204,2026-02-09,SPR-03,WI-0021,Development,7.8,True,Approved
+TS-000263,EMP-204,2026-02-10,SPR-03,WI-0021,Development,7.6,True,Approved
+TS-000264,EMP-204,2026-02-11,SPR-03,WI-0021,Development,7.3,True,Approved
+TS-000265,EMP-204,2026-02-12,SPR-03,WI-0021,Development,7.8,True,Approved
+TS-000266,EMP-204,2026-02-13,SPR-03,WI-0021,Development,7.6,True,Approved
+TS-000267,EMP-205,2026-02-02,SPR-03,WI-0026,Development,7.0,True,Approved
+TS-000268,EMP-205,2026-02-03,SPR-03,WI-0026,Development,7.3,True,Approved
+TS-000269,EMP-205,2026-02-04,SPR-03,WI-0017,Development,7.2,True,Approved
+TS-000270,EMP-205,2026-02-05,SPR-03,WI-0026,Defect fix,7.3,True,Approved
+TS-000271,EMP-205,2026-02-06,SPR-03,WI-0017,Development,7.5,True,Approved
+TS-000272,EMP-205,2026-02-09,SPR-03,WI-0017,Development,7.7,True,Approved
+TS-000273,EMP-205,2026-02-10,SPR-03,WI-0017,Development,7.5,True,Approved
+TS-000274,EMP-205,2026-02-11,SPR-03,,Meetings,7.3,True,Approved
+TS-000275,EMP-205,2026-02-12,SPR-03,WI-0029,Development,7.6,True,Approved
+TS-000276,EMP-205,2026-02-13,SPR-03,,Meetings,8.8,True,Approved
+TS-000277,EMP-206,2026-02-02,SPR-03,WI-0031,Development,7.6,True,Approved
+TS-000278,EMP-206,2026-02-03,SPR-03,,Meetings,7.3,True,Approved
+TS-000279,EMP-206,2026-02-04,SPR-03,WI-0031,Development,7.7,True,Approved
+TS-000280,EMP-206,2026-02-05,SPR-03,WI-0031,Development,7.4,True,Approved
+TS-000281,EMP-206,2026-02-06,SPR-03,WI-0027,Development,7.3,True,Approved
+TS-000282,EMP-206,2026-02-09,SPR-03,WI-0031,Development,7.1,True,Approved
+TS-000283,EMP-206,2026-02-10,SPR-03,WI-0027,Development,9.4,True,Approved
+TS-000284,EMP-206,2026-02-11,SPR-03,WI-0031,Defect fix,7.3,True,Approved
+TS-000285,EMP-206,2026-02-12,SPR-03,WI-0031,Development,7.7,True,Approved
+TS-000286,EMP-206,2026-02-13,SPR-03,WI-0031,Defect fix,7.6,True,Approved
+TS-000287,EMP-207,2026-02-02,SPR-03,WI-0024,Development,7.5,True,Approved
+TS-000288,EMP-207,2026-02-03,SPR-03,,Meetings,7.3,True,Approved
+TS-000289,EMP-207,2026-02-04,SPR-03,WI-0030,Development,7.6,True,Approved
+TS-000290,EMP-207,2026-02-05,SPR-03,,Meetings,7.2,True,Approved
+TS-000291,EMP-207,2026-02-06,SPR-03,WI-0030,Development,6.9,True,Approved
+TS-000292,EMP-207,2026-02-09,SPR-03,,Meetings,7.1,True,Approved
+TS-000293,EMP-207,2026-02-10,SPR-03,WI-0024,Development,7.4,True,Approved
+TS-000294,EMP-207,2026-02-11,SPR-03,WI-0030,Code review,7.9,True,Approved
+TS-000295,EMP-207,2026-02-12,SPR-03,WI-0022,Development,7.7,True,Approved
+TS-000296,EMP-207,2026-02-13,SPR-03,WI-0024,Development,7.4,True,Approved
+TS-000297,EMP-208,2026-02-02,SPR-03,WI-0019,Test design,7.3,True,Approved
+TS-000298,EMP-208,2026-02-03,SPR-03,WI-0017,Test design,7.3,True,Approved
+TS-000299,EMP-208,2026-02-04,SPR-03,WI-0025,Test execution,7.4,True,Approved
+TS-000300,EMP-208,2026-02-05,SPR-03,WI-0022,Test execution,7.3,True,Approved
+TS-000301,EMP-208,2026-02-06,SPR-03,WI-0024,Test execution,7.7,True,Approved
+TS-000302,EMP-208,2026-02-09,SPR-03,WI-0022,Test automation,7.0,True,Approved
+TS-000303,EMP-208,2026-02-10,SPR-03,,Meetings,9.2,True,Approved
+TS-000304,EMP-208,2026-02-11,SPR-03,WI-0025,Test automation,7.3,True,Approved
+TS-000305,EMP-208,2026-02-12,SPR-03,WI-0019,Test execution,7.1,True,Approved
+TS-000306,EMP-209,2026-02-02,SPR-03,WI-0029,Test design,7.2,True,Approved
+TS-000307,EMP-209,2026-02-04,SPR-03,WI-0029,Test execution,7.4,True,Approved
+TS-000308,EMP-209,2026-02-05,SPR-03,,Meetings,7.7,True,Approved
+TS-000309,EMP-209,2026-02-06,SPR-03,WI-0022,Test execution,7.2,True,Approved
+TS-000310,EMP-209,2026-02-09,SPR-03,WI-0028,Test automation,7.8,True,Approved
+TS-000311,EMP-209,2026-02-10,SPR-03,WI-0019,Test automation,8.2,True,Approved
+TS-000312,EMP-209,2026-02-11,SPR-03,,Meetings,7.8,True,Approved
+TS-000313,EMP-209,2026-02-12,SPR-03,WI-0020,Test execution,7.3,True,Approved
+TS-000314,EMP-209,2026-02-13,SPR-03,WI-0021,Test execution,8.0,True,Approved
+TS-000315,EMP-210,2026-02-02,SPR-03,WI-0020,CI/CD & environments,7.6,True,Approved
+TS-000316,EMP-210,2026-02-03,SPR-03,WI-0028,CI/CD & environments,7.3,True,Approved
+TS-000317,EMP-210,2026-02-04,SPR-03,WI-0021,CI/CD & environments,10.8,True,Approved
+TS-000318,EMP-210,2026-02-05,SPR-03,WI-0028,CI/CD & environments,7.4,True,Approved
+TS-000319,EMP-210,2026-02-06,SPR-03,,Release support,9.6,True,Approved
+TS-000320,EMP-210,2026-02-09,SPR-03,,Release support,7.3,True,Approved
+TS-000321,EMP-210,2026-02-10,SPR-03,WI-0025,CI/CD & environments,7.1,True,Approved
+TS-000322,EMP-210,2026-02-11,SPR-03,WI-0024,CI/CD & environments,7.1,True,Approved
+TS-000323,EMP-210,2026-02-12,SPR-03,WI-0031,CI/CD & environments,7.6,True,Approved
+TS-000324,EMP-210,2026-02-13,SPR-03,,Meetings,7.5,True,Approved
+TS-000325,EMP-211,2026-02-02,SPR-03,,UX design,7.2,True,Approved
+TS-000326,EMP-211,2026-02-04,SPR-03,,UX design,7.5,True,Approved
+TS-000327,EMP-211,2026-02-05,SPR-03,,UX design,7.2,True,Approved
+TS-000328,EMP-211,2026-02-06,SPR-03,,UX design,7.5,True,Approved
+TS-000329,EMP-211,2026-02-09,SPR-03,,Meetings,7.5,True,Approved
+TS-000330,EMP-211,2026-02-10,SPR-03,,UX design,7.6,True,Approved
+TS-000331,EMP-211,2026-02-11,SPR-03,,UX design,6.8,True,Approved
+TS-000332,EMP-211,2026-02-12,SPR-03,,UX design,7.5,True,Approved
+TS-000333,EMP-211,2026-02-13,SPR-03,,UX design,7.8,True,Approved
+TS-000334,EMP-200,2026-02-16,SPR-04,,Project management,7.7,True,Approved
+TS-000335,EMP-200,2026-02-17,SPR-04,,Reporting,7.6,True,Approved
+TS-000336,EMP-200,2026-02-18,SPR-04,,Project management,7.4,True,Approved
+TS-000337,EMP-200,2026-02-19,SPR-04,,Meetings,7.4,True,Approved
+TS-000338,EMP-200,2026-02-20,SPR-04,,Project management,6.9,True,Approved
+TS-000339,EMP-200,2026-02-23,SPR-04,,Project management,7.2,True,Approved
+TS-000340,EMP-200,2026-02-24,SPR-04,,Project management,7.3,True,Approved
+TS-000341,EMP-200,2026-02-25,SPR-04,,Project management,7.0,True,Approved
+TS-000342,EMP-200,2026-02-26,SPR-04,,Project management,6.9,True,Approved
+TS-000343,EMP-200,2026-02-27,SPR-04,,Project management,7.2,True,Approved
+TS-000344,EMP-201,2026-02-16,SPR-04,,Impediment removal,7.0,True,Approved
+TS-000345,EMP-201,2026-02-18,SPR-04,,Meetings,7.4,True,Approved
+TS-000346,EMP-201,2026-02-19,SPR-04,,Impediment removal,7.0,True,Approved
+TS-000347,EMP-201,2026-02-23,SPR-04,,Meetings,7.5,True,Approved
+TS-000348,EMP-201,2026-02-24,SPR-04,,Impediment removal,7.2,True,Approved
+TS-000349,EMP-201,2026-02-25,SPR-04,,Meetings,7.2,True,Approved
+TS-000350,EMP-201,2026-02-26,SPR-04,,Scrum ceremonies,7.3,True,Approved
+TS-000351,EMP-201,2026-02-27,SPR-04,,Impediment removal,7.3,True,Approved
+TS-000352,EMP-202,2026-02-16,SPR-04,,Requirements/Backlog refinement,7.5,True,Approved
+TS-000353,EMP-202,2026-02-17,SPR-04,,Requirements/Backlog refinement,7.3,True,Approved
+TS-000354,EMP-202,2026-02-18,SPR-04,,Requirements/Backlog refinement,7.4,True,Approved
+TS-000355,EMP-202,2026-02-19,SPR-04,,Meetings,7.3,True,Approved
+TS-000356,EMP-202,2026-02-20,SPR-04,,UAT support,7.2,True,Approved
+TS-000357,EMP-202,2026-02-23,SPR-04,,UAT support,7.5,True,Approved
+TS-000358,EMP-202,2026-02-24,SPR-04,,Requirements/Backlog refinement,7.3,True,Approved
+TS-000359,EMP-202,2026-02-25,SPR-04,,Meetings,6.8,True,Approved
+TS-000360,EMP-202,2026-02-26,SPR-04,,Requirements/Backlog refinement,7.3,True,Approved
+TS-000361,EMP-202,2026-02-27,SPR-04,,Meetings,7.3,True,Approved
+TS-000362,EMP-203,2026-02-16,SPR-04,,Design,8.6,True,Approved
+TS-000363,EMP-203,2026-02-17,SPR-04,,Design,7.8,True,Approved
+TS-000364,EMP-203,2026-02-18,SPR-04,WI-0045,Development,8.0,True,Approved
+TS-000365,EMP-203,2026-02-19,SPR-04,,Design,7.3,True,Approved
+TS-000366,EMP-203,2026-02-20,SPR-04,,Design,7.6,True,Approved
+TS-000367,EMP-203,2026-02-23,SPR-04,,Design,7.6,True,Approved
+TS-000368,EMP-203,2026-02-24,SPR-04,WI-0041,Code review,6.9,True,Approved
+TS-000369,EMP-203,2026-02-26,SPR-04,,Design,6.9,True,Approved
+TS-000370,EMP-203,2026-02-27,SPR-04,WI-0039,Development,6.9,True,Approved
+TS-000371,EMP-204,2026-02-17,SPR-04,WI-0044,Development,7.4,True,Approved
+TS-000372,EMP-204,2026-02-18,SPR-04,WI-0044,Development,7.2,True,Approved
+TS-000373,EMP-204,2026-02-19,SPR-04,WI-0044,Development,7.7,True,Approved
+TS-000374,EMP-204,2026-02-20,SPR-04,WI-0044,Defect fix,7.3,True,Approved
+TS-000375,EMP-204,2026-02-23,SPR-04,WI-0044,Development,7.7,True,Approved
+TS-000376,EMP-204,2026-02-24,SPR-04,WI-0044,Development,7.6,True,Approved
+TS-000377,EMP-204,2026-02-25,SPR-04,WI-0044,Development,7.9,True,Approved
+TS-000378,EMP-204,2026-02-26,SPR-04,WI-0042,Development,6.8,True,Approved
+TS-000379,EMP-204,2026-02-27,SPR-04,,Meetings,7.6,True,Approved
+TS-000380,EMP-205,2026-02-16,SPR-04,WI-0033,Development,7.3,True,Approved
+TS-000381,EMP-205,2026-02-17,SPR-04,WI-0039,Code review,8.5,True,Approved
+TS-000382,EMP-205,2026-02-18,SPR-04,WI-0039,Development,7.6,True,Approved
+TS-000383,EMP-205,2026-02-19,SPR-04,WI-0039,Development,8.2,True,Approved
+TS-000384,EMP-205,2026-02-20,SPR-04,WI-0033,Development,7.1,True,Approved
+TS-000385,EMP-205,2026-02-23,SPR-04,WI-0033,Development,7.8,True,Approved
+TS-000386,EMP-205,2026-02-24,SPR-04,WI-0033,Development,7.5,True,Approved
+TS-000387,EMP-205,2026-02-25,SPR-04,WI-0039,Defect fix,7.7,True,Approved
+TS-000388,EMP-205,2026-02-26,SPR-04,WI-0039,Development,7.8,True,Approved
+TS-000389,EMP-205,2026-02-27,SPR-04,WI-0039,Development,8.0,True,Approved
+TS-000390,EMP-206,2026-02-16,SPR-04,WI-0027,Development,10.0,True,Approved
+TS-000391,EMP-206,2026-02-17,SPR-04,WI-0034,Development,7.2,True,Approved
+TS-000392,EMP-206,2026-02-18,SPR-04,,Meetings,7.5,True,Approved
+TS-000393,EMP-206,2026-02-19,SPR-04,WI-0038,Development,7.7,True,Approved
+TS-000394,EMP-206,2026-02-20,SPR-04,WI-0027,Development,7.3,True,Approved
+TS-000395,EMP-206,2026-02-24,SPR-04,WI-0045,Development,7.2,True,Approved
+TS-000396,EMP-206,2026-02-26,SPR-04,WI-0027,Development,6.9,True,Approved
+TS-000397,EMP-206,2026-02-27,SPR-04,WI-0038,Development,9.0,True,Approved
+TS-000398,EMP-207,2026-02-16,SPR-04,WI-0041,Development,9.4,True,Approved
+TS-000399,EMP-207,2026-02-17,SPR-04,WI-0043,Development,7.3,True,Approved
+TS-000400,EMP-207,2026-02-18,SPR-04,WI-0037,Development,7.6,True,Approved
+TS-000401,EMP-207,2026-02-20,SPR-04,WI-0040,Development,7.4,True,Approved
+TS-000402,EMP-207,2026-02-23,SPR-04,WI-0040,Development,7.5,True,Approved
+TS-000403,EMP-207,2026-02-24,SPR-04,WI-0036,Defect fix,8.0,True,Approved
+TS-000404,EMP-207,2026-02-25,SPR-04,WI-0043,Development,7.7,True,Approved
+TS-000405,EMP-207,2026-02-26,SPR-04,,Meetings,7.4,True,Approved
+TS-000406,EMP-207,2026-02-27,SPR-04,WI-0041,Code review,7.4,True,Approved
+TS-000407,EMP-208,2026-02-16,SPR-04,WI-0034,Test automation,7.3,True,Approved
+TS-000408,EMP-208,2026-02-17,SPR-04,WI-0041,Test design,7.4,True,Approved
+TS-000409,EMP-208,2026-02-18,SPR-04,,Meetings,7.2,True,Approved
+TS-000410,EMP-208,2026-02-19,SPR-04,WI-0039,Test automation,7.4,True,Approved
+TS-000411,EMP-208,2026-02-20,SPR-04,WI-0032,Test execution,9.0,True,Approved
+TS-000412,EMP-208,2026-02-23,SPR-04,WI-0027,Test design,7.7,True,Approved
+TS-000413,EMP-208,2026-02-24,SPR-04,WI-0039,Test automation,7.9,True,Approved
+TS-000414,EMP-208,2026-02-25,SPR-04,WI-0035,Test execution,7.2,True,Approved
+TS-000415,EMP-208,2026-02-26,SPR-04,WI-0040,Test execution,9.6,True,Approved
+TS-000416,EMP-208,2026-02-27,SPR-04,WI-0035,Test execution,7.1,True,Approved
+TS-000417,EMP-209,2026-02-16,SPR-04,WI-0037,Test automation,7.5,True,Approved
+TS-000418,EMP-209,2026-02-17,SPR-04,WI-0035,Test execution,7.6,True,Approved
+TS-000419,EMP-209,2026-02-18,SPR-04,WI-0043,Test execution,7.6,True,Approved
+TS-000420,EMP-209,2026-02-19,SPR-04,WI-0041,Test design,8.9,True,Approved
+TS-000421,EMP-209,2026-02-20,SPR-04,WI-0040,Test automation,7.8,True,Approved
+TS-000422,EMP-209,2026-02-23,SPR-04,WI-0043,Test automation,7.3,True,Approved
+TS-000423,EMP-209,2026-02-24,SPR-04,WI-0038,Test automation,10.7,True,Approved
+TS-000424,EMP-209,2026-02-25,SPR-04,WI-0035,Test automation,7.9,True,Approved
+TS-000425,EMP-209,2026-02-26,SPR-04,WI-0044,Test automation,9.8,True,Approved
+TS-000426,EMP-209,2026-02-27,SPR-04,WI-0042,Test execution,7.5,True,Approved
+TS-000427,EMP-210,2026-02-16,SPR-04,WI-0033,CI/CD & environments,8.8,True,Approved
+TS-000428,EMP-210,2026-02-17,SPR-04,WI-0036,CI/CD & environments,7.3,True,Approved
+TS-000429,EMP-210,2026-02-18,SPR-04,,Meetings,7.8,True,Approved
+TS-000430,EMP-210,2026-02-19,SPR-04,WI-0039,CI/CD & environments,7.3,True,Approved
+TS-000431,EMP-210,2026-02-20,SPR-04,WI-0035,CI/CD & environments,7.6,True,Approved
+TS-000432,EMP-210,2026-02-23,SPR-04,WI-0040,CI/CD & environments,7.6,True,Approved
+TS-000433,EMP-210,2026-02-24,SPR-04,WI-0035,CI/CD & environments,7.8,True,Approved
+TS-000434,EMP-210,2026-02-25,SPR-04,WI-0032,CI/CD & environments,7.9,True,Approved
+TS-000435,EMP-210,2026-02-26,SPR-04,,Meetings,7.6,True,Approved
+TS-000436,EMP-210,2026-02-27,SPR-04,,Release support,7.7,True,Approved
+TS-000437,EMP-211,2026-02-16,SPR-04,,UX design,7.8,True,Approved
+TS-000438,EMP-211,2026-02-17,SPR-04,,Meetings,7.5,True,Approved
+TS-000439,EMP-211,2026-02-18,SPR-04,,User research,7.1,True,Approved
+TS-000440,EMP-211,2026-02-19,SPR-04,,UX design,7.8,True,Approved
+TS-000441,EMP-211,2026-02-20,SPR-04,,UX design,7.5,True,Approved
+TS-000442,EMP-211,2026-02-23,SPR-04,,Meetings,7.8,True,Approved
+TS-000443,EMP-211,2026-02-24,SPR-04,,Meetings,6.8,True,Approved
+TS-000444,EMP-211,2026-02-25,SPR-04,,User research,7.8,True,Approved
+TS-000445,EMP-211,2026-02-26,SPR-04,,User research,7.6,True,Approved
+TS-000446,EMP-211,2026-02-27,SPR-04,,UX design,7.4,True,Approved
+TS-000447,EMP-200,2026-03-02,SPR-05,,Project management,7.7,True,Approved
+TS-000448,EMP-200,2026-03-03,SPR-05,,Project management,7.7,True,Approved
+TS-000449,EMP-200,2026-03-05,SPR-05,,Project management,7.6,True,Approved
+TS-000450,EMP-200,2026-03-06,SPR-05,,Meetings,7.6,True,Approved
+TS-000451,EMP-200,2026-03-09,SPR-05,,Meetings,7.2,True,Approved
+TS-000452,EMP-200,2026-03-10,SPR-05,,Meetings,7.1,True,Approved
+TS-000453,EMP-200,2026-03-11,SPR-05,,Meetings,7.0,True,Approved
+TS-000454,EMP-200,2026-03-12,SPR-05,,Project management,7.7,True,Approved
+TS-000455,EMP-200,2026-03-13,SPR-05,,Meetings,7.3,True,Approved
+TS-000456,EMP-201,2026-03-02,SPR-05,,Impediment removal,7.3,True,Approved
+TS-000457,EMP-201,2026-03-03,SPR-05,,Impediment removal,7.4,True,Approved
+TS-000458,EMP-201,2026-03-05,SPR-05,,Impediment removal,7.6,True,Approved
+TS-000459,EMP-201,2026-03-06,SPR-05,,Impediment removal,7.1,True,Approved
+TS-000460,EMP-201,2026-03-09,SPR-05,,Scrum ceremonies,7.4,True,Approved
+TS-000461,EMP-201,2026-03-10,SPR-05,,Scrum ceremonies,7.8,True,Approved
+TS-000462,EMP-201,2026-03-12,SPR-05,,Impediment removal,7.2,True,Approved
+TS-000463,EMP-201,2026-03-13,SPR-05,,Scrum ceremonies,8.0,True,Approved
+TS-000464,EMP-202,2026-03-02,SPR-05,,UAT support,7.6,True,Approved
+TS-000465,EMP-202,2026-03-03,SPR-05,,UAT support,7.3,True,Approved
+TS-000466,EMP-202,2026-03-05,SPR-05,,Meetings,7.6,True,Approved
+TS-000467,EMP-202,2026-03-06,SPR-05,,Requirements/Backlog refinement,7.4,True,Approved
+TS-000468,EMP-202,2026-03-09,SPR-05,,Requirements/Backlog refinement,7.4,True,Approved
+TS-000469,EMP-202,2026-03-10,SPR-05,,Requirements/Backlog refinement,7.3,True,Approved
+TS-000470,EMP-202,2026-03-11,SPR-05,,Requirements/Backlog refinement,7.4,True,Approved
+TS-000471,EMP-202,2026-03-12,SPR-05,,Requirements/Backlog refinement,7.5,True,Approved
+TS-000472,EMP-202,2026-03-13,SPR-05,,Requirements/Backlog refinement,7.2,True,Approved
+TS-000473,EMP-203,2026-03-02,SPR-05,,Design,7.3,True,Approved
+TS-000474,EMP-203,2026-03-03,SPR-05,,Design,7.7,True,Approved
+TS-000475,EMP-203,2026-03-05,SPR-05,,Design,7.4,True,Approved
+TS-000476,EMP-203,2026-03-06,SPR-05,,Design,8.0,True,Approved
+TS-000477,EMP-203,2026-03-11,SPR-05,,Design,7.6,True,Approved
+TS-000478,EMP-203,2026-03-12,SPR-05,,Meetings,7.3,True,Approved
+TS-000479,EMP-203,2026-03-13,SPR-05,,Meetings,7.4,True,Approved
+TS-000480,EMP-204,2026-03-02,SPR-05,WI-0051,Development,7.2,True,Approved
+TS-000481,EMP-204,2026-03-03,SPR-05,WI-0051,Development,7.5,True,Approved
+TS-000482,EMP-204,2026-03-05,SPR-05,WI-0048,Development,7.4,True,Approved
+TS-000483,EMP-204,2026-03-06,SPR-05,WI-0048,Code review,7.4,True,Approved
+TS-000484,EMP-204,2026-03-09,SPR-05,WI-0051,Development,7.6,True,Approved
+TS-000485,EMP-204,2026-03-12,SPR-05,WI-0048,Code review,7.3,True,Approved
+TS-000486,EMP-205,2026-03-02,SPR-05,WI-0050,Development,7.3,True,Approved
+TS-000487,EMP-205,2026-03-03,SPR-05,WI-0050,Development,7.2,True,Approved
+TS-000488,EMP-205,2026-03-05,SPR-05,WI-0050,Development,7.4,True,Approved
+TS-000489,EMP-205,2026-03-06,SPR-05,WI-0050,Development,7.4,True,Approved
+TS-000490,EMP-205,2026-03-09,SPR-05,WI-0050,Development,7.4,True,Approved
+TS-000491,EMP-205,2026-03-10,SPR-05,WI-0050,Development,7.6,True,Approved
+TS-000492,EMP-205,2026-03-11,SPR-05,WI-0050,Code review,7.7,True,Approved
+TS-000493,EMP-205,2026-03-12,SPR-05,WI-0050,Code review,7.7,True,Approved
+TS-000494,EMP-205,2026-03-13,SPR-05,WI-0050,Development,7.1,True,Approved
+TS-000495,EMP-206,2026-03-02,SPR-05,WI-0038,Development,7.5,True,Approved
+TS-000496,EMP-206,2026-03-03,SPR-05,WI-0038,Development,7.4,True,Approved
+TS-000497,EMP-206,2026-03-05,SPR-05,WI-0038,Defect fix,7.4,True,Approved
+TS-000498,EMP-206,2026-03-06,SPR-05,WI-0047,Development,7.1,True,Approved
+TS-000499,EMP-206,2026-03-09,SPR-05,WI-0038,Code review,7.9,True,Approved
+TS-000500,EMP-206,2026-03-10,SPR-05,WI-0047,Code review,7.1,True,Approved
+TS-000501,EMP-206,2026-03-11,SPR-05,WI-0038,Development,7.3,True,Approved
+TS-000502,EMP-206,2026-03-12,SPR-05,,Meetings,7.5,True,Approved
+TS-000503,EMP-206,2026-03-13,SPR-05,WI-0047,Development,7.4,True,Approved
+TS-000504,EMP-207,2026-03-02,SPR-05,WI-0046,Development,7.2,True,Approved
+TS-000505,EMP-207,2026-03-05,SPR-05,WI-0046,Development,7.6,True,Approved
+TS-000506,EMP-207,2026-03-06,SPR-05,WI-0046,Development,7.8,True,Approved
+TS-000507,EMP-207,2026-03-09,SPR-05,WI-0049,Development,7.3,True,Approved
+TS-000508,EMP-207,2026-03-10,SPR-05,WI-0046,Development,7.4,True,Approved
+TS-000509,EMP-207,2026-03-11,SPR-05,WI-0046,Development,7.0,True,Approved
+TS-000510,EMP-207,2026-03-12,SPR-05,,Meetings,7.4,True,Approved
+TS-000511,EMP-208,2026-03-02,SPR-05,WI-0047,Test execution,7.5,True,Approved
+TS-000512,EMP-208,2026-03-03,SPR-05,,Meetings,7.4,True,Approved
+TS-000513,EMP-208,2026-03-05,SPR-05,WI-0048,Test execution,7.1,True,Approved
+TS-000514,EMP-208,2026-03-06,SPR-05,WI-0051,Test execution,7.2,True,Approved
+TS-000515,EMP-208,2026-03-09,SPR-05,WI-0038,Test automation,7.4,True,Approved
+TS-000516,EMP-208,2026-03-11,SPR-05,WI-0047,Test execution,7.4,True,Approved
+TS-000517,EMP-208,2026-03-12,SPR-05,WI-0050,Test design,7.5,True,Approved
+TS-000518,EMP-208,2026-03-13,SPR-05,,Meetings,7.5,True,Approved
+TS-000519,EMP-209,2026-03-02,SPR-05,WI-0050,Test execution,7.4,True,Approved
+TS-000520,EMP-209,2026-03-05,SPR-05,WI-0051,Test design,7.1,True,Approved
+TS-000521,EMP-209,2026-03-06,SPR-05,,Meetings,9.1,True,Approved
+TS-000522,EMP-209,2026-03-09,SPR-05,WI-0051,Test design,7.6,True,Approved
+TS-000523,EMP-209,2026-03-10,SPR-05,WI-0038,Test execution,7.4,True,Approved
+TS-000524,EMP-209,2026-03-11,SPR-05,WI-0046,Test automation,7.5,True,Approved
+TS-000525,EMP-209,2026-03-12,SPR-05,WI-0051,Test execution,7.5,True,Approved
+TS-000526,EMP-209,2026-03-13,SPR-05,WI-0038,Test execution,11.0,True,Approved
+TS-000527,EMP-210,2026-03-02,SPR-05,,Meetings,7.6,True,Approved
+TS-000528,EMP-210,2026-03-03,SPR-05,WI-0051,CI/CD & environments,7.4,True,Approved
+TS-000529,EMP-210,2026-03-05,SPR-05,WI-0046,CI/CD & environments,7.1,True,Approved
+TS-000530,EMP-210,2026-03-06,SPR-05,,Meetings,7.2,True,Approved
+TS-000531,EMP-210,2026-03-10,SPR-05,WI-0049,CI/CD & environments,7.4,True,Approved
+TS-000532,EMP-210,2026-03-11,SPR-05,WI-0049,CI/CD & environments,7.3,True,Approved
+TS-000533,EMP-210,2026-03-12,SPR-05,,Meetings,7.3,True,Approved
+TS-000534,EMP-211,2026-03-02,SPR-05,,UX design,7.5,True,Approved
+TS-000535,EMP-211,2026-03-03,SPR-05,,Meetings,7.3,True,Approved
+TS-000536,EMP-211,2026-03-05,SPR-05,,UX design,7.6,True,Approved
+TS-000537,EMP-211,2026-03-06,SPR-05,,Meetings,7.2,True,Approved
+TS-000538,EMP-211,2026-03-10,SPR-05,,Meetings,7.8,True,Approved
+TS-000539,EMP-211,2026-03-11,SPR-05,,User research,8.0,True,Approved
+TS-000540,EMP-211,2026-03-12,SPR-05,,UX design,7.3,True,Approved
+TS-000541,EMP-211,2026-03-13,SPR-05,,UX design,7.2,True,Approved
+TS-000542,EMP-200,2026-03-16,SPR-06,,Project management,7.6,True,Approved
+TS-000543,EMP-200,2026-03-17,SPR-06,,Project management,7.6,True,Approved
+TS-000544,EMP-200,2026-03-18,SPR-06,,Reporting,7.5,True,Approved
+TS-000545,EMP-200,2026-03-20,SPR-06,,Project management,7.6,True,Approved
+TS-000546,EMP-200,2026-03-23,SPR-06,,Project management,7.1,True,Approved
+TS-000547,EMP-200,2026-03-24,SPR-06,,Project management,7.2,True,Approved
+TS-000548,EMP-200,2026-03-25,SPR-06,,Project management,7.5,True,Approved
+TS-000549,EMP-200,2026-03-27,SPR-06,,Project management,7.5,True,Approved
+TS-000550,EMP-201,2026-03-16,SPR-06,,Impediment removal,7.5,True,Approved
+TS-000551,EMP-201,2026-03-17,SPR-06,,Scrum ceremonies,7.4,True,Approved
+TS-000552,EMP-201,2026-03-20,SPR-06,,Impediment removal,7.0,True,Approved
+TS-000553,EMP-201,2026-03-23,SPR-06,,Impediment removal,7.3,True,Approved
+TS-000554,EMP-201,2026-03-24,SPR-06,,Meetings,7.8,True,Approved
+TS-000555,EMP-201,2026-03-25,SPR-06,,Impediment removal,7.3,True,Approved
+TS-000556,EMP-201,2026-03-26,SPR-06,,Meetings,7.6,True,Approved
+TS-000557,EMP-201,2026-03-27,SPR-06,,Impediment removal,7.3,True,Approved
+TS-000558,EMP-202,2026-03-16,SPR-06,,Requirements/Backlog refinement,7.6,True,Approved
+TS-000559,EMP-202,2026-03-17,SPR-06,,Requirements/Backlog refinement,7.8,True,Approved
+TS-000560,EMP-202,2026-03-18,SPR-06,,Meetings,7.2,True,Approved
+TS-000561,EMP-202,2026-03-20,SPR-06,,Requirements/Backlog refinement,7.6,True,Approved
+TS-000562,EMP-202,2026-03-23,SPR-06,,Requirements/Backlog refinement,6.9,True,Approved
+TS-000563,EMP-202,2026-03-24,SPR-06,,Requirements/Backlog refinement,7.1,True,Approved
+TS-000564,EMP-202,2026-03-25,SPR-06,,Requirements/Backlog refinement,7.4,True,Approved
+TS-000565,EMP-202,2026-03-26,SPR-06,,Meetings,7.6,True,Approved
+TS-000566,EMP-202,2026-03-27,SPR-06,,Meetings,7.4,True,Approved
+TS-000567,EMP-203,2026-03-16,SPR-06,WI-0053,Development,7.5,True,Approved
+TS-000568,EMP-203,2026-03-17,SPR-06,WI-0053,Code review,7.6,True,Approved
+TS-000569,EMP-203,2026-03-18,SPR-06,WI-0032,Development,7.4,True,Approved
+TS-000570,EMP-203,2026-03-20,SPR-06,WI-0057,Code review,7.6,True,Approved
+TS-000571,EMP-203,2026-03-24,SPR-06,WI-0055,Development,7.7,True,Approved
+TS-000572,EMP-203,2026-03-25,SPR-06,,Design,7.3,True,Approved
+TS-000573,EMP-203,2026-03-26,SPR-06,WI-0056,Code review,7.1,True,Approved
+TS-000574,EMP-203,2026-03-27,SPR-06,WI-0059,Code review,7.1,True,Approved
+TS-000575,EMP-204,2026-03-17,SPR-06,WI-0056,Development,7.3,True,Approved
+TS-000576,EMP-204,2026-03-18,SPR-06,WI-0056,Development,7.9,True,Approved
+TS-000577,EMP-204,2026-03-20,SPR-06,WI-0056,Defect fix,7.6,True,Approved
+TS-000578,EMP-204,2026-03-23,SPR-06,,Meetings,7.7,True,Approved
+TS-000579,EMP-204,2026-03-24,SPR-06,WI-0056,Development,7.2,True,Approved
+TS-000580,EMP-204,2026-03-25,SPR-06,WI-0056,Development,7.1,True,Approved
+TS-000581,EMP-204,2026-03-26,SPR-06,,Meetings,7.8,True,Approved
+TS-000582,EMP-204,2026-03-27,SPR-06,WI-0056,Development,7.4,True,Approved
+TS-000583,EMP-205,2026-03-16,SPR-06,WI-0057,Development,7.4,True,Approved
+TS-000584,EMP-205,2026-03-17,SPR-06,WI-0057,Development,7.6,True,Approved
+TS-000585,EMP-205,2026-03-18,SPR-06,WI-0057,Development,7.4,True,Approved
+TS-000586,EMP-205,2026-03-20,SPR-06,WI-0057,Defect fix,7.4,True,Approved
+TS-000587,EMP-205,2026-03-23,SPR-06,WI-0057,Defect fix,7.5,True,Approved
+TS-000588,EMP-205,2026-03-24,SPR-06,WI-0057,Code review,7.4,True,Approved
+TS-000589,EMP-205,2026-03-25,SPR-06,WI-0057,Code review,7.3,True,Approved
+TS-000590,EMP-205,2026-03-26,SPR-06,WI-0057,Development,7.1,True,Approved
+TS-000591,EMP-205,2026-03-27,SPR-06,WI-0057,Development,7.5,True,Approved
+TS-000592,EMP-206,2026-03-16,SPR-06,WI-0038,Development,7.1,True,Approved
+TS-000593,EMP-206,2026-03-17,SPR-06,WI-0053,Development,7.3,True,Approved
+TS-000594,EMP-206,2026-03-18,SPR-06,WI-0059,Development,7.9,True,Approved
+TS-000595,EMP-206,2026-03-20,SPR-06,WI-0053,Development,7.2,True,Approved
+TS-000596,EMP-206,2026-03-23,SPR-06,WI-0055,Development,7.9,True,Approved
+TS-000597,EMP-206,2026-03-25,SPR-06,WI-0055,Defect fix,7.6,True,Approved
+TS-000598,EMP-206,2026-03-26,SPR-06,WI-0054,Defect fix,7.7,True,Approved
+TS-000599,EMP-207,2026-03-16,SPR-06,WI-0058,Development,7.5,True,Approved
+TS-000600,EMP-207,2026-03-17,SPR-06,WI-0058,Code review,7.0,True,Approved
+TS-000601,EMP-207,2026-03-18,SPR-06,WI-0058,Code review,7.4,True,Approved
+TS-000602,EMP-207,2026-03-20,SPR-06,WI-0058,Development,7.1,True,Approved
+TS-000603,EMP-207,2026-03-23,SPR-06,WI-0058,Development,7.3,True,Approved
+TS-000604,EMP-207,2026-03-24,SPR-06,,Meetings,7.8,True,Approved
+TS-000605,EMP-207,2026-03-27,SPR-06,WI-0058,Development,7.4,True,Approved
+TS-000606,EMP-208,2026-03-16,SPR-06,,Meetings,7.2,True,Approved
+TS-000607,EMP-208,2026-03-17,SPR-06,WI-0056,Test execution,7.4,True,Approved
+TS-000608,EMP-208,2026-03-18,SPR-06,WI-0038,Test automation,7.4,True,Approved
+TS-000609,EMP-208,2026-03-20,SPR-06,WI-0055,Test automation,7.6,True,Approved
+TS-000610,EMP-208,2026-03-23,SPR-06,WI-0038,Test execution,7.7,True,Approved
+TS-000611,EMP-208,2026-03-24,SPR-06,WI-0056,Test execution,7.1,True,Approved
+TS-000612,EMP-208,2026-03-25,SPR-06,WI-0059,Test automation,7.2,True,Approved
+TS-000613,EMP-208,2026-03-26,SPR-06,WI-0052,Test execution,7.0,True,Approved
+TS-000614,EMP-208,2026-03-27,SPR-06,WI-0056,Test automation,7.7,True,Approved
+TS-000615,EMP-209,2026-03-16,SPR-06,WI-0032,Test execution,8.0,True,Approved
+TS-000616,EMP-209,2026-03-17,SPR-06,WI-0059,Test execution,7.3,True,Approved
+TS-000617,EMP-209,2026-03-18,SPR-06,WI-0059,Test automation,7.4,True,Approved
+TS-000618,EMP-209,2026-03-20,SPR-06,WI-0055,Test execution,7.3,True,Approved
+TS-000619,EMP-209,2026-03-23,SPR-06,WI-0058,Test execution,7.3,True,Approved
+TS-000620,EMP-209,2026-03-24,SPR-06,WI-0056,Test automation,7.3,True,Approved
+TS-000621,EMP-209,2026-03-25,SPR-06,WI-0052,Test automation,7.5,True,Approved
+TS-000622,EMP-209,2026-03-26,SPR-06,WI-0056,Test execution,7.5,True,Approved
+TS-000623,EMP-209,2026-03-27,SPR-06,WI-0059,Test execution,7.6,True,Approved
+TS-000624,EMP-210,2026-03-16,SPR-06,WI-0053,CI/CD & environments,7.3,True,Approved
+TS-000625,EMP-210,2026-03-18,SPR-06,WI-0058,CI/CD & environments,7.6,True,Approved
+TS-000626,EMP-210,2026-03-20,SPR-06,WI-0052,CI/CD & environments,7.1,True,Approved
+TS-000627,EMP-210,2026-03-23,SPR-06,WI-0032,CI/CD & environments,7.3,True,Approved
+TS-000628,EMP-210,2026-03-24,SPR-06,WI-0032,CI/CD & environments,7.7,True,Approved
+TS-000629,EMP-210,2026-03-26,SPR-06,WI-0056,CI/CD & environments,7.1,True,Approved
+TS-000630,EMP-210,2026-03-27,SPR-06,,Release support,7.1,True,Approved
+TS-000631,EMP-211,2026-03-16,SPR-06,,UX design,7.2,True,Approved
+TS-000632,EMP-211,2026-03-17,SPR-06,,User research,7.3,True,Approved
+TS-000633,EMP-211,2026-03-18,SPR-06,,Meetings,7.6,True,Approved
+TS-000634,EMP-211,2026-03-20,SPR-06,,UX design,7.4,True,Approved
+TS-000635,EMP-211,2026-03-23,SPR-06,,UX design,7.8,True,Approved
+TS-000636,EMP-211,2026-03-24,SPR-06,,UX design,7.6,True,Approved
+TS-000637,EMP-211,2026-03-25,SPR-06,,UX design,7.5,True,Approved
+TS-000638,EMP-211,2026-03-26,SPR-06,,UX design,7.8,True,Approved
+TS-000639,EMP-200,2026-03-30,SPR-07,,Reporting,7.3,True,Approved
+TS-000640,EMP-200,2026-03-31,SPR-07,,Project management,6.8,True,Approved
+TS-000641,EMP-200,2026-04-01,SPR-07,,Meetings,7.5,True,Approved
+TS-000642,EMP-200,2026-04-02,SPR-07,,Project management,7.4,True,Approved
+TS-000643,EMP-200,2026-04-06,SPR-07,,Reporting,7.9,True,Approved
+TS-000644,EMP-200,2026-04-07,SPR-07,,Meetings,7.8,True,Approved
+TS-000645,EMP-200,2026-04-08,SPR-07,,Project management,7.5,True,Approved
+TS-000646,EMP-200,2026-04-09,SPR-07,,Meetings,7.2,True,Approved
+TS-000647,EMP-200,2026-04-10,SPR-07,,Project management,7.9,True,Approved
+TS-000648,EMP-201,2026-03-30,SPR-07,,Scrum ceremonies,7.5,True,Approved
+TS-000649,EMP-201,2026-03-31,SPR-07,,Impediment removal,7.9,True,Approved
+TS-000650,EMP-201,2026-04-01,SPR-07,,Impediment removal,7.3,True,Approved
+TS-000651,EMP-201,2026-04-02,SPR-07,,Impediment removal,7.2,True,Approved
+TS-000652,EMP-201,2026-04-06,SPR-07,,Scrum ceremonies,7.7,True,Approved
+TS-000653,EMP-201,2026-04-07,SPR-07,,Scrum ceremonies,7.4,True,Approved
+TS-000654,EMP-201,2026-04-08,SPR-07,,Scrum ceremonies,7.4,True,Approved
+TS-000655,EMP-201,2026-04-09,SPR-07,,Scrum ceremonies,7.8,True,Approved
+TS-000656,EMP-201,2026-04-10,SPR-07,,Scrum ceremonies,7.4,True,Approved
+TS-000657,EMP-202,2026-03-30,SPR-07,,UAT support,7.4,True,Approved
+TS-000658,EMP-202,2026-03-31,SPR-07,,Requirements/Backlog refinement,7.4,True,Approved
+TS-000659,EMP-202,2026-04-01,SPR-07,,Requirements/Backlog refinement,7.3,True,Approved
+TS-000660,EMP-202,2026-04-02,SPR-07,,Requirements/Backlog refinement,7.3,True,Approved
+TS-000661,EMP-202,2026-04-06,SPR-07,,Requirements/Backlog refinement,7.4,True,Approved
+TS-000662,EMP-202,2026-04-07,SPR-07,,Requirements/Backlog refinement,7.5,True,Approved
+TS-000663,EMP-202,2026-04-08,SPR-07,,Requirements/Backlog refinement,7.4,True,Approved
+TS-000664,EMP-202,2026-04-10,SPR-07,,Requirements/Backlog refinement,6.8,True,Approved
+TS-000665,EMP-203,2026-03-30,SPR-07,,Design,7.4,True,Approved
+TS-000666,EMP-203,2026-03-31,SPR-07,,Meetings,8.0,True,Approved
+TS-000667,EMP-203,2026-04-01,SPR-07,WI-0067,Code review,7.4,True,Approved
+TS-000668,EMP-203,2026-04-02,SPR-07,,Design,9.9,True,Approved
+TS-000669,EMP-203,2026-04-06,SPR-07,WI-0064,Code review,7.5,True,Approved
+TS-000670,EMP-203,2026-04-07,SPR-07,WI-0070,Code review,7.7,True,Approved
+TS-000671,EMP-203,2026-04-08,SPR-07,WI-0069,Code review,7.8,True,Approved
+TS-000672,EMP-203,2026-04-09,SPR-07,,Design,7.4,True,Approved
+TS-000673,EMP-203,2026-04-10,SPR-07,,Meetings,7.7,True,Approved
+TS-000674,EMP-204,2026-03-30,SPR-07,WI-0066,Development,7.4,True,Approved
+TS-000675,EMP-204,2026-04-01,SPR-07,WI-0067,Defect fix,7.2,True,Approved
+TS-000676,EMP-204,2026-04-02,SPR-07,WI-0070,Defect fix,7.7,True,Approved
+TS-000677,EMP-204,2026-04-06,SPR-07,WI-0072,Development,9.9,True,Approved
+TS-000678,EMP-204,2026-04-07,SPR-07,WI-0067,Development,7.5,True,Approved
+TS-000679,EMP-204,2026-04-09,SPR-07,WI-0066,Development,7.9,True,Approved
+TS-000680,EMP-204,2026-04-10,SPR-07,WI-0072,Development,7.5,True,Approved
+TS-000681,EMP-205,2026-03-30,SPR-07,WI-0065,Code review,7.0,True,Approved
+TS-000682,EMP-205,2026-03-31,SPR-07,,Meetings,7.7,True,Approved
+TS-000683,EMP-205,2026-04-01,SPR-07,WI-0060,Development,7.1,True,Approved
+TS-000684,EMP-205,2026-04-02,SPR-07,WI-0060,Development,7.2,True,Approved
+TS-000685,EMP-205,2026-04-06,SPR-07,WI-0065,Development,7.7,True,Approved
+TS-000686,EMP-205,2026-04-07,SPR-07,WI-0065,Code review,7.3,True,Approved
+TS-000687,EMP-205,2026-04-08,SPR-07,WI-0061,Defect fix,7.4,True,Approved
+TS-000688,EMP-205,2026-04-09,SPR-07,WI-0060,Development,7.3,True,Approved
+TS-000689,EMP-205,2026-04-10,SPR-07,WI-0060,Development,7.8,True,Approved
+TS-000690,EMP-206,2026-03-30,SPR-07,WI-0064,Development,7.3,True,Approved
+TS-000691,EMP-206,2026-03-31,SPR-07,WI-0071,Development,9.1,True,Approved
+TS-000692,EMP-206,2026-04-01,SPR-07,WI-0068,Development,7.2,True,Approved
+TS-000693,EMP-206,2026-04-02,SPR-07,WI-0069,Development,7.8,True,Approved
+TS-000694,EMP-206,2026-04-06,SPR-07,WI-0064,Defect fix,7.6,True,Approved
+TS-000695,EMP-206,2026-04-07,SPR-07,WI-0068,Development,7.6,True,Approved
+TS-000696,EMP-206,2026-04-08,SPR-07,WI-0071,Code review,7.4,True,Approved
+TS-000697,EMP-206,2026-04-09,SPR-07,WI-0071,Development,7.4,True,Approved
+TS-000698,EMP-207,2026-03-30,SPR-07,WI-0062,Development,7.8,True,Approved
+TS-000699,EMP-207,2026-03-31,SPR-07,WI-0073,Development,7.4,True,Approved
+TS-000700,EMP-207,2026-04-01,SPR-07,WI-0062,Development,7.1,True,Approved
+TS-000701,EMP-207,2026-04-02,SPR-07,WI-0062,Development,7.4,True,Approved
+TS-000702,EMP-207,2026-04-06,SPR-07,WI-0073,Development,7.2,True,Approved
+TS-000703,EMP-207,2026-04-07,SPR-07,WI-0062,Development,7.5,True,Approved
+TS-000704,EMP-207,2026-04-08,SPR-07,WI-0073,Code review,7.0,True,Approved
+TS-000705,EMP-207,2026-04-09,SPR-07,WI-0062,Defect fix,7.5,True,Approved
+TS-000706,EMP-207,2026-04-10,SPR-07,WI-0073,Defect fix,7.6,True,Approved
+TS-000707,EMP-208,2026-03-30,SPR-07,WI-0071,Test design,7.7,True,Approved
+TS-000708,EMP-208,2026-03-31,SPR-07,WI-0069,Test execution,7.6,True,Approved
+TS-000709,EMP-208,2026-04-01,SPR-07,WI-0072,Test execution,7.4,True,Approved
+TS-000710,EMP-208,2026-04-02,SPR-07,WI-0069,Test execution,7.7,True,Approved
+TS-000711,EMP-208,2026-04-06,SPR-07,WI-0062,Test execution,7.5,True,Approved
+TS-000712,EMP-208,2026-04-07,SPR-07,WI-0063,Test design,7.6,True,Approved
+TS-000713,EMP-208,2026-04-08,SPR-07,WI-0059,Test design,7.2,True,Approved
+TS-000714,EMP-208,2026-04-09,SPR-07,WI-0065,Test design,7.3,True,Approved
+TS-000715,EMP-208,2026-04-10,SPR-07,WI-0066,Test execution,7.1,True,Approved
+TS-000716,EMP-209,2026-03-30,SPR-07,WI-0070,Test execution,7.5,True,Approved
+TS-000717,EMP-209,2026-03-31,SPR-07,WI-0060,Test automation,7.7,True,Approved
+TS-000718,EMP-209,2026-04-01,SPR-07,WI-0064,Test design,7.8,True,Approved
+TS-000719,EMP-209,2026-04-02,SPR-07,WI-0064,Test execution,9.6,True,Approved
+TS-000720,EMP-209,2026-04-06,SPR-07,WI-0072,Test design,7.9,True,Approved
+TS-000721,EMP-209,2026-04-07,SPR-07,WI-0063,Test automation,7.2,True,Approved
+TS-000722,EMP-209,2026-04-08,SPR-07,WI-0063,Test execution,7.0,True,Approved
+TS-000723,EMP-209,2026-04-10,SPR-07,WI-0065,Test execution,7.6,True,Approved
+TS-000724,EMP-210,2026-03-30,SPR-07,WI-0073,CI/CD & environments,7.5,True,Approved
+TS-000725,EMP-210,2026-03-31,SPR-07,,Release support,7.0,True,Approved
+TS-000726,EMP-210,2026-04-01,SPR-07,,Release support,7.0,True,Approved
+TS-000727,EMP-210,2026-04-02,SPR-07,WI-0070,CI/CD & environments,7.2,True,Approved
+TS-000728,EMP-210,2026-04-06,SPR-07,,Release support,7.0,True,Approved
+TS-000729,EMP-210,2026-04-07,SPR-07,WI-0061,CI/CD & environments,10.4,True,Approved
+TS-000730,EMP-210,2026-04-08,SPR-07,WI-0064,CI/CD & environments,8.0,True,Approved
+TS-000731,EMP-210,2026-04-09,SPR-07,,Meetings,8.0,True,Approved
+TS-000732,EMP-210,2026-04-10,SPR-07,WI-0071,CI/CD & environments,7.1,True,Approved
+TS-000733,EMP-211,2026-03-30,SPR-07,,UX design,7.5,True,Approved
+TS-000734,EMP-211,2026-03-31,SPR-07,,Meetings,7.4,True,Approved
+TS-000735,EMP-211,2026-04-01,SPR-07,,UX design,6.9,True,Approved
+TS-000736,EMP-211,2026-04-02,SPR-07,,UX design,7.1,True,Approved
+TS-000737,EMP-211,2026-04-06,SPR-07,,UX design,7.2,True,Approved
+TS-000738,EMP-211,2026-04-07,SPR-07,,User research,7.1,True,Approved
+TS-000739,EMP-211,2026-04-08,SPR-07,,UX design,7.6,True,Approved
+TS-000740,EMP-211,2026-04-09,SPR-07,,Meetings,7.1,True,Approved
+TS-000741,EMP-211,2026-04-10,SPR-07,,UX design,7.3,True,Approved
+TS-000742,EMP-200,2026-04-13,SPR-08,,Project management,7.7,True,Approved
+TS-000743,EMP-200,2026-04-14,SPR-08,,Project management,7.3,True,Approved
+TS-000744,EMP-200,2026-04-15,SPR-08,,Reporting,7.4,True,Approved
+TS-000745,EMP-200,2026-04-16,SPR-08,,Project management,7.4,True,Approved
+TS-000746,EMP-200,2026-04-17,SPR-08,,Project management,7.4,True,Approved
+TS-000747,EMP-200,2026-04-20,SPR-08,,Project management,7.5,True,Approved
+TS-000748,EMP-200,2026-04-22,SPR-08,,Meetings,7.1,True,Approved
+TS-000749,EMP-200,2026-04-23,SPR-08,,Project management,7.9,True,Approved
+TS-000750,EMP-200,2026-04-24,SPR-08,,Reporting,7.0,True,Approved
+TS-000751,EMP-201,2026-04-13,SPR-08,,Impediment removal,7.5,True,Approved
+TS-000752,EMP-201,2026-04-14,SPR-08,,Impediment removal,7.3,True,Approved
+TS-000753,EMP-201,2026-04-15,SPR-08,,Meetings,7.6,True,Approved
+TS-000754,EMP-201,2026-04-16,SPR-08,,Impediment removal,7.5,True,Approved
+TS-000755,EMP-201,2026-04-17,SPR-08,,Scrum ceremonies,7.3,True,Approved
+TS-000756,EMP-201,2026-04-20,SPR-08,,Meetings,7.0,True,Approved
+TS-000757,EMP-201,2026-04-21,SPR-08,,Impediment removal,7.7,True,Approved
+TS-000758,EMP-201,2026-04-22,SPR-08,,Impediment removal,7.2,True,Approved
+TS-000759,EMP-201,2026-04-24,SPR-08,,Meetings,7.0,True,Approved
+TS-000760,EMP-202,2026-04-13,SPR-08,,Requirements/Backlog refinement,7.2,True,Approved
+TS-000761,EMP-202,2026-04-14,SPR-08,,Requirements/Backlog refinement,7.5,True,Approved
+TS-000762,EMP-202,2026-04-15,SPR-08,,Requirements/Backlog refinement,7.2,True,Approved
+TS-000763,EMP-202,2026-04-16,SPR-08,,Requirements/Backlog refinement,7.8,True,Approved
+TS-000764,EMP-202,2026-04-20,SPR-08,,Meetings,7.4,True,Approved
+TS-000765,EMP-202,2026-04-21,SPR-08,,Requirements/Backlog refinement,7.2,True,Approved
+TS-000766,EMP-202,2026-04-22,SPR-08,,Requirements/Backlog refinement,7.5,True,Approved
+TS-000767,EMP-202,2026-04-23,SPR-08,,UAT support,7.4,True,Approved
+TS-000768,EMP-202,2026-04-24,SPR-08,,Requirements/Backlog refinement,7.5,True,Approved
+TS-000769,EMP-203,2026-04-13,SPR-08,WI-0075,Code review,7.8,True,Approved
+TS-000770,EMP-203,2026-04-14,SPR-08,WI-0082,Code review,9.7,True,Approved
+TS-000771,EMP-203,2026-04-15,SPR-08,WI-0082,Code review,8.4,True,Approved
+TS-000772,EMP-203,2026-04-16,SPR-08,,Design,7.4,True,Approved
+TS-000773,EMP-203,2026-04-17,SPR-08,WI-0074,Code review,10.1,True,Approved
+TS-000774,EMP-203,2026-04-20,SPR-08,WI-0083,Code review,9.2,True,Approved
+TS-000775,EMP-203,2026-04-22,SPR-08,WI-0077,Development,7.1,True,Approved
+TS-000776,EMP-203,2026-04-23,SPR-08,,Design,7.8,True,Approved
+TS-000777,EMP-203,2026-04-24,SPR-08,WI-0078,Code review,7.7,True,Approved
+TS-000778,EMP-204,2026-04-13,SPR-08,WI-0078,Development,6.9,True,Approved
+TS-000779,EMP-204,2026-04-14,SPR-08,WI-0078,Development,10.0,True,Approved
+TS-000780,EMP-204,2026-04-15,SPR-08,WI-0078,Defect fix,7.5,True,Approved
+TS-000781,EMP-204,2026-04-16,SPR-08,WI-0078,Development,9.9,True,Approved
+TS-000782,EMP-204,2026-04-17,SPR-08,WI-0078,Code review,7.2,True,Approved
+TS-000783,EMP-204,2026-04-20,SPR-08,WI-0078,Development,7.8,True,Approved
+TS-000784,EMP-204,2026-04-21,SPR-08,WI-0078,Development,7.4,True,Approved
+TS-000785,EMP-204,2026-04-22,SPR-08,WI-0078,Code review,6.9,True,Approved
+TS-000786,EMP-204,2026-04-23,SPR-08,WI-0078,Development,10.4,True,Approved
+TS-000787,EMP-205,2026-04-13,SPR-08,WI-0074,Development,10.0,True,Approved
+TS-000788,EMP-205,2026-04-14,SPR-08,WI-0081,Development,7.3,True,Approved
+TS-000789,EMP-205,2026-04-15,SPR-08,WI-0081,Development,7.7,True,Approved
+TS-000790,EMP-205,2026-04-16,SPR-08,,Meetings,7.6,True,Approved
+TS-000791,EMP-205,2026-04-17,SPR-08,WI-0074,Development,7.5,True,Approved
+TS-000792,EMP-205,2026-04-20,SPR-08,,Meetings,7.0,True,Approved
+TS-000793,EMP-205,2026-04-21,SPR-08,WI-0086,Defect fix,8.7,True,Approved
+TS-000794,EMP-205,2026-04-23,SPR-08,WI-0074,Development,8.6,True,Approved
+TS-000795,EMP-205,2026-04-24,SPR-08,WI-0086,Development,8.7,True,Approved
+TS-000796,EMP-206,2026-04-13,SPR-08,WI-0076,Development,10.0,True,Approved
+TS-000797,EMP-206,2026-04-14,SPR-08,WI-0084,Development,7.4,True,Approved
+TS-000798,EMP-206,2026-04-15,SPR-08,WI-0059,Development,7.6,True,Approved
+TS-000799,EMP-206,2026-04-16,SPR-08,WI-0076,Development,7.6,True,Approved
+TS-000800,EMP-206,2026-04-17,SPR-08,WI-0076,Development,10.0,True,Approved
+TS-000801,EMP-206,2026-04-20,SPR-08,WI-0059,Development,7.4,True,Approved
+TS-000802,EMP-206,2026-04-21,SPR-08,WI-0059,Defect fix,7.2,True,Approved
+TS-000803,EMP-206,2026-04-22,SPR-08,WI-0084,Development,8.6,True,Approved
+TS-000804,EMP-206,2026-04-24,SPR-08,WI-0076,Development,10.1,True,Approved
+TS-000805,EMP-207,2026-04-13,SPR-08,WI-0077,Defect fix,7.5,True,Approved
+TS-000806,EMP-207,2026-04-14,SPR-08,WI-0077,Development,7.2,True,Approved
+TS-000807,EMP-207,2026-04-15,SPR-08,WI-0085,Development,7.3,True,Approved
+TS-000808,EMP-207,2026-04-16,SPR-08,WI-0085,Development,9.0,True,Approved
+TS-000809,EMP-207,2026-04-17,SPR-08,WI-0083,Development,7.4,True,Approved
+TS-000810,EMP-207,2026-04-20,SPR-08,WI-0085,Defect fix,7.2,True,Approved
+TS-000811,EMP-207,2026-04-21,SPR-08,WI-0083,Development,9.7,True,Approved
+TS-000812,EMP-207,2026-04-22,SPR-08,WI-0083,Development,7.8,True,Approved
+TS-000813,EMP-207,2026-04-23,SPR-08,,Meetings,7.4,True,Approved
+TS-000814,EMP-207,2026-04-24,SPR-08,,Meetings,7.7,True,Approved
+TS-000815,EMP-208,2026-04-13,SPR-08,WI-0084,Test design,6.8,True,Approved
+TS-000816,EMP-208,2026-04-14,SPR-08,WI-0083,Test execution,7.1,True,Approved
+TS-000817,EMP-208,2026-04-15,SPR-08,WI-0059,Test automation,7.3,True,Approved
+TS-000818,EMP-208,2026-04-16,SPR-08,,Meetings,10.3,True,Approved
+TS-000819,EMP-208,2026-04-17,SPR-08,WI-0075,Test execution,7.8,True,Approved
+TS-000820,EMP-208,2026-04-20,SPR-08,WI-0085,Test design,8.2,True,Approved
+TS-000821,EMP-208,2026-04-21,SPR-08,WI-0080,Test execution,10.4,True,Approved
+TS-000822,EMP-208,2026-04-22,SPR-08,WI-0083,Test automation,7.6,True,Approved
+TS-000823,EMP-208,2026-04-23,SPR-08,WI-0075,Test automation,7.3,True,Approved
+TS-000824,EMP-208,2026-04-24,SPR-08,WI-0085,Test execution,6.8,True,Approved
+TS-000825,EMP-209,2026-04-13,SPR-08,WI-0075,Test execution,7.5,True,Approved
+TS-000826,EMP-209,2026-04-14,SPR-08,WI-0059,Test execution,6.8,True,Approved
+TS-000827,EMP-209,2026-04-15,SPR-08,WI-0076,Test execution,7.3,True,Approved
+TS-000828,EMP-209,2026-04-16,SPR-08,WI-0087,Test automation,10.5,True,Approved
+TS-000829,EMP-209,2026-04-17,SPR-08,WI-0085,Test design,9.2,True,Approved
+TS-000830,EMP-209,2026-04-20,SPR-08,WI-0080,Test execution,8.6,True,Approved
+TS-000831,EMP-209,2026-04-21,SPR-08,WI-0076,Test automation,7.2,True,Approved
+TS-000832,EMP-209,2026-04-22,SPR-08,WI-0074,Test automation,7.2,True,Approved
+TS-000833,EMP-209,2026-04-23,SPR-08,WI-0083,Test execution,7.5,True,Approved
+TS-000834,EMP-209,2026-04-24,SPR-08,,Meetings,7.7,True,Approved
+TS-000835,EMP-210,2026-04-14,SPR-08,WI-0082,CI/CD & environments,10.4,True,Approved
+TS-000836,EMP-210,2026-04-15,SPR-08,,Release support,9.4,True,Approved
+TS-000837,EMP-210,2026-04-16,SPR-08,WI-0086,CI/CD & environments,8.3,True,Approved
+TS-000838,EMP-210,2026-04-17,SPR-08,WI-0080,CI/CD & environments,8.8,True,Approved
+TS-000839,EMP-210,2026-04-20,SPR-08,WI-0078,CI/CD & environments,7.0,True,Approved
+TS-000840,EMP-210,2026-04-21,SPR-08,,Release support,7.6,True,Approved
+TS-000841,EMP-210,2026-04-22,SPR-08,WI-0087,CI/CD & environments,7.4,True,Approved
+TS-000842,EMP-210,2026-04-24,SPR-08,WI-0059,CI/CD & environments,7.8,True,Approved
+TS-000843,EMP-211,2026-04-13,SPR-08,,UX design,6.9,True,Approved
+TS-000844,EMP-211,2026-04-14,SPR-08,,UX design,7.3,True,Approved
+TS-000845,EMP-211,2026-04-15,SPR-08,,UX design,8.0,True,Approved
+TS-000846,EMP-211,2026-04-16,SPR-08,,UX design,7.5,True,Approved
+TS-000847,EMP-211,2026-04-17,SPR-08,,UX design,7.2,True,Approved
+TS-000848,EMP-211,2026-04-20,SPR-08,,UX design,7.2,True,Approved
+TS-000849,EMP-211,2026-04-21,SPR-08,,UX design,7.5,True,Approved
+TS-000850,EMP-211,2026-04-22,SPR-08,,Meetings,7.9,True,Approved
+TS-000851,EMP-211,2026-04-23,SPR-08,,UX design,7.2,True,Approved
+TS-000852,EMP-212,2026-04-13,SPR-08,,Meetings,7.6,True,Approved
+TS-000853,EMP-212,2026-04-14,SPR-08,WI-0075,Development,7.5,True,Approved
+TS-000854,EMP-212,2026-04-15,SPR-08,WI-0080,Development,9.4,True,Approved
+TS-000855,EMP-212,2026-04-17,SPR-08,WI-0087,Development,7.6,True,Approved
+TS-000856,EMP-212,2026-04-20,SPR-08,WI-0075,Code review,9.5,True,Approved
+TS-000857,EMP-212,2026-04-21,SPR-08,WI-0080,Development,7.4,True,Approved
+TS-000858,EMP-212,2026-04-22,SPR-08,WI-0087,Development,7.1,True,Approved
+TS-000859,EMP-212,2026-04-23,SPR-08,WI-0075,Development,9.2,True,Approved
+TS-000860,EMP-212,2026-04-24,SPR-08,WI-0087,Defect fix,8.0,True,Approved
+TS-000861,EMP-200,2026-04-27,SPR-09,,Reporting,7.2,True,Approved
+TS-000862,EMP-200,2026-04-28,SPR-09,,Reporting,7.6,True,Approved
+TS-000863,EMP-200,2026-04-29,SPR-09,,Meetings,7.3,True,Approved
+TS-000864,EMP-200,2026-04-30,SPR-09,,Project management,7.1,True,Approved
+TS-000865,EMP-200,2026-05-04,SPR-09,,Project management,7.4,True,Approved
+TS-000866,EMP-200,2026-05-05,SPR-09,,Project management,7.6,True,Approved
+TS-000867,EMP-200,2026-05-06,SPR-09,,Project management,7.3,True,Approved
+TS-000868,EMP-200,2026-05-07,SPR-09,,Meetings,7.6,True,Approved
+TS-000869,EMP-200,2026-05-08,SPR-09,,Project management,7.4,True,Approved
+TS-000870,EMP-201,2026-04-28,SPR-09,,Scrum ceremonies,7.5,True,Approved
+TS-000871,EMP-201,2026-04-30,SPR-09,,Meetings,7.4,True,Approved
+TS-000872,EMP-201,2026-05-04,SPR-09,,Scrum ceremonies,7.4,True,Approved
+TS-000873,EMP-201,2026-05-05,SPR-09,,Impediment removal,7.4,True,Approved
+TS-000874,EMP-201,2026-05-06,SPR-09,,Impediment removal,7.6,True,Approved
+TS-000875,EMP-201,2026-05-07,SPR-09,,Scrum ceremonies,8.0,True,Approved
+TS-000876,EMP-201,2026-05-08,SPR-09,,Meetings,7.6,True,Approved
+TS-000877,EMP-202,2026-04-27,SPR-09,,Requirements/Backlog refinement,7.6,True,Approved
+TS-000878,EMP-202,2026-04-28,SPR-09,,Requirements/Backlog refinement,7.2,True,Approved
+TS-000879,EMP-202,2026-04-29,SPR-09,,Requirements/Backlog refinement,6.8,True,Approved
+TS-000880,EMP-202,2026-04-30,SPR-09,,Meetings,7.0,True,Approved
+TS-000881,EMP-202,2026-05-04,SPR-09,,Meetings,7.6,True,Approved
+TS-000882,EMP-202,2026-05-05,SPR-09,,Meetings,7.3,True,Approved
+TS-000883,EMP-202,2026-05-06,SPR-09,,Requirements/Backlog refinement,7.1,True,Approved
+TS-000884,EMP-202,2026-05-07,SPR-09,,Requirements/Backlog refinement,7.3,True,Approved
+TS-000885,EMP-202,2026-05-08,SPR-09,,Requirements/Backlog refinement,7.3,True,Approved
+TS-000886,EMP-203,2026-04-27,SPR-09,WI-0092,Code review,7.3,True,Approved
+TS-000887,EMP-203,2026-04-29,SPR-09,,Design,7.3,True,Approved
+TS-000888,EMP-203,2026-04-30,SPR-09,,Meetings,7.3,True,Approved
+TS-000889,EMP-203,2026-05-04,SPR-09,,Meetings,7.0,True,Approved
+TS-000890,EMP-203,2026-05-05,SPR-09,WI-0090,Code review,7.2,True,Approved
+TS-000891,EMP-203,2026-05-06,SPR-09,WI-0083,Code review,7.3,True,Approved
+TS-000892,EMP-203,2026-05-07,SPR-09,,Design,7.3,True,Approved
+TS-000893,EMP-204,2026-04-27,SPR-09,WI-0094,Development,8.0,True,Approved
+TS-000894,EMP-204,2026-04-28,SPR-09,WI-0095,Development,7.3,True,Approved
+TS-000895,EMP-204,2026-04-29,SPR-09,WI-0094,Development,7.3,True,Approved
+TS-000896,EMP-204,2026-04-30,SPR-09,WI-0093,Development,7.7,True,Approved
+TS-000897,EMP-204,2026-05-04,SPR-09,WI-0093,Development,7.1,True,Approved
+TS-000898,EMP-204,2026-05-05,SPR-09,WI-0095,Defect fix,7.3,True,Approved
+TS-000899,EMP-204,2026-05-07,SPR-09,,Meetings,7.7,True,Approved
+TS-000900,EMP-204,2026-05-08,SPR-09,,Meetings,7.8,True,Approved
+TS-000901,EMP-205,2026-04-27,SPR-09,WI-0074,Development,7.4,True,Approved
+TS-000902,EMP-205,2026-04-28,SPR-09,,Meetings,7.6,True,Approved
+TS-000903,EMP-205,2026-04-29,SPR-09,WI-0074,Development,9.6,True,Approved
+TS-000904,EMP-205,2026-04-30,SPR-09,WI-0074,Development,9.9,True,Approved
+TS-000905,EMP-205,2026-05-04,SPR-09,,Meetings,7.4,True,Approved
+TS-000906,EMP-205,2026-05-05,SPR-09,WI-0074,Development,7.3,True,Approved
+TS-000907,EMP-205,2026-05-06,SPR-09,WI-0074,Development,7.3,True,Approved
+TS-000908,EMP-205,2026-05-07,SPR-09,WI-0074,Development,7.7,True,Approved
+TS-000909,EMP-205,2026-05-08,SPR-09,WI-0074,Development,7.4,True,Approved
+TS-000910,EMP-207,2026-04-27,SPR-09,WI-0092,Development,7.9,True,Approved
+TS-000911,EMP-207,2026-04-28,SPR-09,WI-0092,Development,7.3,True,Approved
+TS-000912,EMP-207,2026-04-29,SPR-09,WI-0089,Development,7.2,True,Approved
+TS-000913,EMP-207,2026-04-30,SPR-09,WI-0092,Development,7.3,True,Approved
+TS-000914,EMP-207,2026-05-04,SPR-09,WI-0083,Development,7.5,True,Approved
+TS-000915,EMP-207,2026-05-05,SPR-09,WI-0089,Development,7.4,True,Approved
+TS-000916,EMP-207,2026-05-06,SPR-09,WI-0088,Development,10.5,True,Approved
+TS-000917,EMP-207,2026-05-07,SPR-09,WI-0083,Code review,8.9,True,Approved
+TS-000918,EMP-207,2026-05-08,SPR-09,WI-0089,Defect fix,7.3,True,Approved
+TS-000919,EMP-208,2026-04-27,SPR-09,WI-0074,Test execution,7.2,True,Approved
+TS-000920,EMP-208,2026-04-28,SPR-09,WI-0088,Test execution,7.4,True,Approved
+TS-000921,EMP-208,2026-04-30,SPR-09,WI-0091,Test automation,7.6,True,Approved
+TS-000922,EMP-208,2026-05-04,SPR-09,WI-0083,Test automation,7.6,True,Approved
+TS-000923,EMP-208,2026-05-05,SPR-09,WI-0089,Test automation,6.8,True,Approved
+TS-000924,EMP-208,2026-05-06,SPR-09,,Meetings,7.6,True,Approved
+TS-000925,EMP-208,2026-05-08,SPR-09,,Meetings,7.7,True,Approved
+TS-000926,EMP-209,2026-04-27,SPR-09,WI-0095,Test design,7.3,True,Approved
+TS-000927,EMP-209,2026-04-28,SPR-09,WI-0083,Test execution,7.2,True,Approved
+TS-000928,EMP-209,2026-04-29,SPR-09,WI-0074,Test execution,9.0,True,Approved
+TS-000929,EMP-209,2026-04-30,SPR-09,,Meetings,9.6,True,Approved
+TS-000930,EMP-209,2026-05-04,SPR-09,WI-0089,Test design,7.4,True,Approved
+TS-000931,EMP-209,2026-05-05,SPR-09,WI-0089,Test execution,7.2,True,Approved
+TS-000932,EMP-209,2026-05-06,SPR-09,WI-0092,Test design,7.2,True,Approved
+TS-000933,EMP-209,2026-05-07,SPR-09,WI-0074,Test automation,7.1,True,Approved
+TS-000934,EMP-209,2026-05-08,SPR-09,WI-0087,Test execution,7.4,True,Approved
+TS-000935,EMP-210,2026-04-27,SPR-09,WI-0074,CI/CD & environments,7.4,True,Approved
+TS-000936,EMP-210,2026-04-28,SPR-09,,Release support,7.3,True,Approved
+TS-000937,EMP-210,2026-04-29,SPR-09,,Release support,10.6,True,Approved
+TS-000938,EMP-210,2026-04-30,SPR-09,WI-0083,CI/CD & environments,9.5,True,Approved
+TS-000939,EMP-210,2026-05-04,SPR-09,WI-0094,CI/CD & environments,7.4,True,Approved
+TS-000940,EMP-210,2026-05-05,SPR-09,WI-0093,CI/CD & environments,7.0,True,Approved
+TS-000941,EMP-210,2026-05-06,SPR-09,WI-0091,CI/CD & environments,7.4,True,Approved
+TS-000942,EMP-210,2026-05-07,SPR-09,WI-0094,CI/CD & environments,7.3,True,Approved
+TS-000943,EMP-210,2026-05-08,SPR-09,WI-0095,CI/CD & environments,7.4,True,Approved
+TS-000944,EMP-212,2026-04-27,SPR-09,WI-0087,Defect fix,7.3,True,Approved
+TS-000945,EMP-212,2026-04-28,SPR-09,WI-0091,Development,7.4,True,Approved
+TS-000946,EMP-212,2026-04-29,SPR-09,WI-0087,Development,10.1,True,Approved
+TS-000947,EMP-212,2026-04-30,SPR-09,WI-0090,Development,9.7,True,Approved
+TS-000948,EMP-212,2026-05-04,SPR-09,WI-0090,Defect fix,7.5,True,Approved
+TS-000949,EMP-212,2026-05-05,SPR-09,,Meetings,7.5,True,Approved
+TS-000950,EMP-212,2026-05-06,SPR-09,WI-0087,Development,7.4,True,Approved
+TS-000951,EMP-212,2026-05-07,SPR-09,WI-0090,Code review,7.1,True,Approved
+TS-000952,EMP-212,2026-05-08,SPR-09,WI-0087,Code review,7.2,True,Approved
+TS-000953,EMP-200,2026-05-11,SPR-10,,Meetings,7.6,True,Approved
+TS-000954,EMP-200,2026-05-12,SPR-10,,Reporting,7.7,True,Approved
+TS-000955,EMP-200,2026-05-13,SPR-10,,Reporting,7.8,True,Approved
+TS-000956,EMP-200,2026-05-14,SPR-10,,Project management,7.8,True,Approved
+TS-000957,EMP-200,2026-05-15,SPR-10,,Project management,7.5,True,Approved
+TS-000958,EMP-200,2026-05-18,SPR-10,,Project management,7.4,True,Approved
+TS-000959,EMP-200,2026-05-19,SPR-10,,Reporting,7.5,True,Approved
+TS-000960,EMP-200,2026-05-20,SPR-10,,Meetings,7.7,True,Approved
+TS-000961,EMP-200,2026-05-21,SPR-10,,Meetings,7.2,True,Approved
+TS-000962,EMP-200,2026-05-22,SPR-10,,Project management,7.3,True,Approved
+TS-000963,EMP-201,2026-05-11,SPR-10,,Impediment removal,7.3,True,Approved
+TS-000964,EMP-201,2026-05-12,SPR-10,,Meetings,7.6,True,Approved
+TS-000965,EMP-201,2026-05-13,SPR-10,,Scrum ceremonies,7.4,True,Approved
+TS-000966,EMP-201,2026-05-14,SPR-10,,Scrum ceremonies,7.5,True,Approved
+TS-000967,EMP-201,2026-05-15,SPR-10,,Meetings,6.9,True,Approved
+TS-000968,EMP-201,2026-05-18,SPR-10,,Scrum ceremonies,7.3,True,Approved
+TS-000969,EMP-201,2026-05-19,SPR-10,,Scrum ceremonies,7.7,True,Approved
+TS-000970,EMP-201,2026-05-20,SPR-10,,Meetings,7.1,True,Approved
+TS-000971,EMP-201,2026-05-21,SPR-10,,Scrum ceremonies,7.3,True,Approved
+TS-000972,EMP-201,2026-05-22,SPR-10,,Scrum ceremonies,7.5,True,Approved
+TS-000973,EMP-202,2026-05-11,SPR-10,,UAT support,7.7,True,Approved
+TS-000974,EMP-202,2026-05-12,SPR-10,,Requirements/Backlog refinement,7.6,True,Approved
+TS-000975,EMP-202,2026-05-13,SPR-10,,UAT support,7.2,True,Approved
+TS-000976,EMP-202,2026-05-14,SPR-10,,Requirements/Backlog refinement,6.8,True,Approved
+TS-000977,EMP-202,2026-05-15,SPR-10,,Requirements/Backlog refinement,6.9,True,Approved
+TS-000978,EMP-202,2026-05-18,SPR-10,,Requirements/Backlog refinement,7.3,True,Approved
+TS-000979,EMP-202,2026-05-19,SPR-10,,UAT support,7.2,True,Approved
+TS-000980,EMP-202,2026-05-21,SPR-10,,Meetings,7.5,True,Approved
+TS-000981,EMP-202,2026-05-22,SPR-10,,UAT support,7.7,True,Approved
+TS-000982,EMP-203,2026-05-11,SPR-10,,Design,10.2,True,Approved
+TS-000983,EMP-203,2026-05-12,SPR-10,WI-0096,Code review,7.5,True,Approved
+TS-000984,EMP-203,2026-05-13,SPR-10,,Design,7.2,True,Approved
+TS-000985,EMP-203,2026-05-14,SPR-10,WI-0101,Development,7.4,True,Approved
+TS-000986,EMP-203,2026-05-15,SPR-10,WI-0098,Code review,7.6,True,Approved
+TS-000987,EMP-203,2026-05-18,SPR-10,WI-0104,Development,7.3,True,Approved
+TS-000988,EMP-203,2026-05-19,SPR-10,WI-0079,Code review,7.7,True,Approved
+TS-000989,EMP-203,2026-05-20,SPR-10,,Design,7.4,True,Approved
+TS-000990,EMP-203,2026-05-21,SPR-10,,Design,7.6,True,Approved
+TS-000991,EMP-203,2026-05-22,SPR-10,,Design,7.3,True,Approved
+TS-000992,EMP-204,2026-05-11,SPR-10,WI-0104,Development,7.2,True,Approved
+TS-000993,EMP-204,2026-05-12,SPR-10,WI-0097,Defect fix,7.4,True,Approved
+TS-000994,EMP-204,2026-05-13,SPR-10,WI-0104,Development,7.2,True,Approved
+TS-000995,EMP-204,2026-05-14,SPR-10,WI-0104,Code review,7.2,True,Approved
+TS-000996,EMP-204,2026-05-15,SPR-10,WI-0100,Development,7.5,True,Approved
+TS-000997,EMP-204,2026-05-18,SPR-10,WI-0103,Development,7.2,True,Approved
+TS-000998,EMP-204,2026-05-19,SPR-10,,Meetings,7.4,True,Approved
+TS-000999,EMP-204,2026-05-20,SPR-10,WI-0104,Defect fix,6.9,True,Approved
+TS-001000,EMP-204,2026-05-21,SPR-10,WI-0103,Code review,7.8,True,Approved
+TS-001001,EMP-204,2026-05-22,SPR-10,WI-0097,Development,7.5,True,Approved
+TS-001002,EMP-205,2026-05-11,SPR-10,,Meetings,7.4,True,Approved
+TS-001003,EMP-205,2026-05-12,SPR-10,WI-0079,Development,7.4,True,Approved
+TS-001004,EMP-205,2026-05-13,SPR-10,WI-0097,Development,7.5,True,Approved
+TS-001005,EMP-205,2026-05-14,SPR-10,WI-0099,Development,8.0,True,Approved
+TS-001006,EMP-205,2026-05-15,SPR-10,WI-0099,Code review,7.4,True,Approved
+TS-001007,EMP-205,2026-05-18,SPR-10,WI-0079,Development,7.8,True,Approved
+TS-001008,EMP-205,2026-05-19,SPR-10,WI-0096,Development,7.6,True,Approved
+TS-001009,EMP-205,2026-05-20,SPR-10,WI-0100,Development,7.1,True,Approved
+TS-001010,EMP-205,2026-05-21,SPR-10,WI-0079,Development,7.5,True,Approved
+TS-001011,EMP-205,2026-05-22,SPR-10,WI-0079,Development,7.4,True,Approved
+TS-001012,EMP-207,2026-05-11,SPR-10,WI-0102,Code review,7.6,True,Approved
+TS-001013,EMP-207,2026-05-12,SPR-10,WI-0088,Code review,7.4,True,Approved
+TS-001014,EMP-207,2026-05-13,SPR-10,WI-0098,Defect fix,7.4,True,Approved
+TS-001015,EMP-207,2026-05-14,SPR-10,WI-0102,Development,7.7,True,Approved
+TS-001016,EMP-207,2026-05-15,SPR-10,WI-0088,Development,7.1,True,Approved
+TS-001017,EMP-207,2026-05-18,SPR-10,WI-0088,Code review,7.5,True,Approved
+TS-001018,EMP-207,2026-05-19,SPR-10,WI-0079,Code review,7.6,True,Approved
+TS-001019,EMP-207,2026-05-20,SPR-10,WI-0098,Defect fix,7.5,True,Approved
+TS-001020,EMP-207,2026-05-21,SPR-10,WI-0102,Development,9.1,True,Approved
+TS-001021,EMP-207,2026-05-22,SPR-10,WI-0088,Development,7.4,True,Approved
+TS-001022,EMP-208,2026-05-11,SPR-10,WI-0101,Test automation,7.5,True,Approved
+TS-001023,EMP-208,2026-05-12,SPR-10,WI-0104,Test execution,7.2,True,Approved
+TS-001024,EMP-208,2026-05-13,SPR-10,WI-0099,Test automation,7.2,True,Approved
+TS-001025,EMP-208,2026-05-15,SPR-10,WI-0088,Test design,7.1,True,Approved
+TS-001026,EMP-208,2026-05-18,SPR-10,WI-0079,Test design,7.3,True,Approved
+TS-001027,EMP-208,2026-05-19,SPR-10,WI-0102,Test automation,7.7,True,Approved
+TS-001028,EMP-208,2026-05-20,SPR-10,WI-0098,Test execution,7.3,True,Approved
+TS-001029,EMP-208,2026-05-21,SPR-10,WI-0079,Test automation,7.4,True,Approved
+TS-001030,EMP-208,2026-05-22,SPR-10,WI-0098,Test automation,7.0,True,Approved
+TS-001031,EMP-209,2026-05-11,SPR-10,,Meetings,7.7,True,Approved
+TS-001032,EMP-209,2026-05-12,SPR-10,WI-0099,Test automation,7.1,True,Approved
+TS-001033,EMP-209,2026-05-13,SPR-10,WI-0088,Test execution,7.3,True,Approved
+TS-001034,EMP-209,2026-05-14,SPR-10,,Meetings,7.3,True,Approved
+TS-001035,EMP-209,2026-05-15,SPR-10,WI-0099,Test execution,7.4,True,Approved
+TS-001036,EMP-209,2026-05-18,SPR-10,,Meetings,7.4,True,Approved
+TS-001037,EMP-209,2026-05-19,SPR-10,WI-0100,Test design,8.0,True,Approved
+TS-001038,EMP-209,2026-05-20,SPR-10,WI-0101,Test execution,7.6,True,Approved
+TS-001039,EMP-209,2026-05-21,SPR-10,WI-0103,Test automation,7.5,True,Approved
+TS-001040,EMP-209,2026-05-22,SPR-10,WI-0104,Test automation,6.8,True,Approved
+TS-001041,EMP-210,2026-05-11,SPR-10,WI-0104,CI/CD & environments,7.3,True,Approved
+TS-001042,EMP-210,2026-05-12,SPR-10,WI-0100,CI/CD & environments,7.7,True,Approved
+TS-001043,EMP-210,2026-05-13,SPR-10,WI-0088,CI/CD & environments,7.4,True,Approved
+TS-001044,EMP-210,2026-05-14,SPR-10,WI-0100,CI/CD & environments,7.2,True,Approved
+TS-001045,EMP-210,2026-05-15,SPR-10,WI-0096,CI/CD & environments,7.6,True,Approved
+TS-001046,EMP-210,2026-05-18,SPR-10,,Release support,7.3,True,Approved
+TS-001047,EMP-210,2026-05-19,SPR-10,WI-0102,CI/CD & environments,7.7,True,Approved
+TS-001048,EMP-210,2026-05-20,SPR-10,WI-0088,CI/CD & environments,7.4,True,Approved
+TS-001049,EMP-210,2026-05-21,SPR-10,WI-0097,CI/CD & environments,7.2,True,Approved
+TS-001050,EMP-210,2026-05-22,SPR-10,WI-0102,CI/CD & environments,8.0,True,Approved
+TS-001051,EMP-212,2026-05-11,SPR-10,WI-0096,Development,7.5,True,Approved
+TS-001052,EMP-212,2026-05-13,SPR-10,WI-0101,Development,7.3,True,Approved
+TS-001053,EMP-212,2026-05-14,SPR-10,WI-0096,Defect fix,7.0,True,Approved
+TS-001054,EMP-212,2026-05-15,SPR-10,WI-0096,Development,7.4,True,Approved
+TS-001055,EMP-212,2026-05-18,SPR-10,WI-0096,Development,7.4,True,Approved
+TS-001056,EMP-212,2026-05-19,SPR-10,WI-0096,Development,7.2,True,Approved
+TS-001057,EMP-212,2026-05-21,SPR-10,WI-0096,Development,7.0,True,Approved
+TS-001058,EMP-212,2026-05-22,SPR-10,WI-0096,Development,7.3,True,Approved
+TS-001059,EMP-200,2026-05-25,SPR-11,,Project management,7.4,True,Approved
+TS-001060,EMP-200,2026-05-26,SPR-11,,Project management,7.8,True,Approved
+TS-001061,EMP-200,2026-05-27,SPR-11,,Meetings,7.4,True,Approved
+TS-001062,EMP-200,2026-05-28,SPR-11,,Meetings,7.5,True,Approved
+TS-001063,EMP-200,2026-05-29,SPR-11,,Project management,7.8,True,Approved
+TS-001064,EMP-200,2026-06-01,SPR-11,,Project management,6.8,True,Approved
+TS-001065,EMP-200,2026-06-02,SPR-11,,Project management,7.1,True,Approved
+TS-001066,EMP-200,2026-06-04,SPR-11,,Reporting,7.1,True,Approved
+TS-001067,EMP-200,2026-06-05,SPR-11,,Project management,7.7,True,Approved
+TS-001068,EMP-201,2026-05-25,SPR-11,,Impediment removal,7.1,True,Approved
+TS-001069,EMP-201,2026-05-26,SPR-11,,Scrum ceremonies,6.9,True,Approved
+TS-001070,EMP-201,2026-05-27,SPR-11,,Scrum ceremonies,7.6,True,Approved
+TS-001071,EMP-201,2026-05-28,SPR-11,,Meetings,7.2,True,Approved
+TS-001072,EMP-201,2026-05-29,SPR-11,,Scrum ceremonies,7.3,True,Approved
+TS-001073,EMP-201,2026-06-01,SPR-11,,Impediment removal,7.2,True,Approved
+TS-001074,EMP-201,2026-06-02,SPR-11,,Meetings,7.1,True,Approved
+TS-001075,EMP-201,2026-06-03,SPR-11,,Meetings,7.5,True,Approved
+TS-001076,EMP-201,2026-06-04,SPR-11,,Impediment removal,7.6,True,Approved
+TS-001077,EMP-201,2026-06-05,SPR-11,,Scrum ceremonies,7.7,True,Approved
+TS-001078,EMP-202,2026-05-25,SPR-11,,Meetings,6.9,True,Approved
+TS-001079,EMP-202,2026-05-26,SPR-11,,UAT support,7.5,True,Approved
+TS-001080,EMP-202,2026-05-27,SPR-11,,Requirements/Backlog refinement,7.7,True,Approved
+TS-001081,EMP-202,2026-05-28,SPR-11,,Requirements/Backlog refinement,7.3,True,Approved
+TS-001082,EMP-202,2026-05-29,SPR-11,,Requirements/Backlog refinement,7.5,True,Approved
+TS-001083,EMP-202,2026-06-01,SPR-11,,Meetings,7.3,True,Approved
+TS-001084,EMP-202,2026-06-02,SPR-11,,UAT support,7.2,True,Approved
+TS-001085,EMP-202,2026-06-03,SPR-11,,Requirements/Backlog refinement,6.9,True,Approved
+TS-001086,EMP-202,2026-06-04,SPR-11,,Requirements/Backlog refinement,7.9,True,Approved
+TS-001087,EMP-202,2026-06-05,SPR-11,,Meetings,7.3,True,Approved
+TS-001088,EMP-203,2026-05-25,SPR-11,WI-0108,Code review,7.7,True,Approved
+TS-001089,EMP-203,2026-05-26,SPR-11,,Design,6.9,True,Approved
+TS-001090,EMP-203,2026-05-27,SPR-11,,Design,7.5,True,Approved
+TS-001091,EMP-203,2026-05-28,SPR-11,,Design,7.3,True,Approved
+TS-001092,EMP-203,2026-05-29,SPR-11,WI-0108,Code review,7.0,True,Approved
+TS-001093,EMP-203,2026-06-01,SPR-11,WI-0108,Code review,7.6,True,Approved
+TS-001094,EMP-203,2026-06-02,SPR-11,WI-0108,Code review,7.2,True,Approved
+TS-001095,EMP-203,2026-06-03,SPR-11,,Design,7.2,True,Approved
+TS-001096,EMP-203,2026-06-04,SPR-11,WI-0108,Code review,7.3,True,Approved
+TS-001097,EMP-203,2026-06-05,SPR-11,,Design,7.3,True,Approved
+TS-001098,EMP-204,2026-05-25,SPR-11,WI-0110,Development,7.3,True,Approved
+TS-001099,EMP-204,2026-05-26,SPR-11,WI-0110,Development,7.5,True,Approved
+TS-001100,EMP-204,2026-05-27,SPR-11,WI-0110,Development,7.4,True,Approved
+TS-001101,EMP-204,2026-05-28,SPR-11,WI-0110,Development,7.1,True,Approved
+TS-001102,EMP-204,2026-05-29,SPR-11,WI-0110,Code review,7.8,True,Approved
+TS-001103,EMP-204,2026-06-01,SPR-11,,Meetings,7.8,True,Approved
+TS-001104,EMP-204,2026-06-02,SPR-11,WI-0110,Development,9.7,True,Approved
+TS-001105,EMP-204,2026-06-03,SPR-11,WI-0110,Development,6.8,True,Approved
+TS-001106,EMP-204,2026-06-04,SPR-11,WI-0110,Development,7.5,True,Approved
+TS-001107,EMP-204,2026-06-05,SPR-11,WI-0110,Development,7.3,True,Approved
+TS-001108,EMP-205,2026-05-25,SPR-11,WI-0111,Code review,7.4,True,Approved
+TS-001109,EMP-205,2026-05-26,SPR-11,WI-0111,Code review,7.2,True,Approved
+TS-001110,EMP-205,2026-05-27,SPR-11,WI-0111,Development,7.8,True,Approved
+TS-001111,EMP-205,2026-05-28,SPR-11,,Meetings,7.2,True,Approved
+TS-001112,EMP-205,2026-05-29,SPR-11,WI-0111,Code review,7.5,True,Approved
+TS-001113,EMP-205,2026-06-01,SPR-11,WI-0105,Development,7.6,True,Approved
+TS-001114,EMP-205,2026-06-02,SPR-11,WI-0105,Development,7.8,True,Approved
+TS-001115,EMP-205,2026-06-03,SPR-11,WI-0111,Development,7.4,True,Approved
+TS-001116,EMP-205,2026-06-04,SPR-11,WI-0105,Development,7.2,True,Approved
+TS-001117,EMP-205,2026-06-05,SPR-11,,Meetings,7.3,True,Approved
+TS-001118,EMP-207,2026-05-25,SPR-11,WI-0106,Development,7.7,True,Approved
+TS-001119,EMP-207,2026-05-26,SPR-11,WI-0106,Development,7.7,True,Approved
+TS-001120,EMP-207,2026-05-27,SPR-11,WI-0107,Development,7.9,True,Approved
+TS-001121,EMP-207,2026-05-28,SPR-11,WI-0109,Development,7.3,True,Approved
+TS-001122,EMP-207,2026-05-29,SPR-11,WI-0112,Development,7.4,True,Approved
+TS-001123,EMP-207,2026-06-01,SPR-11,,Meetings,7.5,True,Approved
+TS-001124,EMP-207,2026-06-02,SPR-11,,Meetings,7.4,True,Approved
+TS-001125,EMP-207,2026-06-03,SPR-11,WI-0108,Development,7.8,True,Approved
+TS-001126,EMP-207,2026-06-04,SPR-11,WI-0108,Defect fix,7.7,True,Approved
+TS-001127,EMP-207,2026-06-05,SPR-11,WI-0101,Development,7.6,True,Approved
+TS-001128,EMP-208,2026-05-25,SPR-11,WI-0106,Test design,7.4,True,Approved
+TS-001129,EMP-208,2026-05-26,SPR-11,WI-0101,Test execution,9.3,True,Approved
+TS-001130,EMP-208,2026-05-27,SPR-11,WI-0111,Test automation,7.4,True,Approved
+TS-001131,EMP-208,2026-05-28,SPR-11,WI-0107,Test automation,7.5,True,Approved
+TS-001132,EMP-208,2026-05-29,SPR-11,WI-0113,Test execution,7.8,True,Approved
+TS-001133,EMP-208,2026-06-01,SPR-11,,Meetings,7.6,True,Approved
+TS-001134,EMP-208,2026-06-02,SPR-11,WI-0113,Test execution,7.2,True,Approved
+TS-001135,EMP-208,2026-06-03,SPR-11,WI-0108,Test execution,7.2,True,Approved
+TS-001136,EMP-208,2026-06-04,SPR-11,WI-0101,Test automation,7.3,True,Approved
+TS-001137,EMP-208,2026-06-05,SPR-11,WI-0105,Test design,7.7,True,Approved
+TS-001138,EMP-209,2026-05-25,SPR-11,WI-0105,Test execution,7.6,True,Approved
+TS-001139,EMP-209,2026-05-26,SPR-11,WI-0107,Test automation,7.7,True,Approved
+TS-001140,EMP-209,2026-05-27,SPR-11,WI-0101,Test automation,7.3,True,Approved
+TS-001141,EMP-209,2026-05-28,SPR-11,WI-0109,Test execution,7.1,True,Approved
+TS-001142,EMP-209,2026-06-01,SPR-11,WI-0107,Test automation,7.3,True,Approved
+TS-001143,EMP-209,2026-06-02,SPR-11,WI-0107,Test automation,7.5,True,Approved
+TS-001144,EMP-209,2026-06-03,SPR-11,WI-0109,Test execution,7.7,True,Approved
+TS-001145,EMP-209,2026-06-05,SPR-11,WI-0105,Test design,7.5,True,Approved
+TS-001146,EMP-210,2026-05-25,SPR-11,WI-0105,CI/CD & environments,7.6,True,Approved
+TS-001147,EMP-210,2026-05-26,SPR-11,WI-0108,CI/CD & environments,7.3,True,Approved
+TS-001148,EMP-210,2026-05-27,SPR-11,WI-0112,CI/CD & environments,7.3,True,Approved
+TS-001149,EMP-210,2026-05-28,SPR-11,WI-0113,CI/CD & environments,7.4,True,Approved
+TS-001150,EMP-210,2026-05-29,SPR-11,WI-0112,CI/CD & environments,7.3,True,Approved
+TS-001151,EMP-210,2026-06-01,SPR-11,WI-0110,CI/CD & environments,7.5,True,Approved
+TS-001152,EMP-210,2026-06-02,SPR-11,WI-0107,CI/CD & environments,7.5,True,Approved
+TS-001153,EMP-210,2026-06-03,SPR-11,WI-0113,CI/CD & environments,7.1,True,Approved
+TS-001154,EMP-210,2026-06-04,SPR-11,WI-0109,CI/CD & environments,7.8,True,Approved
+TS-001155,EMP-210,2026-06-05,SPR-11,WI-0105,CI/CD & environments,7.2,True,Approved
+TS-001156,EMP-212,2026-05-25,SPR-11,WI-0101,Development,7.7,True,Approved
+TS-001157,EMP-212,2026-05-26,SPR-11,WI-0101,Code review,7.2,True,Approved
+TS-001158,EMP-212,2026-05-27,SPR-11,WI-0113,Development,7.4,True,Approved
+TS-001159,EMP-212,2026-05-28,SPR-11,,Meetings,7.4,True,Approved
+TS-001160,EMP-212,2026-05-29,SPR-11,WI-0106,Code review,6.9,True,Approved
+TS-001161,EMP-212,2026-06-01,SPR-11,WI-0101,Development,7.5,True,Approved
+TS-001162,EMP-212,2026-06-02,SPR-11,,Meetings,7.1,True,Approved
+TS-001163,EMP-212,2026-06-03,SPR-11,WI-0113,Development,9.3,True,Approved
+TS-001164,EMP-212,2026-06-04,SPR-11,WI-0112,Development,7.7,True,Approved
+TS-001165,EMP-212,2026-06-05,SPR-11,WI-0109,Development,7.2,True,Approved
+TS-001166,EMP-200,2026-06-08,SPR-12,,Project management,6.9,True,Approved
+TS-001167,EMP-200,2026-06-09,SPR-12,,Project management,8.0,True,Approved
+TS-001168,EMP-200,2026-06-10,SPR-12,,Project management,7.7,True,Approved
+TS-001169,EMP-200,2026-06-11,SPR-12,,Project management,7.3,True,Approved
+TS-001170,EMP-200,2026-06-12,SPR-12,,Project management,7.2,True,Approved
+TS-001171,EMP-200,2026-06-15,SPR-12,,Project management,7.5,True,Approved
+TS-001172,EMP-200,2026-06-16,SPR-12,,Project management,6.8,True,Approved
+TS-001173,EMP-200,2026-06-17,SPR-12,,Project management,7.1,True,Approved
+TS-001174,EMP-200,2026-06-19,SPR-12,,Project management,7.3,True,Approved
+TS-001175,EMP-201,2026-06-08,SPR-12,,Impediment removal,7.5,True,Approved
+TS-001176,EMP-201,2026-06-09,SPR-12,,Scrum ceremonies,7.7,True,Approved
+TS-001177,EMP-201,2026-06-10,SPR-12,,Scrum ceremonies,7.5,True,Approved
+TS-001178,EMP-201,2026-06-11,SPR-12,,Impediment removal,7.5,True,Approved
+TS-001179,EMP-201,2026-06-12,SPR-12,,Impediment removal,7.2,True,Approved
+TS-001180,EMP-201,2026-06-15,SPR-12,,Meetings,7.3,True,Approved
+TS-001181,EMP-201,2026-06-16,SPR-12,,Scrum ceremonies,7.8,True,Approved
+TS-001182,EMP-201,2026-06-17,SPR-12,,Meetings,7.5,True,Approved
+TS-001183,EMP-201,2026-06-18,SPR-12,,Scrum ceremonies,7.3,True,Approved
+TS-001184,EMP-201,2026-06-19,SPR-12,,Scrum ceremonies,7.5,True,Approved
+TS-001185,EMP-202,2026-06-08,SPR-12,,Requirements/Backlog refinement,7.3,True,Approved
+TS-001186,EMP-202,2026-06-09,SPR-12,,Requirements/Backlog refinement,7.5,True,Approved
+TS-001187,EMP-202,2026-06-10,SPR-12,,UAT support,7.2,True,Approved
+TS-001188,EMP-202,2026-06-11,SPR-12,,UAT support,7.9,True,Approved
+TS-001189,EMP-202,2026-06-12,SPR-12,,Meetings,7.1,True,Approved
+TS-001190,EMP-202,2026-06-15,SPR-12,,Requirements/Backlog refinement,7.4,True,Approved
+TS-001191,EMP-202,2026-06-17,SPR-12,,Requirements/Backlog refinement,7.5,True,Approved
+TS-001192,EMP-202,2026-06-18,SPR-12,,Meetings,7.8,True,Approved
+TS-001193,EMP-202,2026-06-19,SPR-12,,Requirements/Backlog refinement,7.1,True,Approved
+TS-001194,EMP-203,2026-06-08,SPR-12,,Meetings,7.3,True,Approved
+TS-001195,EMP-203,2026-06-09,SPR-12,,Design,7.4,True,Approved
+TS-001196,EMP-203,2026-06-10,SPR-12,WI-0119,Code review,7.7,True,Approved
+TS-001197,EMP-203,2026-06-11,SPR-12,,Design,8.0,True,Approved
+TS-001198,EMP-203,2026-06-12,SPR-12,,Design,7.2,True,Approved
+TS-001199,EMP-203,2026-06-15,SPR-12,,Design,7.3,True,Approved
+TS-001200,EMP-203,2026-06-16,SPR-12,WI-0117,Development,8.0,True,Approved
+TS-001201,EMP-203,2026-06-17,SPR-12,WI-0114,Code review,7.4,True,Approved
+TS-001202,EMP-203,2026-06-18,SPR-12,,Design,7.1,True,Approved
+TS-001203,EMP-203,2026-06-19,SPR-12,WI-0116,Code review,7.6,True,Approved
+TS-001204,EMP-204,2026-06-08,SPR-12,WI-0114,Defect fix,7.4,True,Approved
+TS-001205,EMP-204,2026-06-09,SPR-12,WI-0121,Development,7.2,True,Approved
+TS-001206,EMP-204,2026-06-10,SPR-12,WI-0116,Code review,7.6,True,Approved
+TS-001207,EMP-204,2026-06-11,SPR-12,WI-0114,Code review,7.6,True,Approved
+TS-001208,EMP-204,2026-06-15,SPR-12,WI-0114,Development,7.3,True,Approved
+TS-001209,EMP-204,2026-06-16,SPR-12,WI-0121,Code review,7.7,True,Approved
+TS-001210,EMP-204,2026-06-17,SPR-12,WI-0116,Development,7.0,True,Approved
+TS-001211,EMP-204,2026-06-18,SPR-12,WI-0120,Defect fix,7.4,True,Approved
+TS-001212,EMP-204,2026-06-19,SPR-12,,Meetings,7.4,True,Approved
+TS-001213,EMP-205,2026-06-08,SPR-12,WI-0123,Development,7.8,True,Approved
+TS-001214,EMP-205,2026-06-09,SPR-12,WI-0122,Development,7.2,True,Approved
+TS-001215,EMP-205,2026-06-10,SPR-12,WI-0123,Development,7.5,True,Approved
+TS-001216,EMP-205,2026-06-11,SPR-12,WI-0123,Development,10.1,True,Approved
+TS-001217,EMP-205,2026-06-12,SPR-12,WI-0122,Code review,7.6,True,Approved
+TS-001218,EMP-205,2026-06-15,SPR-12,WI-0119,Development,7.6,True,Approved
+TS-001219,EMP-205,2026-06-16,SPR-12,WI-0123,Code review,7.5,True,Approved
+TS-001220,EMP-205,2026-06-17,SPR-12,WI-0105,Development,7.3,True,Approved
+TS-001221,EMP-205,2026-06-18,SPR-12,WI-0119,Development,7.6,True,Approved
+TS-001222,EMP-205,2026-06-19,SPR-12,WI-0105,Development,7.6,True,Approved
+TS-001223,EMP-207,2026-06-08,SPR-12,WI-0115,Development,7.8,True,Approved
+TS-001224,EMP-207,2026-06-09,SPR-12,WI-0117,Development,7.1,True,Approved
+TS-001225,EMP-207,2026-06-10,SPR-12,WI-0115,Development,7.2,True,Approved
+TS-001226,EMP-207,2026-06-11,SPR-12,WI-0115,Defect fix,7.5,True,Approved
+TS-001227,EMP-207,2026-06-12,SPR-12,WI-0115,Development,7.5,True,Approved
+TS-001228,EMP-207,2026-06-15,SPR-12,WI-0115,Code review,7.5,True,Approved
+TS-001229,EMP-207,2026-06-16,SPR-12,WI-0115,Development,7.2,True,Approved
+TS-001230,EMP-207,2026-06-17,SPR-12,WI-0115,Code review,7.2,True,Approved
+TS-001231,EMP-207,2026-06-18,SPR-12,WI-0117,Code review,8.9,True,Approved
+TS-001232,EMP-207,2026-06-19,SPR-12,WI-0117,Development,7.9,True,Approved
+TS-001233,EMP-208,2026-06-08,SPR-12,WI-0114,Test design,7.2,True,Approved
+TS-001234,EMP-208,2026-06-09,SPR-12,WI-0123,Test automation,10.0,True,Approved
+TS-001235,EMP-208,2026-06-10,SPR-12,WI-0123,Test execution,7.4,True,Approved
+TS-001236,EMP-208,2026-06-11,SPR-12,,Meetings,7.4,True,Approved
+TS-001237,EMP-208,2026-06-12,SPR-12,WI-0115,Test automation,7.6,True,Approved
+TS-001238,EMP-208,2026-06-15,SPR-12,WI-0121,Test execution,6.8,True,Approved
+TS-001239,EMP-208,2026-06-16,SPR-12,WI-0105,Test execution,6.8,True,Approved
+TS-001240,EMP-208,2026-06-17,SPR-12,WI-0120,Test design,7.7,True,Approved
+TS-001241,EMP-208,2026-06-18,SPR-12,WI-0122,Test automation,9.6,True,Approved
+TS-001242,EMP-208,2026-06-19,SPR-12,WI-0105,Test execution,7.7,True,Approved
+TS-001243,EMP-209,2026-06-08,SPR-12,WI-0123,Test automation,7.3,True,Approved
+TS-001244,EMP-209,2026-06-09,SPR-12,WI-0117,Test automation,7.4,True,Approved
+TS-001245,EMP-209,2026-06-10,SPR-12,WI-0115,Test design,7.2,True,Approved
+TS-001246,EMP-209,2026-06-11,SPR-12,WI-0123,Test design,7.4,True,Approved
+TS-001247,EMP-209,2026-06-12,SPR-12,WI-0114,Test automation,6.8,True,Approved
+TS-001248,EMP-209,2026-06-15,SPR-12,WI-0118,Test design,7.3,True,Approved
+TS-001249,EMP-209,2026-06-16,SPR-12,WI-0121,Test automation,7.5,True,Approved
+TS-001250,EMP-209,2026-06-17,SPR-12,WI-0116,Test automation,7.5,True,Approved
+TS-001251,EMP-209,2026-06-19,SPR-12,WI-0121,Test automation,7.3,True,Approved
+TS-001252,EMP-210,2026-06-08,SPR-12,,Release support,7.6,True,Approved
+TS-001253,EMP-210,2026-06-09,SPR-12,,Release support,7.9,True,Approved
+TS-001254,EMP-210,2026-06-10,SPR-12,WI-0105,CI/CD & environments,7.5,True,Approved
+TS-001255,EMP-210,2026-06-11,SPR-12,WI-0116,CI/CD & environments,7.2,True,Approved
+TS-001256,EMP-210,2026-06-12,SPR-12,WI-0122,CI/CD & environments,7.4,True,Approved
+TS-001257,EMP-210,2026-06-15,SPR-12,WI-0115,CI/CD & environments,7.2,True,Approved
+TS-001258,EMP-210,2026-06-16,SPR-12,,Release support,7.8,True,Approved
+TS-001259,EMP-210,2026-06-17,SPR-12,,Meetings,7.4,True,Approved
+TS-001260,EMP-210,2026-06-18,SPR-12,WI-0122,CI/CD & environments,7.2,True,Approved
+TS-001261,EMP-210,2026-06-19,SPR-12,WI-0116,CI/CD & environments,9.7,True,Approved
+TS-001262,EMP-212,2026-06-08,SPR-12,WI-0118,Development,7.0,True,Approved
+TS-001263,EMP-212,2026-06-09,SPR-12,WI-0118,Development,7.6,True,Approved
+TS-001264,EMP-212,2026-06-10,SPR-12,WI-0118,Development,10.1,True,Approved
+TS-001265,EMP-212,2026-06-11,SPR-12,WI-0118,Development,9.5,True,Approved
+TS-001266,EMP-212,2026-06-12,SPR-12,WI-0118,Development,7.7,True,Approved
+TS-001267,EMP-212,2026-06-15,SPR-12,WI-0118,Development,7.5,True,Approved
+TS-001268,EMP-212,2026-06-16,SPR-12,WI-0118,Development,7.3,True,Approved
+TS-001269,EMP-212,2026-06-17,SPR-12,WI-0118,Development,7.8,True,Approved
+TS-001270,EMP-212,2026-06-19,SPR-12,WI-0118,Defect fix,7.4,True,Approved

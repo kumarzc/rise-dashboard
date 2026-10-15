@@ -1,0 +1,18 @@
+event_id,resource_id,event_type,event_date,reason,replacement_for_resource_id
+EVT-EMP-100-ON,EMP-100,Roll-on,2025-08-25,Project kickoff,
+EVT-EMP-101-ON,EMP-101,Roll-on,2025-08-25,Project kickoff,
+EVT-EMP-102-ON,EMP-102,Roll-on,2025-08-25,Project kickoff,
+EVT-EMP-103-ON,EMP-103,Roll-on,2025-08-25,Project kickoff,
+EVT-EMP-104-ON,EMP-104,Roll-on,2025-08-25,Project kickoff,
+EVT-EMP-104-OFF,EMP-104,Roll-off (attrition),2025-11-22,Resignation,
+EVT-EMP-105-ON,EMP-105,Roll-on,2025-08-25,Project kickoff,
+EVT-EMP-106-ON,EMP-106,Roll-on,2025-08-25,Project kickoff,
+EVT-EMP-107-ON,EMP-107,Roll-on,2025-08-25,Project kickoff,
+EVT-EMP-108-ON,EMP-108,Roll-on,2025-12-18,Backfill for attrition,EMP-104
+EVT-EMP-109-ON,EMP-109,Roll-on,2025-08-25,Project kickoff,
+EVT-EMP-110-ON,EMP-110,Roll-on,2025-08-25,Project kickoff,
+EVT-EMP-110-OFF,EMP-110,Roll-off (attrition),2026-02-26,Resignation,
+EVT-EMP-111-ON,EMP-111,Roll-on,2025-08-25,Project kickoff,
+EVT-EMP-112-ON,EMP-112,Roll-on,2025-08-25,Project kickoff,
+EVT-EMP-113-ON,EMP-113,Roll-on,2025-08-25,Project kickoff,
+EVT-EMP-114-ON,EMP-114,Roll-on,2026-03-18,Backfill for attrition,EMP-110

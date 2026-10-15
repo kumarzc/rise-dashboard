@@ -1,0 +1,13 @@
+sprint_id,committed_points,completed_points,committed_stories,completed_stories,carried_over_stories,added_mid_sprint,removed_mid_sprint,sprint_goal_met
+SPR-01,43,38,9,8,1,0,0,Partially
+SPR-02,43,40,10,9,1,0,0,Yes
+SPR-03,50,48,13,12,1,1,0,Yes
+SPR-04,46,38,13,11,1,2,1,Partially
+SPR-05,40,37,7,6,1,0,0,Yes
+SPR-06,40,37,10,9,1,0,0,Yes
+SPR-07,42,39,14,13,1,1,0,Yes
+SPR-08,47,38,12,9,2,3,1,Partially
+SPR-09,37,32,10,9,1,1,0,Partially
+SPR-10,49,46,11,10,1,0,0,Yes
+SPR-11,50,48,10,9,1,0,0,Yes
+SPR-12,49,47,11,10,1,0,0,Yes

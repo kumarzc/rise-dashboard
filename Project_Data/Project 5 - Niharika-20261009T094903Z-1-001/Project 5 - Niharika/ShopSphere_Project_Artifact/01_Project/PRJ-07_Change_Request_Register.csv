@@ -1,0 +1,4 @@
+cr_id,raised_date,raised_by,description,cr_type,effort_impact_days,cost_impact_usd,schedule_impact_days,status,approver,decision_date
+CR-001,2026-04-01,Client Product Owner,Add Pay-in-3 BNPL payment option at checkout for REL-02 (competitive parity),Scope Increase,6,1680,5,Approved,EMP-200,2026-04-06
+CR-002,2026-05-11,Client Marketing,Gift card purchase & redemption,Scope Increase,15,4200,10,Rejected - deferred to post-GA,EMP-200,2026-05-14
+CR-003,2026-01-26,Client Accessibility Lead,WCAG 2.2 AA remediation on cart & product pages,Compliance,2,560,0,Approved,EMP-200,2026-01-28

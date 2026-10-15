@@ -1,0 +1,6 @@
+risk_id,raised_date,category,description,probability,impact,exposure_score,owner,mitigation,status,due_date,closed_date
+RSK-01,2025-09-01,Resource,Single point of knowledge on bureau/underwriting integration (one senior developer),Medium,High,12,EMP-100,Cross-train a second developer; document integration design,Materialized (see attrition event),2025-10-30,
+RSK-02,2025-09-15,Regulatory,Evolving RBI KYC/AML guidance could expand compliance scope mid-project,Medium,High,12,EMP-102,Maintain compliance liaison; buffer capacity in Release 2/3,Materialized (CR-001),2025-10-31,
+RSK-03,2025-09-29,Quality,Thin automation coverage on disbursement/retry paths ahead of Release 2,Medium,High,9,EMP-109,Prioritize automation for payment/disbursement flows before hardening,Materialized (critical defect escape),2025-12-18,
+RSK-04,2025-11-23,Resource,Sustained overtime across QA team increasing burnout/attrition risk,High,Medium,9,EMP-100,Rebalance QA workload; expedite backfill hiring,Materialized (second attrition),2026-02-05,
+RSK-05,2026-02-06,Schedule,Release 3 scope (collections + compliance reporting) is tight given prior slippage,Medium,Medium,6,EMP-100,Descope non-critical NFR items; add automation capacity,Closed - managed within recovery plan,2026-04-04,2026-04-23

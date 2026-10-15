@@ -1,0 +1,62 @@
+action_id,meeting_id,description,owner_id,raised_date,due_date,closed_date,status
+ACT-0001,MTG-00059,Document backfill KT notes,EMP-113,2025-09-11,2025-09-17,2025-09-19,Closed
+ACT-0002,MTG-00189,Confirm compliance rule scope with client,EMP-106,2025-09-08,2025-09-14,2025-09-18,Closed
+ACT-0003,MTG-00087,Follow up on bureau API access,EMP-113,2025-09-07,2025-09-13,2025-09-17,Closed
+ACT-0004,MTG-00061,Draft recovery plan for release slip,EMP-106,2025-09-20,2025-09-24,2025-09-26,Closed
+ACT-0005,MTG-00136,Chase core banking API contract,EMP-101,2025-09-16,2025-09-22,2025-09-26,Closed
+ACT-0006,MTG-00139,Confirm compliance rule scope with client,EMP-108,2025-09-17,2025-09-26,2025-09-30,Closed
+ACT-0007,MTG-00105,Document backfill KT notes,EMP-114,2025-10-10,2025-10-15,2025-10-17,Closed
+ACT-0008,MTG-00107,Document backfill KT notes,EMP-106,2025-10-01,2025-10-10,2025-10-17,Closed
+ACT-0009,MTG-00189,Confirm compliance rule scope with client,EMP-103,2025-10-12,2025-10-22,2025-10-29,Closed
+ACT-0010,MTG-00083,Update risk register,EMP-108,2025-10-16,2025-10-25,,Overdue
+ACT-0011,MTG-00037,Confirm compliance rule scope with client,EMP-102,2025-10-25,2025-10-28,2025-11-06,Closed
+ACT-0012,MTG-00142,Document backfill KT notes,EMP-102,2025-10-16,2025-10-22,2025-10-27,Closed
+ACT-0013,MTG-00101,Confirm compliance rule scope with client,EMP-114,2025-10-15,2025-10-23,2025-11-02,Closed
+ACT-0014,MTG-00077,Update risk register,EMP-108,2025-10-21,2025-10-30,,Overdue
+ACT-0015,MTG-00192,Document backfill KT notes,EMP-109,2025-11-02,2025-11-11,2025-11-17,Closed
+ACT-0016,MTG-00076,Chase core banking API contract,EMP-105,2025-11-08,2025-11-11,2025-11-19,Closed
+ACT-0017,MTG-00119,Chase core banking API contract,EMP-107,2025-11-18,2025-11-28,2025-12-02,Closed
+ACT-0018,MTG-00013,Confirm compliance rule scope with client,EMP-107,2025-11-02,2025-11-10,,Overdue
+ACT-0019,MTG-00072,Document backfill KT notes,EMP-108,2025-11-05,2025-11-08,2025-11-13,Closed
+ACT-0020,MTG-00100,Confirm compliance rule scope with client,EMP-114,2025-12-08,2025-12-18,2025-12-28,Closed
+ACT-0021,MTG-00082,Chase core banking API contract,EMP-109,2025-12-02,2025-12-09,,Overdue
+ACT-0022,MTG-00153,Update risk register,EMP-101,2025-12-12,2025-12-16,,Overdue
+ACT-0023,MTG-00141,Rebalance QA workload,EMP-111,2025-12-03,2025-12-08,2025-12-22,Closed
+ACT-0024,MTG-00131,Rebalance QA workload,EMP-113,2025-12-12,2025-12-22,,Overdue
+ACT-0025,MTG-00160,Confirm compliance rule scope with client,EMP-106,2025-12-10,2025-12-19,2026-01-02,Closed
+ACT-0026,MTG-00131,Follow up on bureau API access,EMP-108,2025-12-04,2025-12-09,2025-12-21,Closed
+ACT-0027,MTG-00039,Confirm compliance rule scope with client,EMP-106,2025-11-30,2025-12-04,2025-12-08,Closed
+ACT-0028,MTG-00014,Update risk register,EMP-107,2025-12-28,2026-01-06,2026-01-10,Closed
+ACT-0029,MTG-00116,Follow up on bureau API access,EMP-104,2026-01-01,2026-01-09,,Overdue
+ACT-0030,MTG-00120,Follow up on bureau API access,EMP-111,2025-12-20,2025-12-25,2026-01-10,Closed
+ACT-0031,MTG-00186,Document backfill KT notes,EMP-113,2025-12-21,2025-12-31,,Overdue
+ACT-0032,MTG-00026,Confirm compliance rule scope with client,EMP-111,2026-01-07,2026-01-11,2026-01-15,Closed
+ACT-0033,MTG-00027,Follow up on bureau API access,EMP-113,2025-12-27,2026-01-06,,Overdue
+ACT-0034,MTG-00080,Rebalance QA workload,EMP-101,2025-12-22,2025-12-26,2025-12-30,Closed
+ACT-0035,MTG-00128,Rebalance QA workload,EMP-106,2026-01-08,2026-01-12,,Overdue
+ACT-0036,MTG-00134,Document backfill KT notes,EMP-111,2026-01-25,2026-02-01,2026-02-05,Closed
+ACT-0037,MTG-00119,Draft recovery plan for release slip,EMP-101,2026-02-02,2026-02-10,2026-02-26,Closed
+ACT-0038,MTG-00065,Document backfill KT notes,EMP-108,2026-01-15,2026-01-25,2026-02-04,Closed
+ACT-0039,MTG-00043,Chase core banking API contract,EMP-104,2026-02-01,2026-02-07,2026-02-21,Closed
+ACT-0040,MTG-00056,Update risk register,EMP-113,2026-01-17,2026-01-23,,Overdue
+ACT-0041,MTG-00023,Document backfill KT notes,EMP-114,2026-01-15,2026-01-21,2026-02-04,Closed
+ACT-0042,MTG-00178,Chase core banking API contract,EMP-103,2026-01-31,2026-02-09,2026-02-19,Closed
+ACT-0043,MTG-00197,Document backfill KT notes,EMP-104,2026-01-24,2026-01-27,2026-02-08,Closed
+ACT-0044,MTG-00179,Document backfill KT notes,EMP-113,2026-02-24,2026-03-04,2026-03-13,Closed
+ACT-0045,MTG-00065,Follow up on bureau API access,EMP-114,2026-02-12,2026-02-18,2026-02-28,Closed
+ACT-0046,MTG-00201,Draft recovery plan for release slip,EMP-107,2026-02-25,2026-03-02,2026-03-10,Closed
+ACT-0047,MTG-00036,Follow up on bureau API access,EMP-102,2026-02-10,2026-02-15,2026-02-21,Closed
+ACT-0048,MTG-00102,Confirm compliance rule scope with client,EMP-105,2026-02-16,2026-02-19,2026-02-25,Closed
+ACT-0049,MTG-00163,Draft recovery plan for release slip,EMP-103,2026-03-09,2026-03-12,2026-03-20,Closed
+ACT-0050,MTG-00139,Document backfill KT notes,EMP-112,2026-03-14,2026-03-19,2026-03-25,Closed
+ACT-0051,MTG-00113,Follow up on bureau API access,EMP-106,2026-03-06,2026-03-14,2026-03-23,Closed
+ACT-0052,MTG-00028,Draft recovery plan for release slip,EMP-114,2026-03-17,2026-03-21,2026-03-29,Closed
+ACT-0053,MTG-00028,Follow up on bureau API access,EMP-104,2026-03-04,2026-03-14,2026-03-19,Closed
+ACT-0054,MTG-00160,Draft recovery plan for release slip,EMP-106,2026-04-03,2026-04-07,,Overdue
+ACT-0055,MTG-00182,Document backfill KT notes,EMP-109,2026-03-27,2026-04-02,,Overdue
+ACT-0056,MTG-00138,Confirm compliance rule scope with client,EMP-102,2026-03-21,2026-03-28,2026-04-06,Closed
+ACT-0057,MTG-00038,Confirm compliance rule scope with client,EMP-108,2026-03-25,2026-03-29,2026-04-07,Closed
+ACT-0058,MTG-00191,Draft recovery plan for release slip,EMP-107,2026-03-25,2026-04-01,,Overdue
+ACT-0059,MTG-00191,Draft recovery plan for release slip,EMP-104,2026-04-17,2026-04-25,2026-04-29,Closed
+ACT-0060,MTG-00119,Chase core banking API contract,EMP-109,2026-04-20,2026-04-27,2026-05-02,Closed
+ACT-0061,MTG-00147,Draft recovery plan for release slip,EMP-104,2026-04-06,2026-04-15,,Overdue

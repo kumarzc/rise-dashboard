@@ -10,7 +10,7 @@ SQLite store  data/store/rise.db      raw__*, file_catalog, sprint_metrics, evid
    v  model.py       25 features -> logistic (coef >= 0), leave-one-project-out; per-dimension risk models
    v  agents.py      5 domain agents (state, trend, driver share, evidence pointer) + orchestrator ranking
    v  knowledge.py   TF-IDF retrieval, filtered to documents dated <= selected sprint
-   v  recommend.py   playbook action + what-if health gain + evidence rows + cited documents
+   v  agents/recommender.py  issue reasons + playbook fixes (fix type, Short/Long term) + what-if gain + evidence + documents
    v
 results tables: scorecard, metric_state, model_drivers, recommendations, model_*   ->  app.py
 ```

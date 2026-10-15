@@ -1,0 +1,5 @@
+doc_id,doc_type,title,version,author_id,created_date,last_modified,review_status,approved_date,related_epic_id
+ADR-01,HLD,LendFlow High-Level Architecture,1.0,EMP-103,2025-09-01,2025-09-28,Approved,2025-09-28,EPIC-12
+ADR-02,LLD,Credit Bureau Integration - Low Level Design,1.2,EMP-104,2025-10-14,2025-12-18,Revised after attrition handover,2026-01-11,EPIC-04
+ADR-03,ADR,Decision - Rules Engine vs ML Scoring for Underwriting MVP,1.0,EMP-103,2025-09-15,2025-09-15,Approved,2025-09-28,EPIC-05
+ADR-04,LLD,RBI AML Screening - Revised Design (post CR-001),2.0,EMP-102,2025-10-31,2025-11-23,Approved with tech-debt flag (TD-04),2025-12-17,EPIC-09

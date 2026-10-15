@@ -1,0 +1,5 @@
+epic_id,sprint_id,skill_id,required_proficiency,required_fte,needed_from,needed_to
+EPIC-04,SPR-05,SK-07,4,1.5,2025-10-31,2026-02-05
+EPIC-09,SPR-05,SK-05,4,1.0,2025-10-31,2026-04-23
+EPIC-05,SPR-03,SK-04,4,1.0,2025-09-29,2026-02-05
+EPIC-11,SPR-09,SK-06,4,2.0,2026-02-06,2026-04-23

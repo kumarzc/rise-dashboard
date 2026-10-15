@@ -1,0 +1,6 @@
+meeting_date,attendee_ids,rag_presented,decisions,escalations_discussed,action_ids
+2025-10-30,"EMP-100,Client Program Sponsor,Client VP Digital Lending",Amber,Approved CR for compliance scope; monitor closely,"Schedule slip, compliance scope",ACT-0004
+2025-12-17,"EMP-100,Client Program Sponsor,Client VP Digital Lending",Red,Approved conditional go-live; recovery plan with added automation/debt capacity approved,"Critical defect escape, attrition, cumulative delay",ACT-0006
+2026-02-05,"EMP-100,Client Program Sponsor,Client VP Digital Lending",Red,Approved conditional go-live; recovery plan with added automation/debt capacity approved,"Critical defect escape, attrition, cumulative delay",ACT-0008
+2026-03-17,"EMP-100,Client Program Sponsor,Client VP Digital Lending",Amber,Approved CR for compliance scope; monitor closely,"Schedule slip, compliance scope",ACT-0010
+2026-04-23,"EMP-100,Client Program Sponsor,Client VP Digital Lending",Green,Proceed as planned,None,ACT-0012

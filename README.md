@@ -86,3 +86,9 @@ Useful prompts to try:
    - Start command: `streamlit run app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true`
    - Environment variables: `PYTHON_VERSION=3.12.7`, `RISE_PASSWORD=<your password>` (the dashboard then asks for it).
 4. To refresh the data: rerun steps 1 and push the new `data/deploy/rise_app.db`; Render redeploys automatically.
+
+## Agent pipeline and dashboard (v2)
+Validator Agent (metadata checks; failed projects show "Information missing" on the dashboard) -> Data Processor Agent (mapping, alignment, normalisation) -> Execution agents per dimension -> Recommendation Engine (reasons, fix type, Short/Long term, evidence). Health meter RAG: Green >= 90, Amber 70-90, Red < 70. Click a project's "Drill down", then a dimension, to see issues and fixes. After pulling these changes run `py -m rise.pipeline`, `py -m rise.export_deploy`, then commit and push so Render redeploys. Context file for Claude Code: `rise-skill/SKILL.md`.
+
+## Refreshing with new data
+Put new or updated project folders in `Project_Data` and click **Refresh data** (top right of the dashboard) or run `py -m rise.refresh`. Folders in the artifact-blueprint layout (with `00_Metadata`) are discovered automatically; other layouts are listed as skipped. On Render, `Project_Data` must be committed inside the repo; refreshed results last until the service restarts, so commit a new `data/deploy/rise_app.db` (`py -m rise.pipeline`, `py -m rise.export_deploy`) to make them permanent.

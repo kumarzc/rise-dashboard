@@ -1,0 +1,4 @@
+release_id,review_date,open_critical_defects,coverage_target_met,perf_ok,security_ok,uat_signoff,decision,exceptions_granted
+REL-01,2026-02-26,0,True,True,True,Yes,Go,
+REL-02,2026-04-28,0,False,True,True,Yes,Go with exception,"New-code coverage below 80% on COMP-PAY; TD-02 raised, fix planned SPR-10"
+REL-03,2026-06-18,0,True,True,True,Yes,Go,

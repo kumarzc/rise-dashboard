@@ -1,0 +1,19 @@
+config_type,code,label,category,sort_order
+Work Item Status,NEW,New,Open,1
+Work Item Status,APPROVED,Approved,Open,2
+Work Item Status,IN_PROGRESS,In Progress,Active,3
+Work Item Status,IN_REVIEW,In Review,Active,4
+Work Item Status,DONE,Done,Closed,5
+Work Item Status,REMOVED,Removed,Closed,6
+Defect Severity,SEV1,Critical,Severity,1
+Defect Severity,SEV2,High,Severity,2
+Defect Severity,SEV3,Medium,Severity,3
+Defect Severity,SEV4,Low,Severity,4
+Escalation Level,L1,Delivery Manager,Escalation,1
+Escalation Level,L2,Program Sponsor,Escalation,2
+Escalation Level,L3,Steering Committee/Executive,Escalation,3
+Story Point Scale,FIB,"1,2,3,5,8,13,21 (Fibonacci)",Estimation,1
+Defect Phase Found,DEV,Development,Phase,1
+Defect Phase Found,SIT,System Integration Test,Phase,2
+Defect Phase Found,UAT,User Acceptance Test,Phase,3
+Defect Phase Found,PROD,Production,Phase,4

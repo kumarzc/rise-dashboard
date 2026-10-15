@@ -1,0 +1,2 @@
+resource_id,resignation_date,last_working_day,role_id,tenure_months,exit_reason,regretted_flag,replacement_resource_id
+EMP-206,2026-03-27,2026-04-24,DEVE-R,3.6,Relocation (spouse transfer to Bengaluru),False,EMP-212

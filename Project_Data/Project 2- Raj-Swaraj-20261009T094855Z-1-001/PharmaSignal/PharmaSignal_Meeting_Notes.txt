@@ -1,0 +1,239 @@
+PharmaSignal - MEETING NOTES (stand-ups, client calls, steering committees)
+Fictional project. Notes kept by the PM and BA, lightly edited.
+==============================================================================
+
+[2025-01-08] CLIENT KICK-OFF
+Attendees: Dr. Voss, M. Thielen, C. Dubois, M. Kulkarni, T. Lindqvist, A. Rao
+Dr. Voss repeated the lesson from the 2024 dashboard: this time KPIs first. Agreed question to answer: when will competitor X launch drug Y in Germany, France, Spain. Thielen flagged that analysts are nervous, wants messaging from Voss. Action: Ananya to schedule 12 analyst interviews.
+
+[2025-01-14] DAILY STAND-UP (Sprint 1)
+Present: 4 team members. Sprint status green.
+Done / in progress: kick-off held with sponsor and CI leadership; workflow interviews completed with 7 of 12 analysts.
+Blockers: none.
+Open defects: 0. Next: finish interviews, confirm source list, draft KPIs.
+
+[2025-01-23] DAILY STAND-UP (Sprint 2)
+Present: 6 team members. Sprint status green.
+Done / in progress: success KPIs agreed: cycle time target 72 hours, weekly review coverage target 70%; target architecture drafted.
+Blockers: source inventory is larger than assumed: 53 sources against 40 in the proposal.
+Open defects: 0. Next: discovery sign-off.
+
+[2025-01-29] CLIENT CALL - DISCOVERY READOUT
+Attendees: M. Thielen, S. Krueger, A. Rao, R. Bansal
+Source count is 53 not 40. Krueger: some sources sit with country teams, access will take time. Rohit asked for one more sprint of discovery. Thielen ok but said Voss will not like early slip. KPIs: cycle time 7 weeks today, target 72h. Review coverage 15% today, target 70%.
+
+[2025-02-11] DAILY STAND-UP (Sprint 3)
+Present: 6 team members. Sprint status green.
+Done / in progress: discovery extended by one sprint to cover the 13 extra sources; discovery signed off by Dr. Voss on 14 Feb.
+Blockers: one sprint lost against baseline before build started.
+Open defects: 1. Next: start ClinicalTrials.gov and CTIS connectors.
+
+[2025-02-20] DAILY STAND-UP (Sprint 4)
+Present: 9 team members. Sprint status green.
+Done / in progress: clinicalTrials.gov connector in test; landing zone and bronze layer deployed.
+Blockers: medLexa licence still with client procurement.
+Open defects: 4. Next: cTIS connector, data model.
+
+[2025-03-11] DAILY STAND-UP (Sprint 5)
+Present: 9 team members. Sprint status amber.
+Done / in progress: cTIS connector and bronze/silver/gold model delivered; nightly scheduler running in dev.
+Blockers: medLexa contract not signed, connector work cannot start; cTIS export format differs from documentation.
+Open defects: 10. Next: eMA and PubMed connectors.
+
+[2025-03-12] CLIENT CALL - MEDLEXA LICENCE
+Attendees: M. Thielen, procurement rep, M. Kulkarni
+Contract still in legal review at Jorvik. No date. Meera noted connector is on critical path. Thielen to escalate. No action from procurement confirmed. (follow up needed)
+
+[2025-03-20] DAILY STAND-UP (Sprint 6)
+Present: 10 team members. Sprint status amber.
+Done / in progress: eMA submissions connector delivered; lukas Brandt joined as extra data engineer to recover ingestion schedule.
+Blockers: congress abstract PDFs have no stable structure, extraction quality is poor; nightly pipeline success below 85%.
+Open defects: 10. Next: congress abstracts, PubMed.
+
+[2025-04-08] DAILY STAND-UP (Sprint 7)
+Present: 11 team members. Sprint status amber.
+Done / in progress: pubMed connector delivered; first five priority connectors live in test (milestone M2, 4 weeks late).
+Blockers: same drug appears under code name, INN and brand across sources; duplicates inflate signal counts by roughly 30%; schema change at one registry broke the silver load twice.
+Open defects: 17. Next: raise change request for entity resolution.
+
+[2025-04-10] DESIGN REVIEW - ENTITY RESOLUTION
+Attendees: T. Lindqvist, R. Bansal, I. Moreau, M. Thielen
+Demoed duplicate problem: one oncology asset showed as 4 separate assets. Options: rules only (cheap, 70% fix) vs resolution service (CR). Tobias recommends service. Thielen agrees, needs CR paper for Voss by next week.
+
+[2025-04-17] DAILY STAND-UP (Sprint 8)
+Present: 11 team members. Sprint status amber.
+Done / in progress: cR-01 (entity resolution service) approved on 24 Apr; medLexa contract signed, five weeks late.
+Blockers: easter holidays reduced capacity; ingestion now about 5 weeks behind baseline.
+Open defects: 18. Next: medLexa connector, entity resolution build.
+
+[2025-05-06] DAILY STAND-UP (Sprint 9)
+Present: 11 team members. Sprint status amber.
+Done / in progress: medLexa connector and financial disclosures connector delivered; schema drift detection live.
+Blockers: classification phase should have started in sprint 7 but has no clean data to train on.
+Open defects: 23. Next: entity resolution, deduplication.
+
+[2025-05-15] DAILY STAND-UP (Sprint 10)
+Present: 11 team members. Sprint status red.
+Done / in progress: entity resolution service delivered, duplicate rate down from about 30% to 6%; labelling tool released to analysts.
+Blockers: only 300 signals labelled; analysts attended 2 of 5 planned labelling sessions.
+Open defects: 21. Next: labelling drive, baseline classifier.
+
+[2025-05-22] LABELLING WORKSHOP 2
+Attendees: 9 analysts invited, 3 attended, I. Moreau, A. Rao
+Low attendance again. Analysts in room were helpful but said congress season workload makes this impossible. One comment: 'why would I train the thing that replaces me'. Ananya to raise with Thielen. 300 labels so far.
+
+[2025-06-03] DAILY STAND-UP (Sprint 11)
+Present: 12 team members. Sprint status red.
+Done / in progress: deduplication and HTA body connector delivered; baseline classifier trained, macro F1 0.58.
+Blockers: labelling far behind: 650 of 4,000 target; analysts raised concerns that the tool will replace their role.
+Open defects: 28. Next: escalate labelling to CI manager.
+
+[2025-06-12] DAILY STAND-UP (Sprint 12)
+Present: 13 team members. Sprint status red.
+Done / in progress: historical backfill of 36 months complete; data quality dashboard live.
+Blockers: labelled set at 1,100, classifier F1 stuck at 0.63; team overtime rising, code review turnaround slowing.
+Open defects: 27. Next: steering committee re-plan.
+
+[2025-07-01] DAILY STAND-UP (Sprint 13)
+Present: 13 team members. Sprint status red.
+Done / in progress: steering committee on 3 Jul re-baselined go-live from 2 Dec 2025 to 27 Jan 2026; dr. Voss committed 4 hours per analyst per week to labelling.
+Blockers: contingency budget almost fully drawn; long-tail connectors (14 low-volume sources) deferred to Phase 2.
+Open defects: 23. Next: close ingestion phase.
+
+[2025-07-03] STEERING COMMITTEE 1
+Attendees: Dr. Voss, C. Dubois, M. Thielen, S. Krueger, M. Kulkarni, T. Lindqvist
+Status red. Ingestion 10 weeks late, labelling at 1,500 of 4,000. Decision: go-live moves from 2 Dec 2025 to 27 Jan 2026, closure 30 Jan. Long-tail sources deferred. Voss commits 4 hours per analyst per week for labelling and will message the team herself. Contingency nearly gone, no new money approved today.
+
+[2025-07-10] INTERNAL - RESIGNATION
+Attendees: M. Kulkarni, T. Lindqvist, I. Moreau
+Ines leaving, last day 1 Aug. Handover plan: experiment log, feature notes, pairing with Deepak. Recruiter briefed. Risk R-11 materialised.
+
+[2025-07-10] DAILY STAND-UP (Sprint 14)
+Present: 13 team members. Sprint status red.
+Done / in progress: ingestion phase closed (milestone M3, 10 weeks late); named entity extraction in test.
+Blockers: ines Moreau (Lead ML Engineer) resigned, last day end of sprint 15; low story throughput this sprint due to stabilisation and handover.
+Open defects: 16. Next: knowledge transfer, launch dataset curation.
+
+[2025-07-29] DAILY STAND-UP (Sprint 15)
+Present: 13 team members. Sprint status amber.
+Done / in progress: launch probability phase started; classifier F1 0.71 with 2,400 labelled signals.
+Blockers: only 38 historical EMEA launch events with complete milestone data; lead ML role vacant from next sprint.
+Open defects: 14. Next: feature engineering, recruit replacement.
+
+[2025-08-07] DAILY STAND-UP (Sprint 16)
+Present: 12 team members. Sprint status amber.
+Done / in progress: launch event dataset delivered; first launch model AUC 0.61.
+Blockers: no lead ML engineer this sprint, Deepak Nair covering; aUC well below 0.75 acceptance threshold.
+Open defects: 20. Next: onboard new lead ML engineer.
+
+[2025-08-26] DAILY STAND-UP (Sprint 17)
+Present: 13 team members. Sprint status amber.
+Done / in progress: karthik Subramanian joined as Lead ML Engineer; gradient boosting model v1 delivered, AUC 0.64.
+Blockers: model overfits on 38 events; backtest variance is high.
+Open defects: 21. Next: review modelling approach.
+
+[2025-09-04] MODEL REVIEW - LAUNCH PROBABILITY
+Attendees: K. Subramanian, D. Nair, T. Lindqvist, O. Petrenko
+Karthik found backtest leakage (approval date feature). After fix AUC 0.63. 38 events is too few for pure ML. Proposal: hybrid, rules from analysts for pathway and designation effects plus model on residual. Oksana happy to give priors, says this is closer to how analysts think anyway.
+
+[2025-09-04] DAILY STAND-UP (Sprint 18)
+Present: 13 team members. Sprint status amber.
+Done / in progress: classifier accepted at macro F1 0.82 (milestone M4, 12 weeks late); labelling target reached: 4,050 signals.
+Blockers: launch model AUC dropped to 0.63 after leakage fix in backtest; launch scoring now the critical path.
+Open defects: 17. Next: hybrid scoring, start GenAI briefing work.
+
+[2025-09-23] DAILY STAND-UP (Sprint 19)
+Present: 13 team members. Sprint status red.
+Done / in progress: hybrid rules plus ML scoring delivered, AUC 0.66; briefing template agreed with CI leadership.
+Blockers: genAI phase starting 10 weeks late; lLM API spend already at 60% of annual budget.
+Open defects: 17. Next: retrieval layer, first briefing drafts.
+
+[2025-10-01] CLIENT REVIEW - FIRST BRIEFINGS
+Attendees: C. Dubois, M. Thielen, S. Krueger, S. Castellano, A. Rao
+10 briefings reviewed. Format liked. Dubois found 2 with wrong CHMP opinion dates, not in any source. Krueger: nothing goes to leadership without named human approval and source citations. Hard stop. Sofia to scope citation tracing and verification. CR-02 to follow.
+
+[2025-10-02] DAILY STAND-UP (Sprint 20)
+Present: 13 team members. Sprint status red.
+Done / in progress: first generated briefings reviewed with client, factual accuracy 81%; cR-02 (citation tracing and human approval) approved on 9 Oct.
+Blockers: client review on 1 Oct found two briefings with incorrect CHMP opinion dates not present in any source; governance lead blocked release of any unreviewed AI briefing.
+Open defects: 30. Next: guardrails, citation tracing.
+
+[2025-10-21] DAILY STAND-UP (Sprint 21)
+Present: 13 team members. Sprint status red.
+Done / in progress: steering committee on 23 Oct moved go-live to 24 Feb 2026 and approved CR-03; scope reduced: MS Teams alerts, Italy and UK models, mobile layout moved out.
+Blockers: second re-baseline; sponsor confidence low; team working sustained overtime.
+Open defects: 34. Next: citation tracing, UI build.
+
+[2025-10-23] STEERING COMMITTEE 2
+Attendees: Dr. Voss, C. Dubois, M. Thielen, S. Krueger, M. Kulkarni, K. Subramanian
+Second re-baseline. Go-live 24 Feb 2026, closure 27 Feb. Scope out: MS Teams alerts, Italy and UK models, mobile layout, tone configuration. CR-03 approved for EUR 150k, vendor absorbs the rest. Voss clear this is the last date change. Weekly sponsor call from now.
+
+[2025-10-30] DAILY STAND-UP (Sprint 22)
+Present: 12 team members. Sprint status red.
+Done / in progress: several carried-over stories closed together: guardrails, citation tracing, country sequencing, inbox screen; aUC 0.76, briefing factual accuracy 88%.
+Blockers: farah Siddiqui rolled off at end of sprint 21; defect backlog remains high; lLM cost per briefing doubled with verification passes.
+Open defects: 35. Next: human approval flow, model validation pack.
+
+[2025-11-18] DAILY STAND-UP (Sprint 23)
+Present: 12 team members. Sprint status amber.
+Done / in progress: launch model accepted at AUC 0.78 with validation pack (milestone M5); human-in-the-loop approval delivered.
+Blockers: token budget controls needed before UAT.
+Open defects: 32. Next: briefing export, timeline view.
+
+[2025-11-27] DAILY STAND-UP (Sprint 24)
+Present: 12 team members. Sprint status amber.
+Done / in progress: briefing factual accuracy 94%; asset launch timeline view and audit trail delivered.
+Blockers: ingestion support is part-time only since sprint 22, slower turnaround on data defects.
+Open defects: 32. Next: briefing acceptance, KPI dashboard.
+
+[2025-12-11] CLIENT CALL - UAT READINESS
+Attendees: M. Thielen, O. Petrenko, N. Joshi, M. Kulkarni
+Entry criteria: no open critical, fewer than 5 open high. UAT 5 Jan to 13 Feb, 12 analysts, 3 cycles planned but only 2 fit. Oksana to lead. Training dates set for February.
+
+[2025-12-16] DAILY STAND-UP (Sprint 25)
+Present: 12 team members. Sprint status amber.
+Done / in progress: briefing factual accuracy 95%; kPI dashboard and export to PDF and PowerPoint delivered.
+Blockers: year-end leave reduces capacity for two weeks.
+Open defects: 31. Next: close GenAI phase.
+
+[2025-12-25] DAILY STAND-UP (Sprint 26)
+Present: 12 team members. Sprint status amber.
+Done / in progress: briefing generator accepted at 96% factual accuracy (milestone M6); query assistant delivered.
+Blockers: holiday period, minimal throughput.
+Open defects: 16. Next: uAT start on 5 Jan.
+
+[2026-01-13] DAILY STAND-UP (Sprint 27)
+Present: 12 team members. Sprint status amber.
+Done / in progress: uAT started on 5 Jan with 12 analysts; uI and alerting feature complete (milestone M7).
+Blockers: 22 defects raised in first UAT sprint; nightly ingestion takes about 7 hours, breaches the 3 hour window.
+Open defects: 31. Next: performance tuning, UAT cycle 1 fixes.
+
+[2026-01-21] UAT CHECKPOINT
+Attendees: O. Petrenko, D. Ferreira, N. Joshi, P. Venkataraman, R. Bansal
+46 defects so far across two sprints. Main themes: inbox filters, date formats in German locale, nightly load too slow so morning data is stale. Analysts positive on briefing quality. Rohit has partitioning fix, expects under 3 hours.
+
+[2026-01-22] DAILY STAND-UP (Sprint 28)
+Present: 12 team members. Sprint status amber.
+Done / in progress: nightly ingestion tuned from about 7 hours to 2.5 hours; pen test completed, validation documentation delivered.
+Blockers: pen test raised 2 high findings (SSO token refresh, client-side role check); open defect count at its highest of the project.
+Open defects: 39. Next: pen test re-test, UAT cycle 2.
+
+[2026-02-10] DAILY STAND-UP (Sprint 29)
+Present: 12 team members. Sprint status green.
+Done / in progress: uAT signed off on 13 Feb by Marcus Thielen; both high pen test findings closed and re-tested.
+Blockers: remaining low and medium defects accepted for hypercare or Phase 2.
+Open defects: 34. Next: production cutover.
+
+[2026-02-13] UAT SIGN-OFF
+Attendees: M. Thielen, O. Petrenko, S. Krueger, M. Kulkarni, N. Joshi
+Signed off with conditions: remaining low and medium defects tracked in hypercare, pen test highs closed (confirmed). Krueger wants runbook and MLOps support retainer for 3 months.
+
+[2026-02-19] DAILY STAND-UP (Sprint 30)
+Present: 12 team members. Sprint status green.
+Done / in progress: go-live on 24 Feb 2026; hypercare and handover to client IT completed.
+Blockers: small number of low and medium defects remain open at closure.
+Open defects: 26. Next: phase 2 planning.
+
+[2026-02-26] LESSONS LEARNED WORKSHOP
+Attendees: Full project team, M. Thielen, O. Petrenko
+What worked: KPIs up front, hybrid model, human approval. What did not: source count assumption, labelling plan with no analyst time ring-fenced, single lead ML, governance involved too late. See final outcome summary.

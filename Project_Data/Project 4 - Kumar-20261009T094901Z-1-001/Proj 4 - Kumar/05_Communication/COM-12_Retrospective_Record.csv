@@ -1,0 +1,13 @@
+retro_id,sprint_id,retro_date,attendee_count,went_well_count,to_improve_count,themes,sentiment,action_item_count
+RETRO-SPR-01,SPR-01,2025-09-14,14,5,2,Good momentum; keep pairing on complex stories,Green,2
+RETRO-SPR-02,SPR-02,2025-09-28,13,5,2,Good momentum; keep pairing on complex stories,Green,2
+RETRO-SPR-03,SPR-03,2025-10-13,13,5,2,Good momentum; keep pairing on complex stories,Green,2
+RETRO-SPR-04,SPR-04,2025-10-30,14,3,4,Scope churn from client; need earlier compliance input,Amber,4
+RETRO-SPR-05,SPR-05,2025-11-22,11,3,4,Scope churn from client; need earlier compliance input,Amber,4
+RETRO-SPR-06,SPR-06,2025-12-17,13,2,6,"Knowledge concentration risk, overtime/burnout, insufficient regression automation before hardening",Red,6
+RETRO-SPR-07,SPR-07,2026-01-11,11,2,6,"Knowledge concentration risk, overtime/burnout, insufficient regression automation before hardening",Red,6
+RETRO-SPR-08,SPR-08,2026-02-05,11,2,6,"Knowledge concentration risk, overtime/burnout, insufficient regression automation before hardening",Red,6
+RETRO-SPR-09,SPR-09,2026-02-26,11,3,4,Scope churn from client; need earlier compliance input,Amber,4
+RETRO-SPR-10,SPR-10,2026-03-17,10,3,4,Scope churn from client; need earlier compliance input,Amber,4
+RETRO-SPR-11,SPR-11,2026-04-03,13,3,4,Scope churn from client; need earlier compliance input,Amber,4
+RETRO-SPR-12,SPR-12,2026-04-23,14,5,2,Good momentum; keep pairing on complex stories,Green,2

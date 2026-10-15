@@ -1,0 +1,25 @@
+week_start,overall_rag,scope_rag,schedule_rag,budget_rag,quality_rag,resource_rag,customer_rag,commentary,key_risks,asks
+2026-01-05,Green,Green,Green,Green,Green,Green,Green,"Kick-off week; team onboarded, backlog baselined.",RSK-01,None
+2026-01-12,Green,Green,Green,Green,Green,Green,Green,SPR-01 closed at index 95. All dimensions on track.,RSK-01,None
+2026-01-19,Green,Green,Green,Green,Green,Green,Green,Mid-sprint SPR-02; carrying SPR-01 assessment (Green).,"RSK-01,RSK-02,RSK-03",None
+2026-01-26,Green,Green,Green,Green,Green,Green,Green,SPR-02 closed at index 97. All dimensions on track.,"RSK-01,RSK-02,RSK-03",None
+2026-02-02,Green,Green,Green,Green,Green,Green,Green,Mid-sprint SPR-03; carrying SPR-02 assessment (Green).,"RSK-01,RSK-02,RSK-03",None
+2026-02-09,Green,Green,Green,Green,Green,Green,Green,SPR-03 closed at index 99. All dimensions on track.,"RSK-01,RSK-02,RSK-03",None
+2026-02-16,Green,Green,Green,Green,Green,Green,Green,Mid-sprint SPR-04; carrying SPR-03 assessment (Green).,"RSK-01,RSK-02,RSK-03,RSK-04",None
+2026-02-23,Amber,Red,Green,Green,Green,Green,Green,SPR-04 closed at index 81. Watch: Scope.,"RSK-01,RSK-02,RSK-03,RSK-04",Client decision support on scope/CR prioritisation
+2026-03-02,Amber,Red,Green,Green,Green,Green,Green,Mid-sprint SPR-05; carrying SPR-04 assessment (Amber).,"RSK-02,RSK-03,RSK-04",Client decision support on scope/CR prioritisation
+2026-03-09,Green,Green,Green,Green,Green,Green,Green,SPR-05 closed at index 97. All dimensions on track.,"RSK-02,RSK-04",None
+2026-03-16,Green,Green,Green,Green,Green,Green,Green,Mid-sprint SPR-06; carrying SPR-05 assessment (Green).,"RSK-02,RSK-04",None
+2026-03-23,Green,Green,Green,Green,Green,Green,Green,SPR-06 closed at index 99. All dimensions on track.,"RSK-02,RSK-04,RSK-05",None
+2026-03-30,Green,Green,Green,Green,Green,Green,Green,Mid-sprint SPR-07; carrying SPR-06 assessment (Green).,"RSK-02,RSK-04,RSK-05",None
+2026-04-06,Green,Green,Green,Green,Green,Green,Green,SPR-07 closed at index 97. All dimensions on track.,"RSK-02,RSK-04,RSK-05",None
+2026-04-13,Green,Green,Green,Green,Green,Green,Green,Mid-sprint SPR-08; carrying SPR-07 assessment (Green).,"RSK-02,RSK-04,RSK-05",None
+2026-04-20,Amber,Red,Amber,Green,Amber,Amber,Green,"SPR-08 closed at index 68. Watch: Schedule, Scope, Quality, People.","RSK-02,RSK-04,RSK-05",Client decision support on scope/CR prioritisation
+2026-04-27,Amber,Red,Amber,Green,Amber,Amber,Green,Mid-sprint SPR-09; carrying SPR-08 assessment (Amber).,"RSK-02,RSK-04,RSK-05",Client decision support on scope/CR prioritisation
+2026-05-04,Green,Green,Green,Amber,Amber,Amber,Green,"SPR-09 closed at index 82. Watch: Cost, Quality, People.","RSK-04,RSK-05",None
+2026-05-11,Green,Green,Green,Amber,Amber,Amber,Green,Mid-sprint SPR-10; carrying SPR-09 assessment (Green).,"RSK-04,RSK-05,RSK-06",None
+2026-05-18,Green,Green,Green,Amber,Green,Green,Green,SPR-10 closed at index 93. Watch: Cost.,"RSK-04,RSK-06",None
+2026-05-25,Green,Green,Green,Amber,Green,Green,Green,Mid-sprint SPR-11; carrying SPR-10 assessment (Green).,RSK-06,None
+2026-06-01,Green,Green,Green,Green,Green,Green,Green,SPR-11 closed at index 94. All dimensions on track.,RSK-06,None
+2026-06-08,Green,Green,Green,Green,Green,Green,Green,Mid-sprint SPR-12; carrying SPR-11 assessment (Green).,RSK-06,None
+2026-06-15,Green,Green,Green,Green,Green,Green,Green,SPR-12 closed at index 96. All dimensions on track.,None open,None

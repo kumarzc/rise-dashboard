@@ -1,0 +1,4 @@
+uat_cycle_id,release_id,planned_start,planned_end,actual_start,actual_end,scenarios_total,scenarios_passed,defects_raised,signoff_status,signoff_date,signed_by
+UAT-REL-01,REL-01,2026-02-18,2026-02-26,2026-02-18,2026-02-26,32,31,1,Signed off,2026-02-26,Client eCommerce Director (Harbourline)
+UAT-REL-02,REL-02,2026-04-15,2026-04-23,2026-04-16,2026-04-28,44,41,2,Signed off,2026-04-28,Client eCommerce Director (Harbourline)
+UAT-REL-03,REL-03,2026-06-10,2026-06-18,2026-06-10,2026-06-18,36,36,1,Signed off,2026-06-18,Client eCommerce Director (Harbourline)

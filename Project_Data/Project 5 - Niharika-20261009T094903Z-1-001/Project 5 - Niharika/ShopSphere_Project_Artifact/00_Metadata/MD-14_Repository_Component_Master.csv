@@ -1,0 +1,11 @@
+repo_id,repo_name,component_id,component_name,language,owner_id,baseline_loc,criticality
+REPO-01,shopsphere-catalogue,COMP-CAT,Product Catalogue & Search,Java/Spring Boot,EMP-205,14200,High
+REPO-02,shopsphere-cart,COMP-CART,Cart & Wishlist,Java/Spring Boot,EMP-206,8600,High
+REPO-03,shopsphere-accounts,COMP-ACCT,Customer Accounts & SSO,Java/Spring Boot,EMP-207,7900,High
+REPO-04,shopsphere-payments,COMP-PAY,Checkout & Payments (PCI-DSS),Java/Spring Boot,EMP-204,11800,Critical
+REPO-05,shopsphere-oms,COMP-OMS,Order Management Integration,Java/Spring Boot,EMP-204,10400,Critical
+REPO-06,shopsphere-inventory,COMP-INV,Store Inventory & Click-and-Collect,Java/Spring Boot,EMP-205,7300,High
+REPO-07,shopsphere-loyalty,COMP-LOYAL,Loyalty & Promotions,Java/Spring Boot,EMP-207,6800,Medium
+REPO-08,shopsphere-analytics,COMP-ANLT,Analytics & Personalisation,Python/Java,EMP-203,5900,Medium
+REPO-09,shopsphere-web,COMP-WEB,Storefront Web (Next.js),TypeScript/React,EMP-206,16500,High
+REPO-10,shopsphere-platform,COMP-PLAT,"Platform, IaC & CI/CD",Terraform/YAML,EMP-210,4200,Critical

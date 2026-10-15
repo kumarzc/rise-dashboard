@@ -1,0 +1,6 @@
+forum_id,forum_name,purpose,frequency,participant_ids,owner_id,channel
+FORUM-01,Daily Standup,Sync on daily progress and blockers,Daily,Delivery team,EMP-101,Teams
+FORUM-02,Sprint Review/Demo,Demo completed work to Product Owner,Per sprint,"Delivery team, Client PO",EMP-101,Teams
+FORUM-03,Sprint Retrospective,Team improvement discussion,Per sprint,Delivery team,EMP-101,Teams
+FORUM-04,Steering Committee,"Executive status, risks and decisions",Monthly (after key sprints),"PM, Sponsor, VP",EMP-100,Teams
+FORUM-05,Weekly Status Call,Weekly RAG and progress review with client PM,Weekly,"PM, Client PM",EMP-100,Teams

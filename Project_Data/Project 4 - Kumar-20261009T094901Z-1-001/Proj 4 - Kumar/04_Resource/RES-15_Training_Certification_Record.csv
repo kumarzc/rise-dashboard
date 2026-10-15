@@ -1,0 +1,4 @@
+resource_id,course_name,skill_id,planned_date,completed_date,hours,outcome
+EMP-102,RBI KYC/AML Regulatory Compliance for FinTech,SK-05,2025-10-31,2025-11-23,16,Certified
+EMP-111,Advanced Selenium & Test Automation Framework,SK-06,2026-02-06,2026-02-27,24,Completed
+EMP-114,LendFlow Domain Onboarding - Credit & Collections,SK-04,2026-03-18,2026-03-26,12,Completed

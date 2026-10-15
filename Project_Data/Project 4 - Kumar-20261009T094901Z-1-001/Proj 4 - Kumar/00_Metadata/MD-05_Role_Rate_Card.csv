@@ -1,0 +1,9 @@
+role_id,role_name,grade,cost_rate_per_day_usd,bill_rate_per_day_usd,currency
+PM-R,Project Manager,P4,420,650,USD
+SCRU-R,Scrum Master,P3,320,500,USD
+BA-R,Business Analyst,P3,320,500,USD
+ARCH-R,Solution Architect,P5,480,720,USD
+DEVE-R,Developer,P2-P3,280,440,USD
+QA-R,QA Engineer,P2-P3,250,400,USD
+DEVO-R,DevOps Engineer,P3,300,470,USD
+UX-R,UX Designer,P3,300,470,USD

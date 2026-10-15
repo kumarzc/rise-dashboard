@@ -1,0 +1,13 @@
+period_id,assessed_health,assessor,assessment_date,primary_driver,rationale,actual_outcome_next_period
+SPR-01,On-track,PMO / Delivery Manager,2025-09-14,"Stable team, scope and quality","Velocity ratio 0.951, escalations 0, CSAT 4.5",On-track
+SPR-02,On-track,PMO / Delivery Manager,2025-09-28,"Stable team, scope and quality","Velocity ratio 0.991, escalations 0, CSAT 4.2",On-track
+SPR-03,On-track,PMO / Delivery Manager,2025-10-13,"Stable team, scope and quality","Velocity ratio 0.947, escalations 1, CSAT 4.6",At-risk
+SPR-04,At-risk,PMO / Delivery Manager,2025-10-30,Scope creep and early quality signals,"Velocity ratio 0.879, escalations 1, CSAT 3.6",At-risk
+SPR-05,At-risk,PMO / Delivery Manager,2025-11-22,Scope creep and early quality signals,"Velocity ratio 0.821, escalations 1, CSAT 3.5",Off-track
+SPR-06,Off-track,PMO / Delivery Manager,2025-12-17,"Key-person attrition, regulatory scope change, quality escape","Velocity ratio 0.642, escalations 4, CSAT 3.1",Off-track
+SPR-07,Off-track,PMO / Delivery Manager,2026-01-11,"Key-person attrition, regulatory scope change, quality escape","Velocity ratio 0.651, escalations 5, CSAT 3.3",Off-track
+SPR-08,Off-track,PMO / Delivery Manager,2026-02-05,"Key-person attrition, regulatory scope change, quality escape","Velocity ratio 0.512, escalations 5, CSAT 3.2",At-risk
+SPR-09,At-risk,PMO / Delivery Manager,2026-02-26,Scope creep and early quality signals,"Velocity ratio 0.912, escalations 2, CSAT 3.9",At-risk
+SPR-10,At-risk,PMO / Delivery Manager,2026-03-17,Scope creep and early quality signals,"Velocity ratio 0.751, escalations 1, CSAT 3.8",At-risk
+SPR-11,At-risk,PMO / Delivery Manager,2026-04-03,Scope creep and early quality signals,"Velocity ratio 0.938, escalations 0, CSAT 3.8",On-track
+SPR-12,On-track,PMO / Delivery Manager,2026-04-23,"Stable team, scope and quality","Velocity ratio 1.08, escalations 0, CSAT 4.5",Project closed

@@ -7,8 +7,8 @@ Early-warning system for software projects (IIM Calcutta APAL capstone). Reads p
 - `Project_Data/` raw data, one folder per project (never edit; adapters read it).
 - `config/` `projects.yaml` (project -> adapter -> folder glob), `make_catalog.py` -> `metric_catalog.csv` (20 metrics, thresholds, weights), `dimension_weights.csv`, `playbook.yaml` (actions).
 - `rise/adapters/` ONE adapter per source layout. Each returns a `Bundle` (see `rise/common.py`): master, sprints (one row per sprint, 20 metric columns + `label_rag`), evidence, sources, docs, notes.
-- `rise/ingest.py` -> SQLite `data/store/rise.db`; `scoring.py` metric/dimension/overall health; `model.py` risk model; `agents.py` five domain agents + orchestrator;
-  `knowledge.py` TF-IDF RAG (sprint-filtered); `recommend.py` playbook actions with evidence; `pipeline.py` runs everything; `app.py` Streamlit dashboard.
+- `rise/ingest.py` -> SQLite `data/store/rise.db`; `scoring.py` metric/dimension/overall health; `model.py` risk model; `agents/` package: Validator, Data Processor, five Execution agents + orchestrator, Recommendation Engine;
+  `knowledge.py` TF-IDF RAG (sprint-filtered); `config/playbook.yaml` actions carry fix_type and Short/Long term; `pipeline.py` runs everything; `app.py` Streamlit dashboard.
 - `claude_commands/` slash commands (copy to `.claude/commands/`).
 - `tests/` pytest. Run `python -m pytest -q` after every change.
 
@@ -23,3 +23,9 @@ Early-warning system for software projects (IIM Calcutta APAL capstone). Reads p
 - Model coefficients are constrained non-negative so more shortfall can never lower risk. Keep it explainable.
 - Scales differ by project: use SLA overrides or `calibrate_thresholds` rather than loosening global defaults.
 - Keep tests green; add a test with every new metric or adapter.
+
+## Agents and UI (current design)
+- Pipeline: Validator Agent -> Data Processor Agent -> Execution agents (Project, Development, Quality, Resource, Communication) -> Recommendation Engine -> Streamlit output on Render. Full context: `rise-skill/SKILL.md` (copy to `.claude/skills/rise-skill/`).
+- RAG bands: Green >= 90, Amber 70-90, Red < 70. Drill-down: portfolio meter -> project dimensions -> dimension issues with reasons, fix type, Short/Long term.
+
+- Refresh: `rise/refresh.py` (button in the UI, top right) re-runs the analysis for every folder in `Project_Data`, auto-discovering new blueprint-layout folders. UI rules: `riseui/SKILL.md` (copy to `.claude/skills/riseui/`).

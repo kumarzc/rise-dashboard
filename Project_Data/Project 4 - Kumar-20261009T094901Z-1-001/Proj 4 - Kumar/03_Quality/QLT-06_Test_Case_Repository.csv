@@ -1,0 +1,564 @@
+test_case_id,title,linked_story_id,module,test_type,priority,automation_status,created_date,last_updated
+TC-00001,Verify Mobile number OTP verification - configu,WI-0002,COMP-ONBOARD,Integration,High,Automated,2025-09-02,2025-09-02
+TC-00002,Verify Mobile number OTP verification - configu,WI-0002,COMP-ONBOARD,Regression,Low,Candidate for automation,2025-09-02,2025-09-02
+TC-00003,Verify Mobile number OTP verification - configu,WI-0002,COMP-ONBOARD,Functional,Low,Manual,2025-09-02,2025-09-02
+TC-00004,Verify Mobile number OTP verification - configu,WI-0002,COMP-ONBOARD,Boundary,High,Candidate for automation,2025-09-02,2025-09-02
+TC-00005,Verify Mobile number OTP verification - validat,WI-0004,COMP-ONBOARD,Regression,Medium,Manual,2025-09-03,2025-09-03
+TC-00006,Verify Mobile number OTP verification - validat,WI-0004,COMP-ONBOARD,Boundary,Low,Candidate for automation,2025-09-03,2025-09-03
+TC-00007,Verify Mobile number OTP verification - validat,WI-0004,COMP-ONBOARD,Boundary,Low,Manual,2025-09-03,2025-09-03
+TC-00008,Verify Mobile number OTP verification - validat,WI-0004,COMP-ONBOARD,Integration,Low,Candidate for automation,2025-09-03,2025-09-03
+TC-00009,Verify Mobile number OTP verification - configu,WI-0005,COMP-ONBOARD,Functional,High,Manual,2025-09-07,2025-09-07
+TC-00010,Verify Mobile number OTP verification - configu,WI-0005,COMP-ONBOARD,Boundary,Low,Manual,2025-09-07,2025-09-07
+TC-00011,Verify Mobile number OTP verification - configu,WI-0005,COMP-ONBOARD,Regression,Medium,Manual,2025-09-07,2025-09-07
+TC-00012,Verify Mobile number OTP verification - configu,WI-0005,COMP-ONBOARD,Functional,Medium,Candidate for automation,2025-09-07,2025-09-07
+TC-00013,Verify Aadhaar eKYC via UIDAI API - validate ha,WI-0006,COMP-ONBOARD,Regression,Low,Automated,2025-09-07,2025-09-07
+TC-00014,Verify Aadhaar eKYC via UIDAI API - validate ha,WI-0006,COMP-ONBOARD,Regression,Low,Manual,2025-09-07,2025-09-07
+TC-00015,Verify Aadhaar eKYC via UIDAI API - validate ha,WI-0006,COMP-ONBOARD,Regression,Medium,Candidate for automation,2025-09-07,2025-09-07
+TC-00016,Verify Aadhaar eKYC via UIDAI API - validate ha,WI-0006,COMP-ONBOARD,Boundary,High,Candidate for automation,2025-09-07,2025-09-07
+TC-00017,Verify Aadhaar eKYC via UIDAI API - validate ed,WI-0007,COMP-ONBOARD,Regression,Medium,Manual,2025-09-06,2025-09-06
+TC-00018,Verify Aadhaar eKYC via UIDAI API - validate ed,WI-0007,COMP-ONBOARD,Integration,High,Candidate for automation,2025-09-06,2025-09-06
+TC-00019,Verify Aadhaar eKYC via UIDAI API - validate ed,WI-0007,COMP-ONBOARD,Integration,Medium,Manual,2025-09-06,2025-09-06
+TC-00020,Verify PAN verification - integrate error handl,WI-0013,COMP-ONBOARD,Integration,Low,Manual,2025-09-06,2025-09-06
+TC-00021,Verify PAN verification - integrate error handl,WI-0013,COMP-ONBOARD,Functional,High,Manual,2025-09-06,2025-09-06
+TC-00022,Verify PAN verification - integrate error handl,WI-0013,COMP-ONBOARD,Boundary,Low,Automated,2025-09-06,2025-09-06
+TC-00023,Verify PAN verification - integrate error handl,WI-0013,COMP-ONBOARD,Boundary,High,Candidate for automation,2025-09-06,2025-09-06
+TC-00024,Verify PAN verification - integrate error handl,WI-0013,COMP-ONBOARD,Regression,High,Automated,2025-09-06,2025-09-06
+TC-00025,Verify PAN verification - integrate UI flow,WI-0014,COMP-ONBOARD,Regression,Medium,Candidate for automation,2025-09-06,2025-09-06
+TC-00026,Verify PAN verification - integrate UI flow,WI-0014,COMP-ONBOARD,Regression,Low,Manual,2025-09-06,2025-09-06
+TC-00027,Verify PAN verification - integrate UI flow,WI-0014,COMP-ONBOARD,Integration,Medium,Automated,2025-09-06,2025-09-06
+TC-00028,Verify PAN verification - integrate UI flow,WI-0014,COMP-ONBOARD,Integration,Low,Manual,2025-09-06,2025-09-06
+TC-00029,Verify Video KYC fallback flow - validate UI fl,WI-0017,COMP-ONBOARD,Boundary,Low,Manual,2025-09-01,2025-09-01
+TC-00030,Verify Video KYC fallback flow - validate UI fl,WI-0017,COMP-ONBOARD,Boundary,Low,Automated,2025-09-01,2025-09-01
+TC-00031,Verify Video KYC fallback flow - validate UI fl,WI-0017,COMP-ONBOARD,Boundary,Medium,Manual,2025-09-01,2025-09-01
+TC-00032,Verify Video KYC fallback flow - configure retr,WI-0018,COMP-ONBOARD,Boundary,Medium,Manual,2025-09-03,2025-09-03
+TC-00033,Verify Video KYC fallback flow - configure retr,WI-0018,COMP-ONBOARD,Boundary,Medium,Manual,2025-09-03,2025-09-03
+TC-00034,Verify Video KYC fallback flow - configure retr,WI-0018,COMP-ONBOARD,Boundary,Medium,Automated,2025-09-03,2025-09-03
+TC-00035,Verify Video KYC fallback flow - configure retr,WI-0018,COMP-ONBOARD,Functional,Medium,Automated,2025-09-03,2025-09-03
+TC-00036,Verify Applicant profile creation - validate er,WI-0021,COMP-ONBOARD,Functional,Low,Automated,2025-09-20,2025-09-20
+TC-00037,Verify Applicant profile creation - validate er,WI-0021,COMP-ONBOARD,Boundary,Medium,Manual,2025-09-20,2025-09-20
+TC-00038,Verify Applicant profile creation - validate er,WI-0021,COMP-ONBOARD,Regression,High,Automated,2025-09-20,2025-09-20
+TC-00039,Verify Applicant profile creation - handle edge,WI-0022,COMP-ONBOARD,Integration,Low,Manual,2025-09-01,2025-09-01
+TC-00040,Verify Applicant profile creation - handle edge,WI-0022,COMP-ONBOARD,Regression,Medium,Automated,2025-09-01,2025-09-01
+TC-00041,Verify Applicant profile creation - implement r,WI-0024,COMP-ONBOARD,Regression,Medium,Manual,2025-09-02,2025-09-02
+TC-00042,Verify Applicant profile creation - implement r,WI-0024,COMP-ONBOARD,Boundary,Medium,Candidate for automation,2025-09-02,2025-09-02
+TC-00043,Verify Applicant profile creation - implement r,WI-0024,COMP-ONBOARD,Integration,Low,Candidate for automation,2025-09-02,2025-09-02
+TC-00044,Verify Applicant profile creation - implement r,WI-0024,COMP-ONBOARD,Regression,Low,Candidate for automation,2025-09-02,2025-09-02
+TC-00045,Verify Co-applicant onboarding - configure API ,WI-0026,COMP-ONBOARD,Boundary,Low,Candidate for automation,2025-09-02,2025-09-02
+TC-00046,Verify Co-applicant onboarding - configure API ,WI-0026,COMP-ONBOARD,Functional,Low,Automated,2025-09-02,2025-09-02
+TC-00047,Verify Co-applicant onboarding - configure API ,WI-0026,COMP-ONBOARD,Functional,Medium,Manual,2025-09-02,2025-09-02
+TC-00048,Verify Co-applicant onboarding - configure API ,WI-0026,COMP-ONBOARD,Functional,High,Automated,2025-09-02,2025-09-02
+TC-00049,Verify Co-applicant onboarding - test API contr,WI-0027,COMP-ONBOARD,Functional,High,Automated,2025-09-06,2025-09-06
+TC-00050,Verify Co-applicant onboarding - test API contr,WI-0027,COMP-ONBOARD,Integration,Medium,Manual,2025-09-06,2025-09-06
+TC-00051,Verify Co-applicant onboarding - handle edge ca,WI-0029,COMP-ONBOARD,Regression,High,Manual,2025-09-06,2025-09-06
+TC-00052,Verify Co-applicant onboarding - handle edge ca,WI-0029,COMP-ONBOARD,Integration,Low,Candidate for automation,2025-09-06,2025-09-06
+TC-00053,Verify Co-applicant onboarding - handle edge ca,WI-0029,COMP-ONBOARD,Integration,High,Automated,2025-09-06,2025-09-06
+TC-00054,Verify Co-applicant onboarding - handle edge ca,WI-0029,COMP-ONBOARD,Integration,Low,Candidate for automation,2025-09-06,2025-09-06
+TC-00055,Verify Co-applicant onboarding - handle edge ca,WI-0029,COMP-ONBOARD,Functional,Low,Manual,2025-09-06,2025-09-06
+TC-00056,Verify Co-applicant onboarding - integrate happ,WI-0030,COMP-ONBOARD,Integration,Low,Candidate for automation,2025-09-02,2025-09-02
+TC-00057,Verify Co-applicant onboarding - integrate happ,WI-0030,COMP-ONBOARD,Functional,Medium,Candidate for automation,2025-09-02,2025-09-02
+TC-00058,Verify Co-applicant onboarding - integrate happ,WI-0030,COMP-ONBOARD,Regression,High,Manual,2025-09-02,2025-09-02
+TC-00059,Verify Co-applicant onboarding - integrate happ,WI-0030,COMP-ONBOARD,Functional,Low,Manual,2025-09-02,2025-09-02
+TC-00060,Verify Co-applicant onboarding - integrate happ,WI-0030,COMP-ONBOARD,Functional,Medium,Automated,2025-09-02,2025-09-02
+TC-00061,Verify Loan product selection - test UI flow,WI-0031,COMP-APPLY,Functional,High,Manual,2025-09-07,2025-09-07
+TC-00062,Verify Loan product selection - test UI flow,WI-0031,COMP-APPLY,Integration,High,Manual,2025-09-07,2025-09-07
+TC-00063,Verify Loan product selection - implement UI fl,WI-0032,COMP-APPLY,Integration,Low,Manual,2025-09-05,2025-09-05
+TC-00064,Verify Loan product selection - implement UI fl,WI-0032,COMP-APPLY,Functional,Low,Automated,2025-09-05,2025-09-05
+TC-00065,Verify Loan product selection - integrate retry,WI-0033,COMP-APPLY,Functional,Low,Manual,2025-09-06,2025-09-06
+TC-00066,Verify Loan product selection - integrate retry,WI-0033,COMP-APPLY,Integration,High,Automated,2025-09-06,2025-09-06
+TC-00067,Verify Loan product selection - integrate retry,WI-0033,COMP-APPLY,Functional,Medium,Automated,2025-09-06,2025-09-06
+TC-00068,Verify Loan product selection - validate API co,WI-0036,COMP-APPLY,Integration,High,Manual,2025-09-05,2025-09-05
+TC-00069,Verify Loan product selection - validate API co,WI-0036,COMP-APPLY,Functional,Low,Manual,2025-09-05,2025-09-05
+TC-00070,Verify Loan product selection - validate API co,WI-0036,COMP-APPLY,Functional,Low,Candidate for automation,2025-09-05,2025-09-05
+TC-00071,Verify Income & employment capture - test edge ,WI-0037,COMP-APPLY,Boundary,High,Candidate for automation,2025-09-01,2025-09-01
+TC-00072,Verify Income & employment capture - test edge ,WI-0037,COMP-APPLY,Boundary,Medium,Manual,2025-09-01,2025-09-01
+TC-00073,Verify Income & employment capture - test edge ,WI-0037,COMP-APPLY,Regression,Low,Automated,2025-09-01,2025-09-01
+TC-00074,Verify Income & employment capture - test edge ,WI-0037,COMP-APPLY,Regression,Medium,Manual,2025-09-01,2025-09-01
+TC-00075,Verify Income & employment capture - test edge ,WI-0037,COMP-APPLY,Boundary,Medium,Candidate for automation,2025-09-01,2025-09-01
+TC-00076,Verify Income & employment capture - implement ,WI-0038,COMP-APPLY,Regression,Medium,Automated,2025-09-21,2025-09-21
+TC-00077,Verify Income & employment capture - implement ,WI-0038,COMP-APPLY,Regression,Low,Automated,2025-09-21,2025-09-21
+TC-00078,Verify Income & employment capture - configure ,WI-0039,COMP-APPLY,Functional,Medium,Manual,2025-09-03,2025-09-03
+TC-00079,Verify Income & employment capture - configure ,WI-0039,COMP-APPLY,Integration,Medium,Automated,2025-09-03,2025-09-03
+TC-00080,Verify Income & employment capture - configure ,WI-0039,COMP-APPLY,Regression,Low,Automated,2025-09-03,2025-09-03
+TC-00081,Verify Income & employment capture - configure ,WI-0039,COMP-APPLY,Integration,High,Manual,2025-09-03,2025-09-03
+TC-00082,Verify Income & employment capture - configure ,WI-0039,COMP-APPLY,Functional,Medium,Candidate for automation,2025-09-03,2025-09-03
+TC-00083,Verify Income & employment capture - handle edg,WI-0042,COMP-APPLY,Regression,Medium,Candidate for automation,2025-09-01,2025-09-01
+TC-00084,Verify Income & employment capture - handle edg,WI-0042,COMP-APPLY,Regression,Low,Candidate for automation,2025-09-01,2025-09-01
+TC-00085,Verify Income & employment capture - handle edg,WI-0042,COMP-APPLY,Integration,Medium,Automated,2025-09-01,2025-09-01
+TC-00086,Verify Existing liabilities capture - implement,WI-0043,COMP-APPLY,Boundary,Medium,Automated,2025-09-06,2025-09-06
+TC-00087,Verify Existing liabilities capture - implement,WI-0043,COMP-APPLY,Boundary,Low,Automated,2025-09-06,2025-09-06
+TC-00088,Verify Existing liabilities capture - test retr,WI-0044,COMP-APPLY,Integration,Medium,Candidate for automation,2025-09-01,2025-09-01
+TC-00089,Verify Existing liabilities capture - test retr,WI-0044,COMP-APPLY,Regression,Medium,Candidate for automation,2025-09-01,2025-09-01
+TC-00090,Verify Existing liabilities capture - test retr,WI-0044,COMP-APPLY,Regression,High,Automated,2025-09-01,2025-09-01
+TC-00091,Verify Existing liabilities capture - implement,WI-0046,COMP-APPLY,Boundary,High,Automated,2025-09-06,2025-09-06
+TC-00092,Verify Existing liabilities capture - implement,WI-0046,COMP-APPLY,Functional,High,Candidate for automation,2025-09-06,2025-09-06
+TC-00093,Verify Existing liabilities capture - implement,WI-0047,COMP-APPLY,Regression,Medium,Automated,2025-09-04,2025-09-04
+TC-00094,Verify Existing liabilities capture - implement,WI-0047,COMP-APPLY,Integration,High,Candidate for automation,2025-09-04,2025-09-04
+TC-00095,Verify Existing liabilities capture - implement,WI-0047,COMP-APPLY,Regression,Low,Automated,2025-09-04,2025-09-04
+TC-00096,Verify Existing liabilities capture - implement,WI-0047,COMP-APPLY,Functional,Medium,Candidate for automation,2025-09-04,2025-09-04
+TC-00097,Verify Existing liabilities capture - implement,WI-0047,COMP-APPLY,Boundary,Medium,Candidate for automation,2025-09-04,2025-09-04
+TC-00098,Verify Application save-and-resume - implement ,WI-0049,COMP-APPLY,Regression,Low,Automated,2025-09-06,2025-09-06
+TC-00099,Verify Application save-and-resume - implement ,WI-0049,COMP-APPLY,Functional,High,Candidate for automation,2025-09-06,2025-09-06
+TC-00100,Verify Application save-and-resume - integrate ,WI-0050,COMP-APPLY,Boundary,High,Automated,2025-09-07,2025-09-07
+TC-00101,Verify Application save-and-resume - integrate ,WI-0050,COMP-APPLY,Regression,High,Manual,2025-09-07,2025-09-07
+TC-00102,Verify Application save-and-resume - test UI fl,WI-0051,COMP-APPLY,Functional,High,Automated,2025-09-03,2025-09-03
+TC-00103,Verify Application save-and-resume - test UI fl,WI-0051,COMP-APPLY,Regression,Medium,Automated,2025-09-03,2025-09-03
+TC-00104,Verify Application save-and-resume - configure ,WI-0053,COMP-APPLY,Regression,High,Automated,2025-09-04,2025-09-04
+TC-00105,Verify Application save-and-resume - configure ,WI-0053,COMP-APPLY,Regression,High,Candidate for automation,2025-09-04,2025-09-04
+TC-00106,Verify Application withdrawal - test edge case,WI-0055,COMP-APPLY,Regression,Medium,Candidate for automation,2025-09-05,2025-09-05
+TC-00107,Verify Application withdrawal - test edge case,WI-0055,COMP-APPLY,Integration,High,Candidate for automation,2025-09-05,2025-09-05
+TC-00108,Verify Application withdrawal - test edge case,WI-0055,COMP-APPLY,Functional,Medium,Candidate for automation,2025-09-05,2025-09-05
+TC-00109,Verify Application withdrawal - implement retry,WI-0056,COMP-APPLY,Boundary,Medium,Candidate for automation,2025-09-06,2025-09-06
+TC-00110,Verify Application withdrawal - implement retry,WI-0056,COMP-APPLY,Integration,Low,Manual,2025-09-06,2025-09-06
+TC-00111,Verify Application withdrawal - implement retry,WI-0056,COMP-APPLY,Integration,Medium,Automated,2025-09-06,2025-09-06
+TC-00112,Verify Application withdrawal - implement retry,WI-0056,COMP-APPLY,Functional,Medium,Manual,2025-09-06,2025-09-06
+TC-00113,Verify Application withdrawal - implement retry,WI-0056,COMP-APPLY,Integration,Medium,Automated,2025-09-06,2025-09-06
+TC-00114,Verify Multi-channel application intake (web/ap,WI-0061,COMP-APPLY,Functional,Medium,Candidate for automation,2025-09-20,2025-09-20
+TC-00115,Verify Multi-channel application intake (web/ap,WI-0061,COMP-APPLY,Regression,Medium,Manual,2025-09-20,2025-09-20
+TC-00116,Verify Multi-channel application intake (web/ap,WI-0061,COMP-APPLY,Integration,Low,Candidate for automation,2025-09-20,2025-09-20
+TC-00117,Verify Multi-channel application intake (web/ap,WI-0061,COMP-APPLY,Boundary,Medium,Candidate for automation,2025-09-20,2025-09-20
+TC-00118,Verify Multi-channel application intake (web/ap,WI-0061,COMP-APPLY,Regression,Medium,Automated,2025-09-20,2025-09-20
+TC-00119,Verify Multi-channel application intake (web/ap,WI-0062,COMP-APPLY,Integration,Medium,Candidate for automation,2025-09-07,2025-09-07
+TC-00120,Verify Multi-channel application intake (web/ap,WI-0062,COMP-APPLY,Integration,High,Automated,2025-09-07,2025-09-07
+TC-00121,Verify Multi-channel application intake (web/ap,WI-0062,COMP-APPLY,Functional,High,Candidate for automation,2025-09-07,2025-09-07
+TC-00122,Verify Multi-channel application intake (web/ap,WI-0062,COMP-APPLY,Boundary,High,Manual,2025-09-07,2025-09-07
+TC-00123,Verify Multi-channel application intake (web/ap,WI-0062,COMP-APPLY,Boundary,Medium,Manual,2025-09-07,2025-09-07
+TC-00124,Verify Multi-channel application intake (web/ap,WI-0063,COMP-APPLY,Integration,Low,Manual,2025-10-02,2025-10-02
+TC-00125,Verify Multi-channel application intake (web/ap,WI-0063,COMP-APPLY,Regression,Medium,Manual,2025-10-02,2025-10-02
+TC-00126,"Verify Document upload (salary slips, bank stat",WI-0069,COMP-DOCS,Integration,Medium,Manual,2025-09-02,2025-09-02
+TC-00127,"Verify Document upload (salary slips, bank stat",WI-0069,COMP-DOCS,Regression,High,Candidate for automation,2025-09-02,2025-09-02
+TC-00128,"Verify Document upload (salary slips, bank stat",WI-0069,COMP-DOCS,Integration,High,Automated,2025-09-02,2025-09-02
+TC-00129,"Verify Document upload (salary slips, bank stat",WI-0069,COMP-DOCS,Integration,High,Automated,2025-09-02,2025-09-02
+TC-00130,"Verify Document upload (salary slips, bank stat",WI-0071,COMP-DOCS,Boundary,Medium,Candidate for automation,2025-09-15,2025-09-15
+TC-00131,"Verify Document upload (salary slips, bank stat",WI-0071,COMP-DOCS,Regression,High,Automated,2025-09-15,2025-09-15
+TC-00132,"Verify Document upload (salary slips, bank stat",WI-0071,COMP-DOCS,Integration,Medium,Automated,2025-09-15,2025-09-15
+TC-00133,"Verify Document upload (salary slips, bank stat",WI-0071,COMP-DOCS,Boundary,Low,Manual,2025-09-15,2025-09-15
+TC-00134,Verify Document OCR extraction - configure UI f,WI-0073,COMP-DOCS,Boundary,High,Candidate for automation,2025-09-18,2025-09-18
+TC-00135,Verify Document OCR extraction - configure UI f,WI-0073,COMP-DOCS,Functional,Medium,Candidate for automation,2025-09-18,2025-09-18
+TC-00136,Verify Document OCR extraction - configure UI f,WI-0073,COMP-DOCS,Boundary,High,Automated,2025-09-18,2025-09-18
+TC-00137,Verify Document OCR extraction - configure UI f,WI-0073,COMP-DOCS,Functional,Low,Manual,2025-09-18,2025-09-18
+TC-00138,Verify Document OCR extraction - configure UI f,WI-0073,COMP-DOCS,Boundary,Medium,Manual,2025-09-18,2025-09-18
+TC-00139,Verify Document OCR extraction - implement API ,WI-0074,COMP-DOCS,Regression,Medium,Manual,2025-09-02,2025-09-02
+TC-00140,Verify Document OCR extraction - implement API ,WI-0074,COMP-DOCS,Boundary,Low,Manual,2025-09-02,2025-09-02
+TC-00141,Verify Document authenticity checks - handle ed,WI-0077,COMP-DOCS,Integration,Medium,Automated,2025-09-06,2025-09-06
+TC-00142,Verify Document authenticity checks - handle ed,WI-0077,COMP-DOCS,Functional,Medium,Candidate for automation,2025-09-06,2025-09-06
+TC-00143,Verify Document authenticity checks - handle ed,WI-0077,COMP-DOCS,Regression,Low,Candidate for automation,2025-09-06,2025-09-06
+TC-00144,Verify Document authenticity checks - handle ed,WI-0077,COMP-DOCS,Regression,Low,Automated,2025-09-06,2025-09-06
+TC-00145,Verify Document authenticity checks - handle ed,WI-0077,COMP-DOCS,Integration,Low,Automated,2025-09-06,2025-09-06
+TC-00146,Verify Document authenticity checks - handle ed,WI-0078,COMP-DOCS,Integration,Low,Automated,2025-09-06,2025-09-06
+TC-00147,Verify Document authenticity checks - handle ed,WI-0078,COMP-DOCS,Functional,High,Candidate for automation,2025-09-06,2025-09-06
+TC-00148,Verify Document authenticity checks - handle ed,WI-0078,COMP-DOCS,Regression,Medium,Manual,2025-09-06,2025-09-06
+TC-00149,Verify Document authenticity checks - implement,WI-0079,COMP-DOCS,Regression,Medium,Candidate for automation,2025-09-16,2025-09-16
+TC-00150,Verify Document authenticity checks - implement,WI-0079,COMP-DOCS,Boundary,High,Manual,2025-09-16,2025-09-16
+TC-00151,Verify Document authenticity checks - implement,WI-0079,COMP-DOCS,Integration,Low,Automated,2025-09-16,2025-09-16
+TC-00152,Verify Document authenticity checks - implement,WI-0079,COMP-DOCS,Boundary,Medium,Automated,2025-09-16,2025-09-16
+TC-00153,Verify Document authenticity checks - configure,WI-0080,COMP-DOCS,Functional,Low,Candidate for automation,2025-09-02,2025-09-02
+TC-00154,Verify Document authenticity checks - configure,WI-0080,COMP-DOCS,Boundary,Low,Candidate for automation,2025-09-02,2025-09-02
+TC-00155,Verify Document authenticity checks - configure,WI-0080,COMP-DOCS,Functional,Medium,Manual,2025-09-02,2025-09-02
+TC-00156,Verify Document authenticity checks - configure,WI-0080,COMP-DOCS,Regression,High,Candidate for automation,2025-09-02,2025-09-02
+TC-00157,Verify Document authenticity checks - configure,WI-0080,COMP-DOCS,Functional,Low,Automated,2025-09-02,2025-09-02
+TC-00158,Verify Document authenticity checks - configure,WI-0081,COMP-DOCS,Integration,Medium,Manual,2025-09-19,2025-09-19
+TC-00159,Verify Document authenticity checks - configure,WI-0081,COMP-DOCS,Functional,High,Automated,2025-09-19,2025-09-19
+TC-00160,Verify Document checklist by loan type - valida,WI-0083,COMP-DOCS,Integration,High,Automated,2025-09-20,2025-09-20
+TC-00161,Verify Document checklist by loan type - valida,WI-0083,COMP-DOCS,Integration,High,Manual,2025-09-20,2025-09-20
+TC-00162,Verify Document checklist by loan type - valida,WI-0083,COMP-DOCS,Functional,Medium,Manual,2025-09-20,2025-09-20
+TC-00163,Verify Document checklist by loan type - valida,WI-0085,COMP-DOCS,Functional,Medium,Manual,2025-09-02,2025-09-02
+TC-00164,Verify Document checklist by loan type - valida,WI-0085,COMP-DOCS,Regression,Low,Automated,2025-09-02,2025-09-02
+TC-00165,Verify Document checklist by loan type - valida,WI-0085,COMP-DOCS,Functional,Medium,Automated,2025-09-02,2025-09-02
+TC-00166,Verify Document checklist by loan type - valida,WI-0085,COMP-DOCS,Regression,High,Automated,2025-09-02,2025-09-02
+TC-00167,Verify Document checklist by loan type - valida,WI-0085,COMP-DOCS,Boundary,Low,Manual,2025-09-02,2025-09-02
+TC-00168,Verify Document re-upload workflow - configure ,WI-0087,COMP-DOCS,Regression,High,Manual,2025-09-05,2025-09-05
+TC-00169,Verify Document re-upload workflow - configure ,WI-0087,COMP-DOCS,Boundary,Low,Candidate for automation,2025-09-05,2025-09-05
+TC-00170,Verify Document re-upload workflow - configure ,WI-0087,COMP-DOCS,Boundary,Low,Manual,2025-09-05,2025-09-05
+TC-00171,Verify Document re-upload workflow - configure ,WI-0087,COMP-DOCS,Functional,Low,Automated,2025-09-05,2025-09-05
+TC-00172,Verify Document re-upload workflow - implement ,WI-0089,COMP-DOCS,Boundary,Low,Candidate for automation,2025-09-07,2025-09-07
+TC-00173,Verify Document re-upload workflow - implement ,WI-0089,COMP-DOCS,Integration,Low,Manual,2025-09-07,2025-09-07
+TC-00174,Verify Document re-upload workflow - validate e,WI-0091,COMP-DOCS,Boundary,Low,Manual,2025-09-07,2025-09-07
+TC-00175,Verify Document re-upload workflow - validate e,WI-0091,COMP-DOCS,Functional,Medium,Candidate for automation,2025-09-07,2025-09-07
+TC-00176,Verify Document re-upload workflow - validate e,WI-0091,COMP-DOCS,Regression,Low,Automated,2025-09-07,2025-09-07
+TC-00177,Verify Document re-upload workflow - validate e,WI-0091,COMP-DOCS,Integration,High,Candidate for automation,2025-09-07,2025-09-07
+TC-00178,Verify Document re-upload workflow - validate e,WI-0091,COMP-DOCS,Functional,Low,Automated,2025-09-07,2025-09-07
+TC-00179,Verify CIBIL bureau pull integration - handle e,WI-0092,COMP-BUREAU,Functional,High,Manual,2025-11-01,2025-11-01
+TC-00180,Verify CIBIL bureau pull integration - handle e,WI-0092,COMP-BUREAU,Boundary,High,Candidate for automation,2025-11-01,2025-11-01
+TC-00181,Verify CIBIL bureau pull integration - test err,WI-0093,COMP-BUREAU,Integration,High,Automated,2025-09-02,2025-09-02
+TC-00182,Verify CIBIL bureau pull integration - test err,WI-0093,COMP-BUREAU,Functional,Medium,Manual,2025-09-02,2025-09-02
+TC-00183,Verify CIBIL bureau pull integration - test err,WI-0093,COMP-BUREAU,Functional,High,Manual,2025-09-02,2025-09-02
+TC-00184,Verify CIBIL bureau pull integration - test err,WI-0093,COMP-BUREAU,Integration,Medium,Candidate for automation,2025-09-02,2025-09-02
+TC-00185,Verify CIBIL bureau pull integration - test edg,WI-0094,COMP-BUREAU,Regression,Medium,Manual,2025-10-16,2025-10-16
+TC-00186,Verify CIBIL bureau pull integration - test edg,WI-0094,COMP-BUREAU,Functional,Low,Manual,2025-10-16,2025-10-16
+TC-00187,Verify CIBIL bureau pull integration - test edg,WI-0094,COMP-BUREAU,Regression,High,Automated,2025-10-16,2025-10-16
+TC-00188,Verify CIBIL bureau pull integration - test edg,WI-0094,COMP-BUREAU,Functional,Medium,Manual,2025-10-16,2025-10-16
+TC-00189,Verify CIBIL bureau pull integration - configur,WI-0095,COMP-BUREAU,Regression,Low,Automated,2025-10-05,2025-10-05
+TC-00190,Verify CIBIL bureau pull integration - configur,WI-0095,COMP-BUREAU,Regression,High,Automated,2025-10-05,2025-10-05
+TC-00191,Verify Experian bureau pull integration - handl,WI-0097,COMP-BUREAU,Regression,High,Automated,2025-10-15,2025-10-15
+TC-00192,Verify Experian bureau pull integration - handl,WI-0097,COMP-BUREAU,Functional,Low,Automated,2025-10-15,2025-10-15
+TC-00193,Verify Experian bureau pull integration - confi,WI-0100,COMP-BUREAU,Regression,Medium,Candidate for automation,2025-09-15,2025-09-15
+TC-00194,Verify Experian bureau pull integration - confi,WI-0100,COMP-BUREAU,Regression,Low,Candidate for automation,2025-09-15,2025-09-15
+TC-00195,Verify Experian bureau pull integration - confi,WI-0100,COMP-BUREAU,Boundary,High,Automated,2025-09-15,2025-09-15
+TC-00196,Verify Experian bureau pull integration - confi,WI-0100,COMP-BUREAU,Functional,Medium,Manual,2025-09-15,2025-09-15
+TC-00197,Verify Bureau score caching & retry logic - con,WI-0102,COMP-BUREAU,Boundary,Low,Manual,2025-10-13,2025-10-13
+TC-00198,Verify Bureau score caching & retry logic - con,WI-0102,COMP-BUREAU,Boundary,Medium,Manual,2025-10-13,2025-10-13
+TC-00199,Verify Bureau score caching & retry logic - con,WI-0102,COMP-BUREAU,Functional,High,Automated,2025-10-13,2025-10-13
+TC-00200,Verify Bureau score caching & retry logic - han,WI-0103,COMP-BUREAU,Boundary,Medium,Automated,2025-09-03,2025-09-03
+TC-00201,Verify Bureau score caching & retry logic - han,WI-0103,COMP-BUREAU,Integration,High,Candidate for automation,2025-09-03,2025-09-03
+TC-00202,Verify Bureau score caching & retry logic - han,WI-0103,COMP-BUREAU,Boundary,High,Automated,2025-09-03,2025-09-03
+TC-00203,Verify Bureau score caching & retry logic - han,WI-0103,COMP-BUREAU,Functional,Medium,Manual,2025-09-03,2025-09-03
+TC-00204,Verify Bureau score caching & retry logic - han,WI-0103,COMP-BUREAU,Boundary,Low,Manual,2025-09-03,2025-09-03
+TC-00205,Verify Bureau score caching & retry logic - int,WI-0104,COMP-BUREAU,Integration,High,Automated,2025-11-17,2025-11-17
+TC-00206,Verify Bureau score caching & retry logic - int,WI-0104,COMP-BUREAU,Functional,Low,Manual,2025-11-17,2025-11-17
+TC-00207,Verify Bureau score caching & retry logic - int,WI-0104,COMP-BUREAU,Regression,Medium,Automated,2025-11-17,2025-11-17
+TC-00208,Verify Bureau score caching & retry logic - int,WI-0104,COMP-BUREAU,Integration,High,Automated,2025-11-17,2025-11-17
+TC-00209,Verify Bureau score caching & retry logic - int,WI-0104,COMP-BUREAU,Functional,High,Manual,2025-11-17,2025-11-17
+TC-00210,Verify Bureau score caching & retry logic - imp,WI-0105,COMP-BUREAU,Integration,Low,Automated,2025-11-19,2025-11-19
+TC-00211,Verify Bureau score caching & retry logic - imp,WI-0105,COMP-BUREAU,Boundary,Low,Automated,2025-11-19,2025-11-19
+TC-00212,Verify Bureau score caching & retry logic - imp,WI-0105,COMP-BUREAU,Integration,High,Candidate for automation,2025-11-19,2025-11-19
+TC-00213,Verify Bureau data reconciliation - validate ha,WI-0107,COMP-BUREAU,Integration,Low,Manual,2025-09-03,2025-09-03
+TC-00214,Verify Bureau data reconciliation - validate ha,WI-0107,COMP-BUREAU,Integration,High,Manual,2025-09-03,2025-09-03
+TC-00215,Verify Bureau data reconciliation - validate ha,WI-0107,COMP-BUREAU,Boundary,Low,Manual,2025-09-03,2025-09-03
+TC-00216,Verify Bureau data reconciliation - validate ha,WI-0108,COMP-BUREAU,Functional,Medium,Candidate for automation,2025-09-16,2025-09-16
+TC-00217,Verify Bureau data reconciliation - validate ha,WI-0108,COMP-BUREAU,Integration,High,Automated,2025-09-16,2025-09-16
+TC-00218,Verify Bureau data reconciliation - validate ha,WI-0108,COMP-BUREAU,Functional,High,Automated,2025-09-16,2025-09-16
+TC-00219,Verify Bureau data reconciliation - validate ha,WI-0108,COMP-BUREAU,Boundary,Low,Automated,2025-09-16,2025-09-16
+TC-00220,Verify Bureau data reconciliation - validate ha,WI-0108,COMP-BUREAU,Boundary,High,Manual,2025-09-16,2025-09-16
+TC-00221,Verify Bureau data reconciliation - test edge c,WI-0109,COMP-BUREAU,Integration,High,Automated,2025-10-13,2025-10-13
+TC-00222,Verify Bureau data reconciliation - test edge c,WI-0109,COMP-BUREAU,Regression,Low,Automated,2025-10-13,2025-10-13
+TC-00223,Verify Bureau data reconciliation - test edge c,WI-0109,COMP-BUREAU,Integration,Low,Candidate for automation,2025-10-13,2025-10-13
+TC-00224,Verify Bureau data reconciliation - test edge c,WI-0109,COMP-BUREAU,Integration,Medium,Manual,2025-10-13,2025-10-13
+TC-00225,Verify Credit scoring rules engine - validate h,WI-0112,COMP-UNDERWRITE,Integration,Low,Candidate for automation,2025-11-17,2025-11-17
+TC-00226,Verify Credit scoring rules engine - validate h,WI-0112,COMP-UNDERWRITE,Boundary,Low,Automated,2025-11-17,2025-11-17
+TC-00227,Verify Credit scoring rules engine - validate h,WI-0112,COMP-UNDERWRITE,Functional,Medium,Automated,2025-11-17,2025-11-17
+TC-00228,Verify Credit scoring rules engine - validate h,WI-0112,COMP-UNDERWRITE,Boundary,High,Automated,2025-11-17,2025-11-17
+TC-00229,Verify Credit scoring rules engine - integrate ,WI-0115,COMP-UNDERWRITE,Functional,Low,Automated,2025-09-17,2025-09-17
+TC-00230,Verify Credit scoring rules engine - integrate ,WI-0115,COMP-UNDERWRITE,Functional,Low,Automated,2025-09-17,2025-09-17
+TC-00231,Verify Credit scoring rules engine - integrate ,WI-0115,COMP-UNDERWRITE,Boundary,High,Automated,2025-09-17,2025-09-17
+TC-00232,Verify Credit scoring rules engine - integrate ,WI-0116,COMP-UNDERWRITE,Regression,Low,Automated,2025-11-01,2025-11-01
+TC-00233,Verify Credit scoring rules engine - integrate ,WI-0116,COMP-UNDERWRITE,Boundary,High,Manual,2025-11-01,2025-11-01
+TC-00234,Verify Credit scoring rules engine - integrate ,WI-0116,COMP-UNDERWRITE,Functional,Medium,Manual,2025-11-01,2025-11-01
+TC-00235,Verify Credit scoring rules engine - configure ,WI-0117,COMP-UNDERWRITE,Functional,High,Automated,2025-09-18,2025-09-18
+TC-00236,Verify Credit scoring rules engine - configure ,WI-0117,COMP-UNDERWRITE,Boundary,High,Manual,2025-09-18,2025-09-18
+TC-00237,Verify Credit scoring rules engine - configure ,WI-0117,COMP-UNDERWRITE,Functional,Medium,Automated,2025-09-18,2025-09-18
+TC-00238,Verify Credit scoring rules engine - configure ,WI-0117,COMP-UNDERWRITE,Regression,Medium,Automated,2025-09-18,2025-09-18
+TC-00239,Verify Underwriting decision matrix - integrate,WI-0118,COMP-UNDERWRITE,Functional,Medium,Manual,2025-09-30,2025-09-30
+TC-00240,Verify Underwriting decision matrix - integrate,WI-0118,COMP-UNDERWRITE,Boundary,Low,Manual,2025-09-30,2025-09-30
+TC-00241,Verify Underwriting decision matrix - integrate,WI-0118,COMP-UNDERWRITE,Functional,Medium,Automated,2025-09-30,2025-09-30
+TC-00242,Verify Underwriting decision matrix - integrate,WI-0118,COMP-UNDERWRITE,Integration,Low,Automated,2025-09-30,2025-09-30
+TC-00243,Verify Underwriting decision matrix - integrate,WI-0120,COMP-UNDERWRITE,Regression,High,Candidate for automation,2025-11-19,2025-11-19
+TC-00244,Verify Underwriting decision matrix - integrate,WI-0120,COMP-UNDERWRITE,Regression,High,Automated,2025-11-19,2025-11-19
+TC-00245,Verify Underwriting decision matrix - integrate,WI-0120,COMP-UNDERWRITE,Integration,Low,Automated,2025-11-19,2025-11-19
+TC-00246,Verify Underwriting decision matrix - integrate,WI-0120,COMP-UNDERWRITE,Functional,Low,Candidate for automation,2025-11-19,2025-11-19
+TC-00247,Verify Underwriting decision matrix - handle ed,WI-0121,COMP-UNDERWRITE,Integration,Medium,Automated,2025-10-18,2025-10-18
+TC-00248,Verify Underwriting decision matrix - handle ed,WI-0121,COMP-UNDERWRITE,Regression,High,Candidate for automation,2025-10-18,2025-10-18
+TC-00249,Verify Underwriting decision matrix - handle ed,WI-0121,COMP-UNDERWRITE,Regression,High,Candidate for automation,2025-10-18,2025-10-18
+TC-00250,Verify Underwriting decision matrix - handle ed,WI-0121,COMP-UNDERWRITE,Boundary,Low,Automated,2025-10-18,2025-10-18
+TC-00251,Verify Underwriting decision matrix - handle ed,WI-0121,COMP-UNDERWRITE,Boundary,High,Automated,2025-10-18,2025-10-18
+TC-00252,Verify Underwriting decision matrix - handle ed,WI-0122,COMP-UNDERWRITE,Regression,Low,Automated,2025-10-04,2025-10-04
+TC-00253,Verify Underwriting decision matrix - handle ed,WI-0122,COMP-UNDERWRITE,Functional,Medium,Manual,2025-10-04,2025-10-04
+TC-00254,Verify Underwriting decision matrix - handle ed,WI-0122,COMP-UNDERWRITE,Regression,Low,Automated,2025-10-04,2025-10-04
+TC-00255,Verify Underwriting decision matrix - handle ed,WI-0122,COMP-UNDERWRITE,Functional,Low,Manual,2025-10-04,2025-10-04
+TC-00256,Verify Underwriting decision matrix - handle ed,WI-0122,COMP-UNDERWRITE,Functional,Medium,Automated,2025-10-04,2025-10-04
+TC-00257,Verify Underwriting decision matrix - implement,WI-0123,COMP-UNDERWRITE,Regression,High,Manual,2025-10-18,2025-10-18
+TC-00258,Verify Underwriting decision matrix - implement,WI-0123,COMP-UNDERWRITE,Boundary,Medium,Manual,2025-10-18,2025-10-18
+TC-00259,Verify Underwriting decision matrix - implement,WI-0123,COMP-UNDERWRITE,Integration,Medium,Candidate for automation,2025-10-18,2025-10-18
+TC-00260,Verify Risk-based pricing engine - implement ha,WI-0125,COMP-UNDERWRITE,Regression,Medium,Candidate for automation,2025-11-01,2025-11-01
+TC-00261,Verify Risk-based pricing engine - implement ha,WI-0125,COMP-UNDERWRITE,Regression,Low,Manual,2025-11-01,2025-11-01
+TC-00262,Verify Risk-based pricing engine - test error h,WI-0126,COMP-UNDERWRITE,Integration,Medium,Automated,2025-09-15,2025-09-15
+TC-00263,Verify Risk-based pricing engine - test error h,WI-0126,COMP-UNDERWRITE,Boundary,Medium,Manual,2025-09-15,2025-09-15
+TC-00264,Verify Risk-based pricing engine - test error h,WI-0126,COMP-UNDERWRITE,Regression,Low,Automated,2025-09-15,2025-09-15
+TC-00265,Verify Risk-based pricing engine - test retry l,WI-0128,COMP-UNDERWRITE,Regression,Low,Manual,2025-10-27,2025-10-27
+TC-00266,Verify Risk-based pricing engine - test retry l,WI-0128,COMP-UNDERWRITE,Integration,Low,Automated,2025-10-27,2025-10-27
+TC-00267,Verify Risk-based pricing engine - test retry l,WI-0128,COMP-UNDERWRITE,Integration,High,Candidate for automation,2025-10-27,2025-10-27
+TC-00268,Verify Risk-based pricing engine - handle edge ,WI-0129,COMP-UNDERWRITE,Integration,Low,Automated,2025-11-23,2025-11-23
+TC-00269,Verify Risk-based pricing engine - handle edge ,WI-0129,COMP-UNDERWRITE,Integration,Medium,Candidate for automation,2025-11-23,2025-11-23
+TC-00270,Verify Manual underwriting override workflow - ,WI-0131,COMP-UNDERWRITE,Functional,Low,Automated,2025-10-14,2025-10-14
+TC-00271,Verify Manual underwriting override workflow - ,WI-0131,COMP-UNDERWRITE,Integration,Low,Manual,2025-10-14,2025-10-14
+TC-00272,Verify Manual underwriting override workflow - ,WI-0131,COMP-UNDERWRITE,Boundary,Low,Candidate for automation,2025-10-14,2025-10-14
+TC-00273,Verify Manual underwriting override workflow - ,WI-0131,COMP-UNDERWRITE,Boundary,High,Manual,2025-10-14,2025-10-14
+TC-00274,Verify Manual underwriting override workflow - ,WI-0131,COMP-UNDERWRITE,Boundary,High,Manual,2025-10-14,2025-10-14
+TC-00275,Verify Manual underwriting override workflow - ,WI-0134,COMP-UNDERWRITE,Regression,Low,Automated,2025-10-05,2025-10-05
+TC-00276,Verify Manual underwriting override workflow - ,WI-0134,COMP-UNDERWRITE,Functional,Medium,Candidate for automation,2025-10-05,2025-10-05
+TC-00277,Verify Manual underwriting override workflow - ,WI-0134,COMP-UNDERWRITE,Integration,High,Automated,2025-10-05,2025-10-05
+TC-00278,Verify Manual underwriting override workflow - ,WI-0134,COMP-UNDERWRITE,Functional,Medium,Automated,2025-10-05,2025-10-05
+TC-00279,Verify Fraud check integration - handle edge ca,WI-0136,COMP-UNDERWRITE,Functional,High,Candidate for automation,2025-09-06,2025-09-06
+TC-00280,Verify Fraud check integration - handle edge ca,WI-0136,COMP-UNDERWRITE,Regression,Medium,Candidate for automation,2025-09-06,2025-09-06
+TC-00281,Verify Fraud check integration - handle edge ca,WI-0136,COMP-UNDERWRITE,Boundary,Medium,Manual,2025-09-06,2025-09-06
+TC-00282,Verify Fraud check integration - implement UI f,WI-0138,COMP-UNDERWRITE,Regression,Low,Manual,2025-09-02,2025-09-02
+TC-00283,Verify Fraud check integration - implement UI f,WI-0138,COMP-UNDERWRITE,Boundary,Medium,Automated,2025-09-02,2025-09-02
+TC-00284,Verify Fraud check integration - implement UI f,WI-0138,COMP-UNDERWRITE,Regression,High,Automated,2025-09-02,2025-09-02
+TC-00285,Verify Fraud check integration - implement UI f,WI-0138,COMP-UNDERWRITE,Regression,High,Candidate for automation,2025-09-02,2025-09-02
+TC-00286,Verify Fraud check integration - integrate edge,WI-0140,COMP-UNDERWRITE,Boundary,Low,Automated,2025-10-15,2025-10-15
+TC-00287,Verify Fraud check integration - integrate edge,WI-0140,COMP-UNDERWRITE,Regression,Low,Automated,2025-10-15,2025-10-15
+TC-00288,Verify Fraud check integration - integrate edge,WI-0140,COMP-UNDERWRITE,Functional,Low,Automated,2025-10-15,2025-10-15
+TC-00289,Verify Fraud check integration - implement API ,WI-0141,COMP-UNDERWRITE,Regression,Medium,Candidate for automation,2025-10-01,2025-10-01
+TC-00290,Verify Fraud check integration - implement API ,WI-0141,COMP-UNDERWRITE,Regression,Low,Candidate for automation,2025-10-01,2025-10-01
+TC-00291,Verify Fraud check integration - implement API ,WI-0141,COMP-UNDERWRITE,Regression,Medium,Manual,2025-10-01,2025-10-01
+TC-00292,Verify Fraud check integration - implement API ,WI-0141,COMP-UNDERWRITE,Integration,Low,Manual,2025-10-01,2025-10-01
+TC-00293,Verify Fraud check integration - implement API ,WI-0141,COMP-UNDERWRITE,Boundary,High,Candidate for automation,2025-10-01,2025-10-01
+TC-00294,Verify Loan offer generation - test happy path,WI-0142,COMP-OFFER,Boundary,Low,Automated,2025-10-31,2025-10-31
+TC-00295,Verify Loan offer generation - test happy path,WI-0142,COMP-OFFER,Functional,Medium,Manual,2025-10-31,2025-10-31
+TC-00296,Verify Loan offer generation - validate UI flow,WI-0143,COMP-OFFER,Functional,High,Automated,2025-10-19,2025-10-19
+TC-00297,Verify Loan offer generation - validate UI flow,WI-0143,COMP-OFFER,Functional,Medium,Manual,2025-10-19,2025-10-19
+TC-00298,Verify Loan offer generation - validate UI flow,WI-0143,COMP-OFFER,Integration,Medium,Automated,2025-10-19,2025-10-19
+TC-00299,Verify Loan offer generation - validate UI flow,WI-0143,COMP-OFFER,Integration,Medium,Automated,2025-10-19,2025-10-19
+TC-00300,Verify Loan offer generation - validate UI flow,WI-0143,COMP-OFFER,Boundary,Low,Candidate for automation,2025-10-19,2025-10-19
+TC-00301,Verify Loan offer generation - validate retry l,WI-0144,COMP-OFFER,Integration,Low,Manual,2025-10-14,2025-10-14
+TC-00302,Verify Loan offer generation - validate retry l,WI-0144,COMP-OFFER,Boundary,High,Automated,2025-10-14,2025-10-14
+TC-00303,Verify Loan offer generation - validate retry l,WI-0144,COMP-OFFER,Functional,High,Automated,2025-10-14,2025-10-14
+TC-00304,Verify Loan offer generation - validate retry l,WI-0144,COMP-OFFER,Functional,High,Automated,2025-10-14,2025-10-14
+TC-00305,Verify Loan offer generation - validate retry l,WI-0144,COMP-OFFER,Functional,High,Candidate for automation,2025-10-14,2025-10-14
+TC-00306,Verify Loan offer generation - handle edge case,WI-0145,COMP-OFFER,Boundary,High,Manual,2025-12-08,2025-12-08
+TC-00307,Verify Loan offer generation - handle edge case,WI-0145,COMP-OFFER,Boundary,Low,Automated,2025-12-08,2025-12-08
+TC-00308,Verify Loan offer generation - handle edge case,WI-0145,COMP-OFFER,Functional,Medium,Automated,2025-12-08,2025-12-08
+TC-00309,Verify Offer negotiation/counter-offer - config,WI-0151,COMP-OFFER,Functional,Medium,Automated,2025-10-18,2025-10-18
+TC-00310,Verify Offer negotiation/counter-offer - config,WI-0151,COMP-OFFER,Functional,Low,Automated,2025-10-18,2025-10-18
+TC-00311,Verify Offer negotiation/counter-offer - config,WI-0151,COMP-OFFER,Integration,Medium,Automated,2025-10-18,2025-10-18
+TC-00312,Verify E-sign integration (DocuSign) - handle e,WI-0155,COMP-OFFER,Functional,Medium,Manual,2025-09-20,2025-09-20
+TC-00313,Verify E-sign integration (DocuSign) - handle e,WI-0155,COMP-OFFER,Boundary,Medium,Automated,2025-09-20,2025-09-20
+TC-00314,Verify E-sign integration (DocuSign) - handle e,WI-0155,COMP-OFFER,Functional,Low,Automated,2025-09-20,2025-09-20
+TC-00315,Verify E-sign integration (DocuSign) - handle e,WI-0155,COMP-OFFER,Boundary,Low,Manual,2025-09-20,2025-09-20
+TC-00316,Verify E-sign integration (DocuSign) - implemen,WI-0156,COMP-OFFER,Regression,Low,Automated,2025-10-28,2025-10-28
+TC-00317,Verify E-sign integration (DocuSign) - implemen,WI-0156,COMP-OFFER,Boundary,Low,Manual,2025-10-28,2025-10-28
+TC-00318,Verify E-sign integration (DocuSign) - implemen,WI-0156,COMP-OFFER,Functional,High,Automated,2025-10-28,2025-10-28
+TC-00319,Verify Offer expiry handling - test error handl,WI-0157,COMP-OFFER,Boundary,Low,Candidate for automation,2025-10-02,2025-10-02
+TC-00320,Verify Offer expiry handling - test error handl,WI-0157,COMP-OFFER,Boundary,High,Candidate for automation,2025-10-02,2025-10-02
+TC-00321,Verify Offer expiry handling - test error handl,WI-0157,COMP-OFFER,Boundary,Medium,Manual,2025-10-02,2025-10-02
+TC-00322,Verify Offer expiry handling - test error handl,WI-0157,COMP-OFFER,Regression,Medium,Manual,2025-10-02,2025-10-02
+TC-00323,Verify Core banking disbursement API - integrat,WI-0163,COMP-DISBURSE,Functional,Low,Automated,2025-09-29,2025-09-29
+TC-00324,Verify Core banking disbursement API - integrat,WI-0163,COMP-DISBURSE,Integration,Low,Automated,2025-09-29,2025-09-29
+TC-00325,Verify Core banking disbursement API - test ret,WI-0164,COMP-DISBURSE,Regression,Medium,Manual,2025-11-02,2025-11-02
+TC-00326,Verify Core banking disbursement API - test ret,WI-0164,COMP-DISBURSE,Functional,Medium,Automated,2025-11-02,2025-11-02
+TC-00327,Verify Core banking disbursement API - test ret,WI-0164,COMP-DISBURSE,Functional,High,Automated,2025-11-02,2025-11-02
+TC-00328,Verify Core banking disbursement API - test ret,WI-0164,COMP-DISBURSE,Boundary,High,Automated,2025-11-02,2025-11-02
+TC-00329,Verify Core banking disbursement API - test ret,WI-0164,COMP-DISBURSE,Regression,Medium,Candidate for automation,2025-11-02,2025-11-02
+TC-00330,Verify Core banking disbursement API - implemen,WI-0165,COMP-DISBURSE,Functional,Low,Manual,2025-09-04,2025-09-04
+TC-00331,Verify Core banking disbursement API - implemen,WI-0165,COMP-DISBURSE,Regression,High,Candidate for automation,2025-09-04,2025-09-04
+TC-00332,Verify Core banking disbursement API - implemen,WI-0165,COMP-DISBURSE,Regression,Low,Automated,2025-09-04,2025-09-04
+TC-00333,Verify Core banking disbursement API - implemen,WI-0165,COMP-DISBURSE,Regression,Medium,Automated,2025-09-04,2025-09-04
+TC-00334,Verify Core banking disbursement API - implemen,WI-0165,COMP-DISBURSE,Regression,Low,Automated,2025-09-04,2025-09-04
+TC-00335,Verify Disbursement approval workflow - handle ,WI-0166,COMP-DISBURSE,Functional,High,Manual,2025-11-19,2025-11-19
+TC-00336,Verify Disbursement approval workflow - handle ,WI-0166,COMP-DISBURSE,Integration,High,Automated,2025-11-19,2025-11-19
+TC-00337,Verify Disbursement approval workflow - handle ,WI-0166,COMP-DISBURSE,Integration,High,Automated,2025-11-19,2025-11-19
+TC-00338,Verify Disbursement approval workflow - handle ,WI-0167,COMP-DISBURSE,Integration,Low,Automated,2025-12-13,2025-12-13
+TC-00339,Verify Disbursement approval workflow - handle ,WI-0167,COMP-DISBURSE,Functional,Low,Automated,2025-12-13,2025-12-13
+TC-00340,Verify Disbursement approval workflow - handle ,WI-0167,COMP-DISBURSE,Regression,Low,Automated,2025-12-13,2025-12-13
+TC-00341,Verify Disbursement approval workflow - handle ,WI-0167,COMP-DISBURSE,Regression,Medium,Manual,2025-12-13,2025-12-13
+TC-00342,Verify Disbursement approval workflow - test re,WI-0168,COMP-DISBURSE,Regression,Medium,Manual,2025-10-31,2025-10-31
+TC-00343,Verify Disbursement approval workflow - test re,WI-0168,COMP-DISBURSE,Boundary,Low,Manual,2025-10-31,2025-10-31
+TC-00344,Verify Disbursement approval workflow - test re,WI-0168,COMP-DISBURSE,Functional,Medium,Automated,2025-10-31,2025-10-31
+TC-00345,Verify Disbursement approval workflow - test re,WI-0168,COMP-DISBURSE,Boundary,Low,Automated,2025-10-31,2025-10-31
+TC-00346,Verify Disbursement approval workflow - test re,WI-0168,COMP-DISBURSE,Regression,High,Automated,2025-10-31,2025-10-31
+TC-00347,Verify Disbursement approval workflow - validat,WI-0169,COMP-DISBURSE,Functional,High,Automated,2025-10-16,2025-10-16
+TC-00348,Verify Disbursement approval workflow - validat,WI-0169,COMP-DISBURSE,Regression,High,Manual,2025-10-16,2025-10-16
+TC-00349,Verify Disbursement approval workflow - validat,WI-0169,COMP-DISBURSE,Integration,Low,Automated,2025-10-16,2025-10-16
+TC-00350,Verify Disbursement approval workflow - validat,WI-0169,COMP-DISBURSE,Boundary,High,Automated,2025-10-16,2025-10-16
+TC-00351,Verify NACH/e-mandate setup - implement retry l,WI-0172,COMP-DISBURSE,Functional,High,Automated,2025-10-19,2025-10-19
+TC-00352,Verify NACH/e-mandate setup - implement retry l,WI-0172,COMP-DISBURSE,Regression,Medium,Automated,2025-10-19,2025-10-19
+TC-00353,Verify Disbursement failure handling & retries ,WI-0174,COMP-DISBURSE,Boundary,High,Candidate for automation,2025-12-11,2025-12-11
+TC-00354,Verify Disbursement failure handling & retries ,WI-0174,COMP-DISBURSE,Functional,Low,Manual,2025-12-11,2025-12-11
+TC-00355,Verify Disbursement failure handling & retries ,WI-0175,COMP-DISBURSE,Boundary,Low,Manual,2025-09-15,2025-09-15
+TC-00356,Verify Disbursement failure handling & retries ,WI-0175,COMP-DISBURSE,Boundary,Low,Automated,2025-09-15,2025-09-15
+TC-00357,Verify Disbursement failure handling & retries ,WI-0175,COMP-DISBURSE,Regression,Medium,Automated,2025-09-15,2025-09-15
+TC-00358,Verify Disbursement failure handling & retries ,WI-0176,COMP-DISBURSE,Boundary,High,Automated,2025-11-02,2025-11-02
+TC-00359,Verify Disbursement failure handling & retries ,WI-0176,COMP-DISBURSE,Regression,High,Automated,2025-11-02,2025-11-02
+TC-00360,Verify Disbursement failure handling & retries ,WI-0177,COMP-DISBURSE,Integration,Low,Manual,2025-10-04,2025-10-04
+TC-00361,Verify Disbursement failure handling & retries ,WI-0177,COMP-DISBURSE,Boundary,Medium,Candidate for automation,2025-10-04,2025-10-04
+TC-00362,Verify Delinquency bucket classification - impl,WI-0178,COMP-COLLECTIONS,Boundary,Low,Candidate for automation,2025-10-31,2025-10-31
+TC-00363,Verify Delinquency bucket classification - impl,WI-0178,COMP-COLLECTIONS,Functional,High,Manual,2025-10-31,2025-10-31
+TC-00364,Verify Delinquency bucket classification - impl,WI-0178,COMP-COLLECTIONS,Regression,High,Automated,2025-10-31,2025-10-31
+TC-00365,Verify Delinquency bucket classification - impl,WI-0178,COMP-COLLECTIONS,Functional,High,Candidate for automation,2025-10-31,2025-10-31
+TC-00366,Verify Delinquency bucket classification - impl,WI-0178,COMP-COLLECTIONS,Integration,Medium,Automated,2025-10-31,2025-10-31
+TC-00367,Verify Collections agent workqueue - integrate ,WI-0183,COMP-COLLECTIONS,Regression,Low,Automated,2025-12-13,2025-12-13
+TC-00368,Verify Collections agent workqueue - integrate ,WI-0183,COMP-COLLECTIONS,Functional,High,Automated,2025-12-13,2025-12-13
+TC-00369,Verify Collections agent workqueue - integrate ,WI-0183,COMP-COLLECTIONS,Functional,Low,Candidate for automation,2025-12-13,2025-12-13
+TC-00370,Verify Repayment reminder engine - implement UI,WI-0186,COMP-COLLECTIONS,Boundary,Low,Automated,2026-02-15,2026-02-15
+TC-00371,Verify Repayment reminder engine - implement UI,WI-0186,COMP-COLLECTIONS,Regression,Low,Automated,2026-02-15,2026-02-15
+TC-00372,Verify Repayment reminder engine - implement UI,WI-0186,COMP-COLLECTIONS,Regression,High,Automated,2026-02-15,2026-02-15
+TC-00373,Verify Repayment reminder engine - implement UI,WI-0186,COMP-COLLECTIONS,Boundary,Low,Candidate for automation,2026-02-15,2026-02-15
+TC-00374,Verify Repayment reminder engine - implement UI,WI-0186,COMP-COLLECTIONS,Regression,Medium,Candidate for automation,2026-02-15,2026-02-15
+TC-00375,Verify Settlement & restructuring workflow - va,WI-0187,COMP-COLLECTIONS,Functional,High,Manual,2025-11-22,2025-11-22
+TC-00376,Verify Settlement & restructuring workflow - va,WI-0187,COMP-COLLECTIONS,Boundary,Medium,Automated,2025-11-22,2025-11-22
+TC-00377,Verify Settlement & restructuring workflow - in,WI-0188,COMP-COLLECTIONS,Boundary,Medium,Automated,2025-11-19,2025-11-19
+TC-00378,Verify Settlement & restructuring workflow - in,WI-0188,COMP-COLLECTIONS,Boundary,Medium,Automated,2025-11-19,2025-11-19
+TC-00379,Verify Settlement & restructuring workflow - va,WI-0189,COMP-COLLECTIONS,Integration,Low,Automated,2025-11-01,2025-11-01
+TC-00380,Verify Settlement & restructuring workflow - va,WI-0189,COMP-COLLECTIONS,Integration,High,Automated,2025-11-01,2025-11-01
+TC-00381,Verify Settlement & restructuring workflow - va,WI-0189,COMP-COLLECTIONS,Functional,High,Automated,2025-11-01,2025-11-01
+TC-00382,Verify Settlement & restructuring workflow - va,WI-0189,COMP-COLLECTIONS,Integration,Medium,Candidate for automation,2025-11-01,2025-11-01
+TC-00383,Verify Settlement & restructuring workflow - va,WI-0189,COMP-COLLECTIONS,Boundary,High,Manual,2025-11-01,2025-11-01
+TC-00384,Verify RBI regulatory report generation - handl,WI-0190,COMP-COMPLIANCE,Boundary,Low,Automated,2026-01-02,2026-01-02
+TC-00385,Verify RBI regulatory report generation - handl,WI-0190,COMP-COMPLIANCE,Boundary,Medium,Automated,2026-01-02,2026-01-02
+TC-00386,Verify RBI regulatory report generation - handl,WI-0190,COMP-COMPLIANCE,Integration,High,Candidate for automation,2026-01-02,2026-01-02
+TC-00387,Verify RBI regulatory report generation - handl,WI-0190,COMP-COMPLIANCE,Integration,High,Automated,2026-01-02,2026-01-02
+TC-00388,Verify RBI regulatory report generation - handl,WI-0190,COMP-COMPLIANCE,Boundary,Medium,Automated,2026-01-02,2026-01-02
+TC-00389,Verify RBI regulatory report generation - imple,WI-0191,COMP-COMPLIANCE,Regression,Low,Automated,2025-11-20,2025-11-20
+TC-00390,Verify RBI regulatory report generation - imple,WI-0191,COMP-COMPLIANCE,Boundary,High,Automated,2025-11-20,2025-11-20
+TC-00391,Verify RBI regulatory report generation - imple,WI-0191,COMP-COMPLIANCE,Boundary,Medium,Automated,2025-11-20,2025-11-20
+TC-00392,Verify RBI regulatory report generation - imple,WI-0191,COMP-COMPLIANCE,Regression,Medium,Candidate for automation,2025-11-20,2025-11-20
+TC-00393,Verify RBI regulatory report generation - confi,WI-0192,COMP-COMPLIANCE,Regression,Low,Automated,2025-12-11,2025-12-11
+TC-00394,Verify RBI regulatory report generation - confi,WI-0192,COMP-COMPLIANCE,Boundary,Medium,Candidate for automation,2025-12-11,2025-12-11
+TC-00395,Verify RBI regulatory report generation - confi,WI-0192,COMP-COMPLIANCE,Integration,High,Automated,2025-12-11,2025-12-11
+TC-00396,Verify RBI regulatory report generation - confi,WI-0192,COMP-COMPLIANCE,Functional,High,Automated,2025-12-11,2025-12-11
+TC-00397,Verify RBI regulatory report generation - imple,WI-0193,COMP-COMPLIANCE,Integration,High,Automated,2025-11-01,2025-11-01
+TC-00398,Verify RBI regulatory report generation - imple,WI-0193,COMP-COMPLIANCE,Boundary,High,Automated,2025-11-01,2025-11-01
+TC-00399,Verify AML/sanctions screening - handle edge ca,WI-0197,COMP-COMPLIANCE,Functional,Low,Automated,2025-11-18,2025-11-18
+TC-00400,Verify AML/sanctions screening - handle edge ca,WI-0197,COMP-COMPLIANCE,Regression,Medium,Automated,2025-11-18,2025-11-18
+TC-00401,Verify AML/sanctions screening - handle edge ca,WI-0197,COMP-COMPLIANCE,Boundary,High,Candidate for automation,2025-11-18,2025-11-18
+TC-00402,Verify AML/sanctions screening - handle edge ca,WI-0197,COMP-COMPLIANCE,Functional,Low,Manual,2025-11-18,2025-11-18
+TC-00403,Verify Suspicious transaction reporting - confi,WI-0198,COMP-COMPLIANCE,Integration,High,Manual,2025-11-22,2025-11-22
+TC-00404,Verify Suspicious transaction reporting - confi,WI-0198,COMP-COMPLIANCE,Integration,Medium,Automated,2025-11-22,2025-11-22
+TC-00405,Verify Suspicious transaction reporting - confi,WI-0198,COMP-COMPLIANCE,Regression,High,Automated,2025-11-22,2025-11-22
+TC-00406,Verify Suspicious transaction reporting - confi,WI-0198,COMP-COMPLIANCE,Functional,Low,Manual,2025-11-22,2025-11-22
+TC-00407,Verify Suspicious transaction reporting - confi,WI-0198,COMP-COMPLIANCE,Regression,Low,Automated,2025-11-22,2025-11-22
+TC-00408,Verify Suspicious transaction reporting - valid,WI-0199,COMP-COMPLIANCE,Integration,Medium,Manual,2025-11-22,2025-11-22
+TC-00409,Verify Suspicious transaction reporting - valid,WI-0199,COMP-COMPLIANCE,Boundary,Medium,Automated,2025-11-22,2025-11-22
+TC-00410,Verify Suspicious transaction reporting - valid,WI-0199,COMP-COMPLIANCE,Regression,High,Automated,2025-11-22,2025-11-22
+TC-00411,Verify Suspicious transaction reporting - valid,WI-0199,COMP-COMPLIANCE,Boundary,Medium,Automated,2025-11-22,2025-11-22
+TC-00412,Verify Suspicious transaction reporting - confi,WI-0201,COMP-COMPLIANCE,Integration,High,Automated,2025-10-31,2025-10-31
+TC-00413,Verify Suspicious transaction reporting - confi,WI-0201,COMP-COMPLIANCE,Integration,High,Automated,2025-10-31,2025-10-31
+TC-00414,Verify Suspicious transaction reporting - confi,WI-0201,COMP-COMPLIANCE,Functional,Medium,Candidate for automation,2025-10-31,2025-10-31
+TC-00415,Verify Suspicious transaction reporting - confi,WI-0201,COMP-COMPLIANCE,Boundary,Medium,Automated,2025-10-31,2025-10-31
+TC-00416,Verify Audit trail & data retention - integrate,WI-0202,COMP-COMPLIANCE,Boundary,Medium,Candidate for automation,2025-11-21,2025-11-21
+TC-00417,Verify Audit trail & data retention - integrate,WI-0202,COMP-COMPLIANCE,Boundary,Medium,Candidate for automation,2025-11-21,2025-11-21
+TC-00418,Verify Audit trail & data retention - integrate,WI-0202,COMP-COMPLIANCE,Integration,High,Automated,2025-11-21,2025-11-21
+TC-00419,Verify Audit trail & data retention - integrate,WI-0202,COMP-COMPLIANCE,Integration,Medium,Automated,2025-11-21,2025-11-21
+TC-00420,Verify Audit trail & data retention - integrate,WI-0203,COMP-COMPLIANCE,Regression,High,Candidate for automation,2025-12-11,2025-12-11
+TC-00421,Verify Audit trail & data retention - integrate,WI-0203,COMP-COMPLIANCE,Functional,Medium,Candidate for automation,2025-12-11,2025-12-11
+TC-00422,Verify Audit trail & data retention - integrate,WI-0203,COMP-COMPLIANCE,Regression,Medium,Automated,2025-12-11,2025-12-11
+TC-00423,Verify Audit trail & data retention - validate ,WI-0204,COMP-COMPLIANCE,Boundary,High,Candidate for automation,2025-12-12,2025-12-12
+TC-00424,Verify Audit trail & data retention - validate ,WI-0204,COMP-COMPLIANCE,Regression,High,Candidate for automation,2025-12-12,2025-12-12
+TC-00425,Verify Audit trail & data retention - validate ,WI-0204,COMP-COMPLIANCE,Functional,Low,Candidate for automation,2025-12-12,2025-12-12
+TC-00426,Verify Audit trail & data retention - validate ,WI-0204,COMP-COMPLIANCE,Regression,Medium,Automated,2025-12-12,2025-12-12
+TC-00427,Verify Audit trail & data retention - validate ,WI-0204,COMP-COMPLIANCE,Boundary,Low,Candidate for automation,2025-12-12,2025-12-12
+TC-00428,Verify Audit trail & data retention - implement,WI-0205,COMP-COMPLIANCE,Boundary,High,Automated,2026-01-02,2026-01-02
+TC-00429,Verify Audit trail & data retention - implement,WI-0205,COMP-COMPLIANCE,Functional,Low,Automated,2026-01-02,2026-01-02
+TC-00430,Verify Audit trail & data retention - implement,WI-0205,COMP-COMPLIANCE,Integration,High,Candidate for automation,2026-01-02,2026-01-02
+TC-00431,Verify Audit trail & data retention - implement,WI-0205,COMP-COMPLIANCE,Regression,High,Automated,2026-01-02,2026-01-02
+TC-00432,Verify SMS/email notification service - configu,WI-0206,COMP-NOTIFY,Functional,High,Candidate for automation,2026-01-22,2026-01-22
+TC-00433,Verify SMS/email notification service - configu,WI-0206,COMP-NOTIFY,Functional,High,Candidate for automation,2026-01-22,2026-01-22
+TC-00434,Verify SMS/email notification service - configu,WI-0206,COMP-NOTIFY,Regression,Medium,Automated,2026-01-22,2026-01-22
+TC-00435,Verify SMS/email notification service - configu,WI-0206,COMP-NOTIFY,Boundary,Medium,Automated,2026-01-22,2026-01-22
+TC-00436,Verify SMS/email notification service - configu,WI-0206,COMP-NOTIFY,Functional,Low,Automated,2026-01-22,2026-01-22
+TC-00437,Verify SMS/email notification service - test er,WI-0207,COMP-NOTIFY,Boundary,Low,Automated,2025-11-17,2025-11-17
+TC-00438,Verify SMS/email notification service - test er,WI-0207,COMP-NOTIFY,Regression,Medium,Automated,2025-11-17,2025-11-17
+TC-00439,Verify SMS/email notification service - test er,WI-0207,COMP-NOTIFY,Regression,High,Automated,2025-11-17,2025-11-17
+TC-00440,Verify SMS/email notification service - test ha,WI-0209,COMP-NOTIFY,Integration,Low,Automated,2026-03-06,2026-03-06
+TC-00441,Verify SMS/email notification service - test ha,WI-0209,COMP-NOTIFY,Boundary,Medium,Manual,2026-03-06,2026-03-06
+TC-00442,Verify SMS/email notification service - test ha,WI-0209,COMP-NOTIFY,Functional,Low,Automated,2026-03-06,2026-03-06
+TC-00443,Verify SMS/email notification service - test ha,WI-0209,COMP-NOTIFY,Regression,High,Automated,2026-03-06,2026-03-06
+TC-00444,Verify SMS/email notification service - test ha,WI-0209,COMP-NOTIFY,Boundary,Medium,Automated,2026-03-06,2026-03-06
+TC-00445,Verify In-app notification center - test edge c,WI-0210,COMP-NOTIFY,Functional,Low,Automated,2025-12-08,2025-12-08
+TC-00446,Verify In-app notification center - test edge c,WI-0210,COMP-NOTIFY,Boundary,Low,Automated,2025-12-08,2025-12-08
+TC-00447,Verify In-app notification center - test edge c,WI-0210,COMP-NOTIFY,Boundary,Medium,Candidate for automation,2025-12-08,2025-12-08
+TC-00448,Verify In-app notification center - test retry ,WI-0212,COMP-NOTIFY,Boundary,Medium,Manual,2025-11-01,2025-11-01
+TC-00449,Verify In-app notification center - test retry ,WI-0212,COMP-NOTIFY,Integration,Medium,Manual,2025-11-01,2025-11-01
+TC-00450,Verify In-app notification center - test retry ,WI-0212,COMP-NOTIFY,Functional,Low,Automated,2025-11-01,2025-11-01
+TC-00451,Verify In-app notification center - test retry ,WI-0212,COMP-NOTIFY,Boundary,Medium,Automated,2025-11-01,2025-11-01
+TC-00452,Verify In-app notification center - validate ha,WI-0213,COMP-NOTIFY,Integration,Low,Automated,2025-11-18,2025-11-18
+TC-00453,Verify In-app notification center - validate ha,WI-0213,COMP-NOTIFY,Functional,Low,Automated,2025-11-18,2025-11-18
+TC-00454,Verify In-app notification center - validate ha,WI-0213,COMP-NOTIFY,Regression,Low,Automated,2025-11-18,2025-11-18
+TC-00455,Verify In-app notification center - validate ha,WI-0213,COMP-NOTIFY,Regression,High,Automated,2025-11-18,2025-11-18
+TC-00456,Verify In-app notification center - validate ha,WI-0213,COMP-NOTIFY,Regression,Medium,Automated,2025-11-18,2025-11-18
+TC-00457,Verify Customer statement generation - integrat,WI-0214,COMP-NOTIFY,Integration,Low,Candidate for automation,2026-01-24,2026-01-24
+TC-00458,Verify Customer statement generation - integrat,WI-0214,COMP-NOTIFY,Regression,Low,Automated,2026-01-24,2026-01-24
+TC-00459,Verify Customer statement generation - integrat,WI-0214,COMP-NOTIFY,Functional,Medium,Automated,2026-01-24,2026-01-24
+TC-00460,Verify Customer statement generation - integrat,WI-0214,COMP-NOTIFY,Integration,Medium,Automated,2026-01-24,2026-01-24
+TC-00461,Verify Customer statement generation - integrat,WI-0214,COMP-NOTIFY,Boundary,Medium,Automated,2026-01-24,2026-01-24
+TC-00462,Verify Customer statement generation - implemen,WI-0215,COMP-NOTIFY,Functional,Medium,Automated,2025-11-01,2025-11-01
+TC-00463,Verify Customer statement generation - implemen,WI-0215,COMP-NOTIFY,Functional,Low,Automated,2025-11-01,2025-11-01
+TC-00464,Verify Customer statement generation - implemen,WI-0215,COMP-NOTIFY,Functional,High,Automated,2025-11-01,2025-11-01
+TC-00465,Verify Customer statement generation - validate,WI-0216,COMP-NOTIFY,Regression,High,Automated,2025-11-18,2025-11-18
+TC-00466,Verify Customer statement generation - validate,WI-0216,COMP-NOTIFY,Integration,Medium,Automated,2025-11-18,2025-11-18
+TC-00467,Verify Consent & preference management - integr,WI-0218,COMP-NOTIFY,Integration,Medium,Automated,2026-01-02,2026-01-02
+TC-00468,Verify Consent & preference management - integr,WI-0218,COMP-NOTIFY,Regression,Medium,Automated,2026-01-02,2026-01-02
+TC-00469,Verify Consent & preference management - config,WI-0219,COMP-NOTIFY,Regression,Low,Automated,2026-01-24,2026-01-24
+TC-00470,Verify Consent & preference management - config,WI-0219,COMP-NOTIFY,Functional,Low,Automated,2026-01-24,2026-01-24
+TC-00471,Verify Consent & preference management - config,WI-0219,COMP-NOTIFY,Boundary,High,Manual,2026-01-24,2026-01-24
+TC-00472,Verify Consent & preference management - config,WI-0219,COMP-NOTIFY,Functional,Low,Automated,2026-01-24,2026-01-24
+TC-00473,Verify Consent & preference management - config,WI-0219,COMP-NOTIFY,Functional,Medium,Manual,2026-01-24,2026-01-24
+TC-00474,Verify Consent & preference management - test h,WI-0220,COMP-NOTIFY,Regression,High,Automated,2026-01-03,2026-01-03
+TC-00475,Verify Consent & preference management - test h,WI-0220,COMP-NOTIFY,Functional,High,Automated,2026-01-03,2026-01-03
+TC-00476,Verify Load & performance testing - implement e,WI-0222,COMP-PLATFORM,Regression,Low,Automated,2025-12-29,2025-12-29
+TC-00477,Verify Load & performance testing - implement e,WI-0222,COMP-PLATFORM,Boundary,High,Candidate for automation,2025-12-29,2025-12-29
+TC-00478,Verify Load & performance testing - implement e,WI-0222,COMP-PLATFORM,Functional,Low,Automated,2025-12-29,2025-12-29
+TC-00479,Verify Load & performance testing - implement e,WI-0222,COMP-PLATFORM,Functional,High,Manual,2025-12-29,2025-12-29
+TC-00480,Verify Load & performance testing - implement e,WI-0222,COMP-PLATFORM,Regression,High,Candidate for automation,2025-12-29,2025-12-29
+TC-00481,Verify Load & performance testing - integrate U,WI-0223,COMP-PLATFORM,Integration,Low,Automated,2026-01-24,2026-01-24
+TC-00482,Verify Load & performance testing - integrate U,WI-0223,COMP-PLATFORM,Boundary,Medium,Manual,2026-01-24,2026-01-24
+TC-00483,Verify Load & performance testing - integrate U,WI-0223,COMP-PLATFORM,Integration,Medium,Automated,2026-01-24,2026-01-24
+TC-00484,Verify Load & performance testing - integrate U,WI-0223,COMP-PLATFORM,Functional,Medium,Automated,2026-01-24,2026-01-24
+TC-00485,Verify Load & performance testing - integrate U,WI-0223,COMP-PLATFORM,Integration,High,Automated,2026-01-24,2026-01-24
+TC-00486,Verify Load & performance testing - handle edge,WI-0224,COMP-PLATFORM,Functional,Low,Automated,2026-01-04,2026-01-04
+TC-00487,Verify Load & performance testing - handle edge,WI-0224,COMP-PLATFORM,Functional,High,Automated,2026-01-04,2026-01-04
+TC-00488,Verify Load & performance testing - handle edge,WI-0224,COMP-PLATFORM,Functional,Medium,Automated,2026-01-04,2026-01-04
+TC-00489,Verify Load & performance testing - handle edge,WI-0224,COMP-PLATFORM,Integration,High,Automated,2026-01-04,2026-01-04
+TC-00490,Verify Penetration testing remediation - config,WI-0226,COMP-PLATFORM,Boundary,Medium,Candidate for automation,2025-10-31,2025-10-31
+TC-00491,Verify Penetration testing remediation - config,WI-0226,COMP-PLATFORM,Integration,High,Candidate for automation,2025-10-31,2025-10-31
+TC-00492,Verify Penetration testing remediation - valida,WI-0227,COMP-PLATFORM,Regression,High,Automated,2025-11-22,2025-11-22
+TC-00493,Verify Penetration testing remediation - valida,WI-0227,COMP-PLATFORM,Boundary,Low,Automated,2025-11-22,2025-11-22
+TC-00494,Verify Penetration testing remediation - valida,WI-0227,COMP-PLATFORM,Integration,Low,Manual,2025-11-22,2025-11-22
+TC-00495,Verify Penetration testing remediation - valida,WI-0227,COMP-PLATFORM,Functional,High,Automated,2025-11-22,2025-11-22
+TC-00496,Verify Disaster recovery setup - integrate retr,WI-0228,COMP-PLATFORM,Regression,Low,Manual,2026-01-03,2026-01-03
+TC-00497,Verify Disaster recovery setup - integrate retr,WI-0228,COMP-PLATFORM,Regression,High,Automated,2026-01-03,2026-01-03
+TC-00498,Verify Disaster recovery setup - integrate retr,WI-0228,COMP-PLATFORM,Regression,High,Manual,2026-01-03,2026-01-03
+TC-00499,Verify Disaster recovery setup - integrate retr,WI-0228,COMP-PLATFORM,Boundary,Low,Automated,2026-01-03,2026-01-03
+TC-00500,Verify Disaster recovery setup - integrate retr,WI-0228,COMP-PLATFORM,Regression,Medium,Automated,2026-01-03,2026-01-03
+TC-00501,Verify API rate limiting & throttling - impleme,WI-0233,COMP-PLATFORM,Boundary,High,Automated,2026-02-13,2026-02-13
+TC-00502,Verify API rate limiting & throttling - impleme,WI-0233,COMP-PLATFORM,Integration,Medium,Automated,2026-02-13,2026-02-13
+TC-00503,Verify API rate limiting & throttling - impleme,WI-0233,COMP-PLATFORM,Functional,Medium,Automated,2026-02-13,2026-02-13
+TC-00504,Verify API rate limiting & throttling - impleme,WI-0233,COMP-PLATFORM,Boundary,Low,Automated,2026-02-13,2026-02-13
+TC-00505,Verify API rate limiting & throttling - impleme,WI-0233,COMP-PLATFORM,Functional,Medium,Automated,2026-02-13,2026-02-13
+TC-00506,Verify Encryption at rest/in transit - configur,WI-0234,COMP-PLATFORM,Regression,Medium,Automated,2025-12-14,2025-12-14
+TC-00507,Verify Encryption at rest/in transit - configur,WI-0234,COMP-PLATFORM,Boundary,Medium,Automated,2025-12-14,2025-12-14
+TC-00508,Verify Encryption at rest/in transit - configur,WI-0234,COMP-PLATFORM,Boundary,Medium,Automated,2025-12-14,2025-12-14
+TC-00509,Verify Encryption at rest/in transit - configur,WI-0234,COMP-PLATFORM,Boundary,High,Automated,2025-12-14,2025-12-14
+TC-00510,Verify CI/CD pipeline setup - implement retry l,WI-0237,COMP-DEVOPS,Integration,Medium,Manual,2025-09-01,2025-09-01
+TC-00511,Verify CI/CD pipeline setup - implement retry l,WI-0237,COMP-DEVOPS,Functional,Low,Manual,2025-09-01,2025-09-01
+TC-00512,Verify CI/CD pipeline setup - implement retry l,WI-0237,COMP-DEVOPS,Boundary,High,Automated,2025-09-01,2025-09-01
+TC-00513,Verify CI/CD pipeline setup - implement retry l,WI-0237,COMP-DEVOPS,Integration,Medium,Candidate for automation,2025-09-01,2025-09-01
+TC-00514,Verify CI/CD pipeline setup - implement retry l,WI-0237,COMP-DEVOPS,Boundary,High,Candidate for automation,2025-09-01,2025-09-01
+TC-00515,Verify CI/CD pipeline setup - implement API con,WI-0239,COMP-DEVOPS,Integration,Low,Automated,2025-09-03,2025-09-03
+TC-00516,Verify CI/CD pipeline setup - implement API con,WI-0239,COMP-DEVOPS,Regression,Low,Manual,2025-09-03,2025-09-03
+TC-00517,Verify CI/CD pipeline setup - implement API con,WI-0239,COMP-DEVOPS,Functional,Low,Automated,2025-09-03,2025-09-03
+TC-00518,Verify CI/CD pipeline setup - implement edge ca,WI-0241,COMP-DEVOPS,Integration,Medium,Automated,2025-09-05,2025-09-05
+TC-00519,Verify CI/CD pipeline setup - implement edge ca,WI-0241,COMP-DEVOPS,Boundary,Low,Automated,2025-09-05,2025-09-05
+TC-00520,Verify CI/CD pipeline setup - implement edge ca,WI-0241,COMP-DEVOPS,Functional,Low,Candidate for automation,2025-09-05,2025-09-05
+TC-00521,Verify CI/CD pipeline setup - implement edge ca,WI-0241,COMP-DEVOPS,Integration,High,Automated,2025-09-05,2025-09-05
+TC-00522,Verify Environment provisioning (dev/QA/UAT) - ,WI-0242,COMP-DEVOPS,Boundary,Low,Candidate for automation,2025-09-04,2025-09-04
+TC-00523,Verify Environment provisioning (dev/QA/UAT) - ,WI-0242,COMP-DEVOPS,Integration,High,Automated,2025-09-04,2025-09-04
+TC-00524,Verify Environment provisioning (dev/QA/UAT) - ,WI-0242,COMP-DEVOPS,Regression,Medium,Manual,2025-09-04,2025-09-04
+TC-00525,Verify Environment provisioning (dev/QA/UAT) - ,WI-0243,COMP-DEVOPS,Integration,High,Automated,2025-09-15,2025-09-15
+TC-00526,Verify Environment provisioning (dev/QA/UAT) - ,WI-0243,COMP-DEVOPS,Boundary,Low,Automated,2025-09-15,2025-09-15
+TC-00527,Verify Environment provisioning (dev/QA/UAT) - ,WI-0243,COMP-DEVOPS,Functional,High,Candidate for automation,2025-09-15,2025-09-15
+TC-00528,Verify Environment provisioning (dev/QA/UAT) - ,WI-0245,COMP-DEVOPS,Boundary,Low,Automated,2025-09-01,2025-09-01
+TC-00529,Verify Environment provisioning (dev/QA/UAT) - ,WI-0245,COMP-DEVOPS,Integration,High,Candidate for automation,2025-09-01,2025-09-01
+TC-00530,Verify Environment provisioning (dev/QA/UAT) - ,WI-0245,COMP-DEVOPS,Boundary,High,Automated,2025-09-01,2025-09-01
+TC-00531,Verify Environment provisioning (dev/QA/UAT) - ,WI-0245,COMP-DEVOPS,Integration,Low,Candidate for automation,2025-09-01,2025-09-01
+TC-00532,Verify Environment provisioning (dev/QA/UAT) - ,WI-0245,COMP-DEVOPS,Boundary,Medium,Automated,2025-09-01,2025-09-01
+TC-00533,Verify Environment provisioning (dev/QA/UAT) - ,WI-0246,COMP-DEVOPS,Regression,Low,Candidate for automation,2025-09-07,2025-09-07
+TC-00534,Verify Environment provisioning (dev/QA/UAT) - ,WI-0246,COMP-DEVOPS,Regression,Medium,Manual,2025-09-07,2025-09-07
+TC-00535,Verify Monitoring & alerting setup - configure ,WI-0247,COMP-DEVOPS,Integration,Low,Automated,2025-09-05,2025-09-05
+TC-00536,Verify Monitoring & alerting setup - configure ,WI-0247,COMP-DEVOPS,Integration,Medium,Automated,2025-09-05,2025-09-05
+TC-00537,Verify Monitoring & alerting setup - configure ,WI-0247,COMP-DEVOPS,Integration,Medium,Automated,2025-09-05,2025-09-05
+TC-00538,Verify Monitoring & alerting setup - configure ,WI-0247,COMP-DEVOPS,Boundary,Medium,Automated,2025-09-05,2025-09-05
+TC-00539,Verify Monitoring & alerting setup - configure ,WI-0247,COMP-DEVOPS,Regression,Low,Manual,2025-09-05,2025-09-05
+TC-00540,Verify Monitoring & alerting setup - handle edg,WI-0249,COMP-DEVOPS,Integration,High,Candidate for automation,2025-09-16,2025-09-16
+TC-00541,Verify Monitoring & alerting setup - handle edg,WI-0249,COMP-DEVOPS,Boundary,Medium,Manual,2025-09-16,2025-09-16
+TC-00542,Verify Monitoring & alerting setup - handle edg,WI-0249,COMP-DEVOPS,Functional,High,Automated,2025-09-16,2025-09-16
+TC-00543,Verify Monitoring & alerting setup - handle edg,WI-0249,COMP-DEVOPS,Integration,Medium,Manual,2025-09-16,2025-09-16
+TC-00544,Verify Monitoring & alerting setup - handle edg,WI-0249,COMP-DEVOPS,Boundary,Medium,Candidate for automation,2025-09-16,2025-09-16
+TC-00545,Verify Monitoring & alerting setup - handle edg,WI-0250,COMP-DEVOPS,Functional,High,Automated,2025-09-06,2025-09-06
+TC-00546,Verify Monitoring & alerting setup - handle edg,WI-0250,COMP-DEVOPS,Integration,High,Automated,2025-09-06,2025-09-06
+TC-00547,Verify Monitoring & alerting setup - handle edg,WI-0250,COMP-DEVOPS,Boundary,High,Manual,2025-09-06,2025-09-06
+TC-00548,Verify Monitoring & alerting setup - handle edg,WI-0250,COMP-DEVOPS,Integration,High,Automated,2025-09-06,2025-09-06
+TC-00549,Verify Monitoring & alerting setup - handle edg,WI-0251,COMP-DEVOPS,Functional,Low,Candidate for automation,2025-09-07,2025-09-07
+TC-00550,Verify Monitoring & alerting setup - handle edg,WI-0251,COMP-DEVOPS,Functional,High,Candidate for automation,2025-09-07,2025-09-07
+TC-00551,Verify API gateway configuration - validate err,WI-0252,COMP-DEVOPS,Integration,Medium,Automated,2025-09-06,2025-09-06
+TC-00552,Verify API gateway configuration - validate err,WI-0252,COMP-DEVOPS,Integration,Medium,Manual,2025-09-06,2025-09-06
+TC-00553,Verify API gateway configuration - validate err,WI-0252,COMP-DEVOPS,Integration,High,Manual,2025-09-06,2025-09-06
+TC-00554,Verify API gateway configuration - validate err,WI-0252,COMP-DEVOPS,Regression,Medium,Automated,2025-09-06,2025-09-06
+TC-00555,Verify API gateway configuration - validate err,WI-0252,COMP-DEVOPS,Regression,Low,Automated,2025-09-06,2025-09-06
+TC-00556,Verify API gateway configuration - configure AP,WI-0253,COMP-DEVOPS,Functional,High,Manual,2025-10-05,2025-10-05
+TC-00557,Verify API gateway configuration - configure AP,WI-0253,COMP-DEVOPS,Regression,Low,Manual,2025-10-05,2025-10-05
+TC-00558,Verify API gateway configuration - configure AP,WI-0253,COMP-DEVOPS,Functional,Low,Manual,2025-10-05,2025-10-05
+TC-00559,Verify API gateway configuration - integrate UI,WI-0254,COMP-DEVOPS,Integration,High,Automated,2025-09-01,2025-09-01
+TC-00560,Verify API gateway configuration - integrate UI,WI-0254,COMP-DEVOPS,Regression,High,Automated,2025-09-01,2025-09-01
+TC-00561,Verify API gateway configuration - handle edge ,WI-0256,COMP-DEVOPS,Regression,High,Automated,2025-09-06,2025-09-06
+TC-00562,Verify API gateway configuration - handle edge ,WI-0256,COMP-DEVOPS,Functional,Low,Automated,2025-09-06,2025-09-06
+TC-00563,Verify API gateway configuration - handle edge ,WI-0256,COMP-DEVOPS,Functional,High,Candidate for automation,2025-09-06,2025-09-06

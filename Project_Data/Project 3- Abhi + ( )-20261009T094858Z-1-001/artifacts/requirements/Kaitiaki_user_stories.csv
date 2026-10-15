@@ -1,0 +1,37 @@
+ID,Summary,Priority,Status,Epic,Owner,Sprint,Story Points
+US-01,Poll privacy mailbox and ingest new messages,Must,Done,KAI-1,Sarah O'Connor,Sprint 3,5
+US-02,Classify inbound mail as OPT_OUT / OTHER / NEEDS_REVIEW,Must,Done,KAI-1,Tomasz Kowalski,Sprint 4,8
+US-03,Extract requester email identity X,Must,Done,KAI-1,Tomasz Kowalski,Sprint 5,5
+US-04,Create case with SLA start = receivedAt,Must,Done,KAI-1,Sarah O'Connor,Sprint 5,5
+US-05,HITL queue for low-confidence and NEEDS_REVIEW,Must,Done,KAI-1,Amelia Brooks,Sprint 6,8
+US-06,Deduplicate repeat opt-out for same X,Should,In Progress,KAI-1,Sarah O'Connor,Sprint 7,3
+US-07,Resolve SSO collisions across product emails,Should,To Do,KAI-1,Tomasz Kowalski,Sprint 8,8
+US-08,Qualify te reo Māori opt-out phrasing,Should,To Do,KAI-1,Tomasz Kowalski,Sprint 8,5
+US-09,Sample mailbox for false-negative opt-outs,Must,In Progress,KAI-1,Daniel Okonkwo,Sprint 7,5
+US-10,Spawn one work item per BU on case confirm,Must,In Progress,KAI-2,Wei Chen,Sprint 7,8
+US-11,BU agent returns DELETED or CROSSED or NA + timestamp,Must,Done,KAI-2,Wei Chen,Sprint 6,5
+US-12,Fan-out idempotent retries,Must,In Progress,KAI-2,Sarah O'Connor,Sprint 7,5
+US-13,Auto-nudge non-responding BUs (eliminate Phase 3),Must,To Do,KAI-2,Wei Chen,Sprint 9,5
+US-14,Dual-write confirmed cases to spreadsheet S until M4,Must,In Progress,KAI-2,Amelia Brooks,Sprint 7,5
+US-15,n8n skeleton for search / mutate / report,Must,Done,KAI-3,Rajesh Patel,Sprint 5,8
+US-16,nzNews Salesforce connector,Must,Done,KAI-3,Rajesh Patel,Sprint 6,8
+US-17,nzRadio Braze connector,Must,In Progress,KAI-3,Rajesh Patel,Sprint 7,8
+US-18,nzVideo Adobe Campaign connector,Must,In Progress,KAI-3,Rajesh Patel,Sprint 7,8
+US-19,Corporate marketing / Eloqua lists,Must,To Do,KAI-3,Rajesh Patel,Sprint 8,5
+US-20,Events and ticketing lists,Should,To Do,KAI-3,Sarah O'Connor,Sprint 8,5
+US-21,Advertising Sales Cloud suppressions,Should,To Do,KAI-3,Rajesh Patel,Sprint 9,5
+US-22,Customer Care Zendesk suppressions,Should,To Do,KAI-3,Amelia Brooks,Sprint 9,5
+US-23,Regional / Sports / Lifestyle Mailchimp,Should,To Do,KAI-3,Rajesh Patel,Sprint 10,5
+US-24,Partnerships B2B lists via attended RPA,Must,To Do,KAI-3,Wei Chen,Sprint 10,8
+US-25,Mutation dry-run path with no update node,Must,Done,KAI-3,Hannah Kim,Sprint 6,3
+US-26,Vault-backed credentials for 15 BUs,Must,Done,KAI-3,Sarah O'Connor,Sprint 4,5
+US-27,Compile per-BU action summary,Must,To Do,KAI-4,Amelia Brooks,Sprint 10,5
+US-28,Draft requester confirmation for operator send,Must,To Do,KAI-4,Luca Moretti,Sprint 10,5
+US-29,Close BU thread and archive case,Must,To Do,KAI-4,Amelia Brooks,Sprint 11,3
+US-30,30-day SLA clock with day-10/20/25 escalation,Must,To Do,KAI-4,Wei Chen,Sprint 8,5
+US-31,Console case list and 15-BU status matrix,Must,In Progress,KAI-5,Amelia Brooks,Sprint 7,8
+US-32,Immutable audit log of search and mutate,Must,In Progress,KAI-5,Sarah O'Connor,Sprint 7,8
+US-33,RBAC for operator champion auditor engineer,Must,Done,KAI-5,Amelia Brooks,Sprint 5,5
+US-34,Evidence pack export for OPC,Must,To Do,KAI-5,Daniel Okonkwo,Sprint 11,5
+US-35,Console WCAG 2.2 AA and NZ locale,Should,In Progress,KAI-5,Luca Moretti,Sprint 7,5
+US-36,Keep requester PII in Auckland region,Must,Done,KAI-5,Wei Chen,Sprint 3,5

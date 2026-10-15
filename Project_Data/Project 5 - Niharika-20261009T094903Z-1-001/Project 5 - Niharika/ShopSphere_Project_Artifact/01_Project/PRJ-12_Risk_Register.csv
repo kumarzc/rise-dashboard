@@ -1,0 +1,7 @@
+risk_id,raised_date,category,description,probability,impact,exposure_score,owner,mitigation,status,due_date,closed_date
+RSK-01,2026-01-05,Dependency,Client Azure AD B2C tenant configuration needed for SSO before REL-01,Medium,High,12,EMP-200,Build stub IdP; weekly check-in with client IT,Materialized (SPR-04 delay) - Closed,2026-02-13,2026-03-06
+RSK-02,2026-01-19,Technical,Checkout may not meet p95 < 2s at 2x peak traffic,Medium,High,12,EMP-203,Early load test in SPR-07; PSP connection pooling,Materialized (SPR-08 SEV1) - Closed,2026-04-17,2026-05-08
+RSK-03,2026-01-19,Resource,Payments/OMS knowledge concentrated in one senior developer (EMP-204),Low,High,8,EMP-201,Pair programming rota; LLD in wiki,Closed - mitigated,2026-03-13,2026-03-13
+RSK-04,2026-02-16,Data,Legacy OMS product/order data quality may break migration,Medium,Medium,9,EMP-202,Data profiling + reconciliation reports each sprint,Closed - mitigated,2026-05-22,2026-05-29
+RSK-05,2026-03-27,Resource,Developer EMP-206 resigned; risk of velocity dip during REL-02 hardening,High,Medium,9,EMP-200,Backfill with 2-week overlap; buddy KT,Materialized (minor) - Closed,2026-05-08,2026-05-22
+RSK-06,2026-05-11,Schedule,GA cutover weekend coincides with client summer sale launch,Low,High,8,EMP-210,Dress rehearsal in SPR-11; rollback runbook,Closed - GA on time,2026-06-19,2026-06-19

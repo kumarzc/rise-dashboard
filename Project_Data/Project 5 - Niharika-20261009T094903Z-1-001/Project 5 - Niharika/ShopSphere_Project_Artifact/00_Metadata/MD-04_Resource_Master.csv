@@ -1,0 +1,14 @@
+resource_id,full_name,role_id,role_title,role_category,location,time_zone,join_date,exit_date,employment_type,standard_hrs_per_day,reporting_manager_id,team_id,grade
+EMP-200,Aarti Deshpande,PM-R,Project Manager,PM,"Pune, India",IST (UTC+5:30),2026-01-05,,Full-time,8,,TEAM-SS-01,P4
+EMP-201,Sameer Joshi,SCRU-R,Scrum Master,Scrum Master,"Pune, India",IST (UTC+5:30),2026-01-05,,Full-time,8,EMP-200,TEAM-SS-01,P3
+EMP-202,Nandini Rao,BA-R,Business Analyst,BA,"Pune, India",IST (UTC+5:30),2026-01-05,,Full-time,8,EMP-200,TEAM-SS-01,P3
+EMP-203,Arjun Mehta,ARCH-R,Solution Architect,Architect,"Pune, India",IST (UTC+5:30),2026-01-05,,Full-time,8,EMP-200,TEAM-SS-01,P5
+EMP-204,Kiran Patwardhan,DEVE-R,Senior Developer,Developer,"Pune, India",IST (UTC+5:30),2026-01-05,,Full-time,8,EMP-200,TEAM-SS-01,P2-P3
+EMP-205,Farhan Shaikh,DEVE-R,Developer,Developer,"Pune, India",IST (UTC+5:30),2026-01-05,,Full-time,8,EMP-200,TEAM-SS-01,P2-P3
+EMP-206,Divya Menon,DEVE-R,Developer,Developer,"Pune, India",IST (UTC+5:30),2026-01-05,2026-04-24,Full-time,8,EMP-200,TEAM-SS-01,P2-P3
+EMP-207,Rohan Bhosale,DEVE-R,Developer,Developer,"Pune, India",IST (UTC+5:30),2026-01-05,,Full-time,8,EMP-200,TEAM-SS-01,P2-P3
+EMP-208,Sneha Kulkarni,QA-R,Senior QA Engineer,QA,"Pune, India",IST (UTC+5:30),2026-01-05,,Full-time,8,EMP-200,TEAM-SS-01,P2-P3
+EMP-209,Tejas Gokhale,QA-R,QA Automation Engineer,QA,"Pune, India",IST (UTC+5:30),2026-01-05,,Full-time,8,EMP-200,TEAM-SS-01,P2-P3
+EMP-210,Isha Chavan,DEVO-R,DevOps Engineer,DevOps,"Pune, India",IST (UTC+5:30),2026-01-05,,Full-time,8,EMP-200,TEAM-SS-01,P3
+EMP-211,Maya Fernandes,UX-R,UX Designer,UX,"Pune, India",IST (UTC+5:30),2026-01-05,2026-04-24,Full-time,8,EMP-200,TEAM-SS-01,P3
+EMP-212,Varun Iyer,DEVE-R,Developer (Backfill),Developer,"Pune, India",IST (UTC+5:30),2026-04-13,,Full-time,8,EMP-200,TEAM-SS-01,P2-P3

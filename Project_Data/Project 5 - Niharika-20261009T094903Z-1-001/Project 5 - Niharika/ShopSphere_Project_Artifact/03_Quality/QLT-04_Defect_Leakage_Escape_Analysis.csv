@@ -1,0 +1,4 @@
+release_id,defects_pre_release,defects_in_uat,defects_in_production,leakage_pct
+REL-01,16,1,1,11.1
+REL-02,15,2,3,25.0
+REL-03,9,1,0,10.0

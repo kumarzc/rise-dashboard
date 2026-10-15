@@ -1,0 +1,5 @@
+complaint_id,received_date,channel,category,severity,description,stakeholder_id,response_date,resolved_date,status
+CMP-01,2025-12-27,Email + Steering call,Critical defect,Critical,Client reports double-disbursement defect found during UAT; formal written complaint to delivery leadership,Client VP Digital Lending,2025-12-28,2026-01-02,Closed
+CMP-02,2026-01-15,Steering committee,Schedule slip,High,Client raises concern over cumulative Release 2 delay and repeated re-baselining,Client Program Sponsor,2026-01-16,2026-02-06,Closed
+CMP-03,2025-12-05,Email,Communication gap,Medium,Client notes lack of proactive communication about senior developer's exit and its impact,Client Product Owner,2025-12-06,2025-12-09,Closed
+CMP-04,2026-03-23,UAT session,Minor defect,Low,Minor UI inconsistency in collections dashboard flagged during UAT walkthrough,Client Business Analyst,2026-03-24,2026-03-27,Closed

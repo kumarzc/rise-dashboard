@@ -1,0 +1,10 @@
+epic_id,title,planned_release_id,owner_id,business_value,status
+EPIC-01,Product Catalogue & Search,REL-01,EMP-202,High,Delivered
+EPIC-02,Shopping Cart & Wishlist,REL-01,EMP-202,Critical,Delivered
+EPIC-03,Customer Accounts & SSO,REL-01,EMP-202,High,Delivered
+EPIC-09,Platform & DevOps Foundation,REL-01,EMP-202,Critical,Delivered
+EPIC-04,Checkout & Payments (PCI-DSS),REL-02,EMP-202,Critical,Delivered
+EPIC-05,Order Management & Fulfilment Integration,REL-02,EMP-202,Critical,Delivered
+EPIC-06,Store Inventory & Click-and-Collect,REL-02,EMP-202,High,Delivered
+EPIC-07,Loyalty & Promotions,REL-03,EMP-202,High,Delivered
+EPIC-08,"Analytics, Personalisation & Performance",REL-03,EMP-202,Medium,Delivered

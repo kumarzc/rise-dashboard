@@ -1,0 +1,5 @@
+agreement_id,type,description,effective_from,owner
+WA-01,Definition of Ready,"Story has acceptance criteria, is estimated, has no open dependency blockers, UX mockup attached where UI is involved",2025-09-01,EMP-101
+WA-02,Definition of Done,"Code reviewed and merged, unit tests >=80% on new code, deployed to QA, no open Sev1/Sev2 defects, PO demo accepted",2025-09-01,EMP-101
+WA-03,WIP Limit,Max 2 stories in-progress per developer; max 3 in code review at a time,2025-09-01,EMP-101
+WA-04,Definition of Done (revised),Revised at Sprint 10 retro: added mandatory regression automation tag and technical debt review before sign-off,2026-02-27,EMP-101

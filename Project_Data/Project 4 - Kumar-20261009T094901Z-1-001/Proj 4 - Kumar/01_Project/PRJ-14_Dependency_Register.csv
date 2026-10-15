@@ -1,0 +1,5 @@
+dependency_id,description,dependency_type,provider,needed_by,promised_date,actual_date,status,blocked_item_ids
+DEP-01,Credit bureau (CIBIL) sandbox API access & credentials,Third-party API,CIBIL,2025-10-31,2025-10-31,2025-11-09,Delivered late,"WI-0121,WI-0122"
+DEP-02,Core banking system disbursement API contract,Client system,Meridian Trust Bank IT,2025-11-23,2025-11-28,2025-12-18,Delivered late,"WI-0151,WI-0152,WI-0153"
+DEP-03,DocuSign e-sign integration sandbox credentials,Third-party API,DocuSign,2025-11-23,2025-11-23,2025-11-25,Delivered on time,
+DEP-04,Updated RBI KYC/AML rule specification from client compliance team,Client input,Meridian Trust Bank Compliance,2025-10-31,2025-11-07,2025-11-16,Delivered late,"WI-0201,WI-0202,WI-0203"

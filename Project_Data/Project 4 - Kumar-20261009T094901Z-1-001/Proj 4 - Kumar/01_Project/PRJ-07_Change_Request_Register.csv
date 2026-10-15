@@ -1,0 +1,5 @@
+cr_id,raised_date,raised_by,description,cr_type,effort_impact_days,cost_impact_usd,schedule_impact_days,status,approver,decision_date
+CR-001,2025-10-31,Client Compliance Team,Add RBI-mandated KYC re-verification and AML sanctions screening step to onboarding & compliance modules,Regulatory/Scope Increase,18,25200,10,Approved,EMP-100,2025-11-05
+CR-002,2025-12-18,Client Product Owner,Additional disbursement retry/reconciliation logic after Sev-1 defect (see QLT defect register),Defect-driven scope,8,11200,6,Approved,EMP-100,2025-12-21
+CR-003,2026-02-06,Delivery Manager,Add dedicated automation engineer effort and technical-debt paydown capacity for two sprints,Capacity adjustment,12,15600,0,Approved,EMP-100,2026-02-10
+CR-004,2025-09-29,Client Business Team,Add co-applicant onboarding flow (originally out of MVP scope),Scope Increase,6,8400,2,Rejected - deferred to Release 3,EMP-100,2025-10-03

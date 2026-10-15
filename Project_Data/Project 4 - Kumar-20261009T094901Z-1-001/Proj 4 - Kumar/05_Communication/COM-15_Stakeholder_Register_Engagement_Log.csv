@@ -1,0 +1,6 @@
+stakeholder_id,name,role,organisation,influence,interest,engagement_level,last_contact_date,sentiment
+STK-01,Client VP Digital Lending,Executive Sponsor,Meridian Trust Bank,High,High,Actively engaged (escalated twice),2026-04-23,Cautiously positive after recovery
+STK-02,Client Program Sponsor,Program Sponsor,Meridian Trust Bank,High,High,Actively engaged,2026-04-23,Neutral - watching delivery consistency
+STK-03,Client Product Owner,Product Owner,Meridian Trust Bank,Medium,High,Actively engaged,2026-04-23,Satisfied post-recovery
+STK-04,Client Compliance Lead,Compliance Stakeholder,Meridian Trust Bank,Medium,Medium,Engaged from Sprint 5 onward,2026-04-23,Positive
+STK-05,Soroco/Delivery Account Lead,Account Management,Delivery partner,Medium,High,Actively engaged,2026-04-23,Positive

@@ -1,0 +1,21 @@
+escalation_id,raised_date,escalation_level,raised_by,category,description,related_item_id,owner,resolved_date,status
+ESC-001,2025-10-07,L1,EMP-100,Quality/defect,Quality/defect escalation during SPR-03 (Green sprint),SPR-03,EMP-100,2025-10-15,Closed
+ESC-002,2025-10-24,L1,Client Product Owner,Schedule slip,Schedule slip escalation during SPR-04 (Amber sprint),SPR-04,EMP-100,2025-11-01,Closed
+ESC-003,2025-11-03,L1,EMP-100,Resource/attrition,Resource/attrition escalation during SPR-05 (Amber sprint),SPR-05,EMP-100,2025-11-11,Closed
+ESC-004,2025-12-14,L1,EMP-100,Scope,Scope escalation during SPR-06 (Red sprint),SPR-06,EMP-100,2025-12-27,Closed
+ESC-005,2025-11-29,L2,EMP-100,Budget,Budget escalation during SPR-06 (Red sprint),SPR-06,EMP-100,2025-12-04,Closed
+ESC-006,2025-12-17,L2,EMP-100,Resource/attrition,Resource/attrition escalation during SPR-06 (Red sprint),SPR-06,EMP-100,2025-12-25,Closed
+ESC-007,2025-12-08,L3,Client Product Owner,Scope,Scope escalation during SPR-06 (Red sprint),SPR-06,EMP-100,2025-12-21,Closed
+ESC-008,2026-01-08,L1,Client Product Owner,Scope,Scope escalation during SPR-07 (Red sprint),SPR-07,EMP-100,2026-01-17,Closed
+ESC-009,2025-12-26,L1,EMP-100,Schedule slip,Schedule slip escalation during SPR-07 (Red sprint),SPR-07,EMP-100,2026-01-05,Closed
+ESC-010,2025-12-19,L2,EMP-100,Schedule slip,Schedule slip escalation during SPR-07 (Red sprint),SPR-07,EMP-100,2025-12-22,Closed
+ESC-011,2026-01-01,L1,Client Product Owner,Budget,Budget escalation during SPR-07 (Red sprint),SPR-07,EMP-100,2026-01-05,Closed
+ESC-012,2025-12-31,L1,Client Product Owner,Scope,Scope escalation during SPR-07 (Red sprint),SPR-07,EMP-100,2026-01-08,Closed
+ESC-013,2026-01-14,L3,Client Product Owner,Resource/attrition,Resource/attrition escalation during SPR-08 (Red sprint),SPR-08,EMP-100,2026-01-23,Closed
+ESC-014,2026-01-19,L1,Client Product Owner,Budget,Budget escalation during SPR-08 (Red sprint),SPR-08,EMP-100,2026-02-01,Closed
+ESC-015,2026-01-22,L2,Client Product Owner,Budget,Budget escalation during SPR-08 (Red sprint),SPR-08,EMP-100,2026-01-30,Closed
+ESC-016,2026-02-05,L1,EMP-100,Resource/attrition,Resource/attrition escalation during SPR-08 (Red sprint),SPR-08,EMP-100,2026-02-10,Closed
+ESC-017,2026-01-29,L2,Client Product Owner,Budget,Budget escalation during SPR-08 (Red sprint),SPR-08,EMP-100,2026-02-02,Closed
+ESC-018,2026-02-13,L2,Client Product Owner,Quality/defect,Quality/defect escalation during SPR-09 (Amber sprint),SPR-09,EMP-100,2026-02-16,Closed
+ESC-019,2026-02-19,L1,Client Product Owner,Quality/defect,Quality/defect escalation during SPR-09 (Amber sprint),SPR-09,EMP-100,2026-03-06,Closed
+ESC-020,2026-03-14,L1,Client Product Owner,Budget,Budget escalation during SPR-10 (Amber sprint),SPR-10,EMP-100,2026-03-20,Closed

@@ -1,0 +1,3 @@
+requisition_id,role_id,required_skill_ids,raised_date,target_fill_date,actual_fill_date,status
+REQ-01,DEVE-R,"SK-01,SK-07",2025-11-22,2025-12-06,2025-12-18,Filled (delayed)
+REQ-02,QA-R,SK-06,2026-02-26,2026-03-08,2026-03-18,Filled (delayed)

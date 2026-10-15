@@ -1,0 +1,6 @@
+environment_id,environment_name,purpose,owner,refresh_policy
+ENV-DEV,Development,Feature development & integration,EMP-112,On-demand
+ENV-QA,QA,Functional & regression testing,EMP-109,Nightly
+ENV-STG,Staging,Pre-UAT integration testing,EMP-112,Weekly
+ENV-UAT,UAT,Client acceptance testing,EMP-100,Per release cycle
+ENV-PROD,Production,Live customer-facing environment,EMP-112,N/A

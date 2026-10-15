@@ -1,0 +1,10 @@
+scenario_id,project_id,target_health_profile,event_type,event_sprint_id,event_magnitude,description
+EVT-01,PRJ-LF01,Healthy start (Green),Baseline,SPR-01,n/a,"Project kicks off with full team, stable scope; strong early velocity"
+EVT-02,PRJ-LF01,Amber,Scope change - regulatory,SPR-05,High,"Client's compliance team mandates an additional RBI KYC re-verification rule and AML screening step mid-project, expanding EPIC-09 scope"
+EVT-03,PRJ-LF01,Deteriorating (Red),Key-person attrition,SPR-05,High,"Senior Developer (EMP-104), sole owner of the underwriting/bureau integration knowledge area, resigns at sprint close; backfill takes 4 weeks to onboard"
+EVT-04,PRJ-LF01,Red,Quality escape,SPR-07,Critical,"Critical defect in disbursement retry logic escapes to UAT and is found by the client, causing a formal escalation and customer complaint"
+EVT-05,PRJ-LF01,Red,Environment outage,SPR-08,Medium,"QA environment outage for ~14 hours during Release 2 hardening due to a botched infra change, lost test execution time"
+EVT-06,PRJ-LF01,Red,Budget/effort overrun,SPR-08,High,Overtime and expedited backfill hiring cost push cumulative spend ~10% over the fixed-capacity budget by Release 2
+EVT-07,PRJ-LF01,Amber (recovering),Second attrition,SPR-09,Medium,QA Engineer (EMP-110) resigns (regretted exit) after sustained overtime; backfilled 2 sprints later
+EVT-08,PRJ-LF01,Amber (recovering),Corrective action,SPR-10,Medium,"Retro-driven corrective actions: dedicated technical-debt paydown capacity, revised Definition of Done requiring regression automation, added automation engineer focus"
+EVT-09,PRJ-LF01,Green (partial recovery),Stabilization,SPR-12,n/a,Release 3 (GA) ships with improved defect and coverage metrics but ~11 days late overall and with a cumulative budget overrun versus the original baseline

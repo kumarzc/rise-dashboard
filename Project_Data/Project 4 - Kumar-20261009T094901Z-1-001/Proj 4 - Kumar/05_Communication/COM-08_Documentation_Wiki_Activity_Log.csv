@@ -1,0 +1,96 @@
+page_id,space_id,event_type,user_id,event_ts,page_type,page_age_days
+WIKI-02,LENDFLOW,Viewed,EMP-102,2025-09-10,Architecture Overview,12
+WIKI-03,LENDFLOW,Edited,EMP-103,2025-09-09,Compliance Requirements,7
+WIKI-04,LENDFLOW,Viewed,EMP-100,2025-09-11,Bureau Integration Guide,104
+WIKI-05,LENDFLOW,Viewed,EMP-112,2025-09-13,Release Notes,72
+WIKI-06,LENDFLOW,Viewed,EMP-103,2025-09-03,Underwriting Rules Spec,151
+WIKI-07,LENDFLOW,Edited,EMP-112,2025-09-09,Release Notes,149
+WIKI-08,LENDFLOW,Viewed,EMP-103,2025-09-13,Bureau Integration Guide,149
+WIKI-01,LENDFLOW,Viewed,EMP-107,2025-09-11,Onboarding Runbook,63
+WIKI-02,LENDFLOW,Viewed,EMP-100,2025-09-02,Sprint Retro Notes,164
+WIKI-03,LENDFLOW,Viewed,EMP-107,2025-09-09,Compliance Requirements,34
+WIKI-04,LENDFLOW,Viewed,EMP-110,2025-09-24,Architecture Overview,84
+WIKI-05,LENDFLOW,Viewed,EMP-107,2025-09-24,Architecture Overview,165
+WIKI-06,LENDFLOW,Viewed,EMP-101,2025-09-15,Underwriting Rules Spec,167
+WIKI-07,LENDFLOW,Edited,EMP-106,2025-09-24,Compliance Requirements,74
+WIKI-08,LENDFLOW,Viewed,EMP-109,2025-09-27,Onboarding Runbook,131
+WIKI-01,LENDFLOW,Edited,EMP-101,2025-09-28,Onboarding Runbook,152
+WIKI-02,LENDFLOW,Created,EMP-114,2025-09-22,Onboarding Runbook,145
+WIKI-03,LENDFLOW,Viewed,EMP-107,2025-09-23,Bureau Integration Guide,140
+WIKI-04,LENDFLOW,Viewed,EMP-111,2025-09-19,Sprint Retro Notes,160
+WIKI-05,LENDFLOW,Viewed,EMP-102,2025-09-20,Sprint Retro Notes,112
+WIKI-06,LENDFLOW,Edited,EMP-111,2025-10-09,Bureau Integration Guide,32
+WIKI-07,LENDFLOW,Created,EMP-106,2025-10-11,Compliance Requirements,127
+WIKI-08,LENDFLOW,Viewed,EMP-102,2025-10-12,Test Strategy,71
+WIKI-01,LENDFLOW,Viewed,EMP-102,2025-10-11,Sprint Retro Notes,37
+WIKI-02,LENDFLOW,Edited,EMP-114,2025-10-07,Release Notes,180
+WIKI-03,LENDFLOW,Viewed,EMP-102,2025-10-12,Architecture Overview,26
+WIKI-04,LENDFLOW,Viewed,EMP-110,2025-10-08,Underwriting Rules Spec,9
+WIKI-05,LENDFLOW,Viewed,EMP-113,2025-09-29,Onboarding Runbook,59
+WIKI-06,LENDFLOW,Viewed,EMP-104,2025-10-11,Compliance Requirements,164
+WIKI-07,LENDFLOW,Viewed,EMP-109,2025-10-11,Underwriting Rules Spec,63
+WIKI-08,LENDFLOW,Viewed,EMP-105,2025-10-22,Compliance Requirements,144
+WIKI-01,LENDFLOW,Edited,EMP-113,2025-10-19,Compliance Requirements,25
+WIKI-02,LENDFLOW,Viewed,EMP-105,2025-10-25,Release Notes,96
+WIKI-03,LENDFLOW,Created,EMP-111,2025-10-21,Sprint Retro Notes,146
+WIKI-04,LENDFLOW,Viewed,EMP-107,2025-10-16,Release Notes,113
+WIKI-05,LENDFLOW,Created,EMP-112,2025-10-27,Release Notes,8
+WIKI-06,LENDFLOW,Viewed,EMP-113,2025-10-24,Compliance Requirements,46
+WIKI-07,LENDFLOW,Edited,EMP-114,2025-10-15,Architecture Overview,52
+WIKI-08,LENDFLOW,Viewed,EMP-111,2025-10-31,Compliance Requirements,65
+WIKI-01,LENDFLOW,Viewed,EMP-109,2025-11-07,Architecture Overview,2
+WIKI-02,LENDFLOW,Viewed,EMP-111,2025-10-31,Sprint Retro Notes,54
+WIKI-03,LENDFLOW,Created,EMP-112,2025-11-08,Test Strategy,171
+WIKI-04,LENDFLOW,Edited,EMP-109,2025-11-03,Release Notes,152
+WIKI-05,LENDFLOW,Edited,EMP-106,2025-11-06,Release Notes,54
+WIKI-06,LENDFLOW,Created,EMP-107,2025-11-21,Release Notes,53
+WIKI-07,LENDFLOW,Viewed,EMP-109,2025-11-09,Onboarding Runbook,17
+WIKI-08,LENDFLOW,Viewed,EMP-103,2025-11-23,Bureau Integration Guide,97
+WIKI-01,LENDFLOW,Created,EMP-112,2025-12-14,Release Notes,62
+WIKI-02,LENDFLOW,Viewed,EMP-113,2025-11-30,Underwriting Rules Spec,169
+WIKI-03,LENDFLOW,Created,EMP-104,2025-11-25,Bureau Integration Guide,11
+WIKI-04,LENDFLOW,Viewed,EMP-110,2025-12-01,Onboarding Runbook,150
+WIKI-05,LENDFLOW,Viewed,EMP-106,2025-12-25,Compliance Requirements,63
+WIKI-06,LENDFLOW,Viewed,EMP-101,2025-12-26,Onboarding Runbook,76
+WIKI-07,LENDFLOW,Viewed,EMP-106,2026-01-11,Test Strategy,103
+WIKI-08,LENDFLOW,Created,EMP-112,2026-01-09,Bureau Integration Guide,172
+WIKI-01,LENDFLOW,Viewed,EMP-109,2025-12-31,Architecture Overview,179
+WIKI-02,LENDFLOW,Viewed,EMP-108,2026-01-28,Underwriting Rules Spec,173
+WIKI-03,LENDFLOW,Viewed,EMP-114,2026-01-23,Architecture Overview,163
+WIKI-04,LENDFLOW,Created,EMP-102,2026-01-15,Compliance Requirements,108
+WIKI-05,LENDFLOW,Viewed,EMP-113,2026-01-20,Sprint Retro Notes,44
+WIKI-06,LENDFLOW,Edited,EMP-113,2026-02-01,Bureau Integration Guide,38
+WIKI-07,LENDFLOW,Viewed,EMP-109,2026-02-24,Sprint Retro Notes,41
+WIKI-08,LENDFLOW,Viewed,EMP-107,2026-02-26,Test Strategy,30
+WIKI-01,LENDFLOW,Created,EMP-100,2026-02-12,Underwriting Rules Spec,46
+WIKI-02,LENDFLOW,Viewed,EMP-106,2026-02-11,Onboarding Runbook,180
+WIKI-03,LENDFLOW,Created,EMP-113,2026-02-25,Test Strategy,21
+WIKI-04,LENDFLOW,Created,EMP-110,2026-02-24,Underwriting Rules Spec,13
+WIKI-05,LENDFLOW,Viewed,EMP-104,2026-02-17,Compliance Requirements,178
+WIKI-06,LENDFLOW,Viewed,EMP-113,2026-02-07,Compliance Requirements,4
+WIKI-07,LENDFLOW,Created,EMP-110,2026-03-15,Test Strategy,100
+WIKI-08,LENDFLOW,Viewed,EMP-112,2026-03-09,Compliance Requirements,140
+WIKI-01,LENDFLOW,Viewed,EMP-105,2026-03-02,Test Strategy,30
+WIKI-02,LENDFLOW,Edited,EMP-111,2026-03-06,Underwriting Rules Spec,79
+WIKI-03,LENDFLOW,Viewed,EMP-108,2026-03-01,Onboarding Runbook,155
+WIKI-04,LENDFLOW,Viewed,EMP-108,2026-03-17,Sprint Retro Notes,154
+WIKI-05,LENDFLOW,Edited,EMP-100,2026-03-13,Bureau Integration Guide,157
+WIKI-06,LENDFLOW,Created,EMP-103,2026-03-13,Test Strategy,154
+WIKI-07,LENDFLOW,Created,EMP-109,2026-03-25,Sprint Retro Notes,32
+WIKI-08,LENDFLOW,Created,EMP-112,2026-03-18,Sprint Retro Notes,128
+WIKI-01,LENDFLOW,Viewed,EMP-114,2026-03-28,Bureau Integration Guide,117
+WIKI-02,LENDFLOW,Created,EMP-100,2026-04-03,Compliance Requirements,74
+WIKI-03,LENDFLOW,Viewed,EMP-102,2026-03-31,Release Notes,104
+WIKI-04,LENDFLOW,Viewed,EMP-113,2026-04-01,Onboarding Runbook,159
+WIKI-05,LENDFLOW,Viewed,EMP-104,2026-03-20,Compliance Requirements,140
+WIKI-06,LENDFLOW,Edited,EMP-109,2026-03-28,Underwriting Rules Spec,92
+WIKI-07,LENDFLOW,Viewed,EMP-105,2026-04-14,Bureau Integration Guide,89
+WIKI-08,LENDFLOW,Viewed,EMP-114,2026-04-23,Bureau Integration Guide,3
+WIKI-01,LENDFLOW,Viewed,EMP-113,2026-04-22,Bureau Integration Guide,162
+WIKI-02,LENDFLOW,Edited,EMP-103,2026-04-06,Bureau Integration Guide,156
+WIKI-03,LENDFLOW,Edited,EMP-104,2026-04-19,Release Notes,137
+WIKI-04,LENDFLOW,Edited,EMP-114,2026-04-14,Sprint Retro Notes,71
+WIKI-05,LENDFLOW,Edited,EMP-100,2026-04-12,Architecture Overview,179
+WIKI-06,LENDFLOW,Viewed,EMP-105,2026-04-08,Bureau Integration Guide,28
+WIKI-07,LENDFLOW,Viewed,EMP-102,2026-04-04,Sprint Retro Notes,124
+WIKI-08,LENDFLOW,Viewed,EMP-105,2026-04-10,Underwriting Rules Spec,163

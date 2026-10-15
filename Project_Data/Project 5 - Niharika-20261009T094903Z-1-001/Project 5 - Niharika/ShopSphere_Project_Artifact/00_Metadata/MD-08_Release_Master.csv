@@ -1,0 +1,4 @@
+release_id,release_name,version,planned_date,actual_date,scope_summary,release_type,slip_days,project_id
+REL-01,Release 1 - Browse & Cart MVP,1.0,2026-02-27,2026-02-27,"Catalogue, search, cart & wishlist, customer accounts with SSO, platform foundation",MVP,0,PRJ-SS01
+REL-02,"Release 2 - Checkout, Payments & Fulfilment",2.0,2026-04-24,2026-04-29,"Checkout, card/wallet/BNPL payments, OMS integration, store inventory & click-and-collect",Major,5,PRJ-SS01
+REL-03,"Release 3 - Loyalty, Personalisation & GA",3.0,2026-06-19,2026-06-19,"Loyalty & promotions, analytics & personalisation, performance hardening, GA cutover",GA,0,PRJ-SS01

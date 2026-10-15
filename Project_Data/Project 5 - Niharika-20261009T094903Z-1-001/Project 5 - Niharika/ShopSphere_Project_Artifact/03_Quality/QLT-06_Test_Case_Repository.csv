@@ -1,0 +1,184 @@
+test_case_id,title,linked_story_id,module,test_type,priority,automation_status,created_date,last_updated
+TC-00001,Verify AWS landing zone (IaC) - build,WI-0001,COMP-PLAT,Functional,High,Manual,2026-01-05,2026-01-05
+TC-00002,Verify QA/Staging environments - edge cases,WI-0003,COMP-PLAT,Functional,Medium,Manual,2026-01-08,2026-01-08
+TC-00003,Verify QA/Staging environments - edge cases,WI-0003,COMP-PLAT,Regression,Low,Automated,2026-01-06,2026-01-16
+TC-00004,Verify Observability dashboards - edge cases,WI-0004,COMP-PLAT,Functional,Medium,Manual,2026-01-09,2026-01-09
+TC-00005,Verify Observability dashboards - edge cases,WI-0004,COMP-PLAT,Regression,High,Automated,2026-01-05,2026-01-20
+TC-00006,Verify Observability dashboards - edge cases,WI-0004,COMP-PLAT,Integration,Low,Automated,2026-01-05,2026-01-13
+TC-00007,Verify Azure AD B2C SSO login - edge cases,WI-0005,COMP-WEB,Functional,Low,Manual,2026-01-07,2026-01-07
+TC-00008,Verify Azure AD B2C SSO login - edge cases,WI-0005,COMP-WEB,Regression,Medium,Automated,2026-01-06,2026-01-19
+TC-00009,Verify SEO metadata - extend,WI-0006,COMP-CAT,Functional,High,Manual,2026-01-09,2026-01-09
+TC-00010,Verify SEO metadata - extend,WI-0006,COMP-CAT,Regression,Medium,Automated,2026-01-05,2026-01-20
+TC-00011,Verify Faceted search filters - build,WI-0007,COMP-WEB,Functional,High,Manual,2026-01-06,2026-01-06
+TC-00012,Verify Faceted search filters - build,WI-0007,COMP-WEB,Regression,Medium,Automated,2026-01-09,2026-01-15
+TC-00013,Verify Faceted search filters - build,WI-0007,COMP-WEB,Integration,Low,Automated,2026-01-08,2026-01-16
+TC-00014,Verify Secrets management - API,WI-0008,COMP-PLAT,Functional,Low,Manual,2026-01-09,2026-01-09
+TC-00015,Verify Secrets management - API,WI-0008,COMP-PLAT,Regression,Low,Candidate for automation,2026-01-08,2026-01-08
+TC-00016,Verify Secrets management - API,WI-0008,COMP-PLAT,Integration,Low,Automated,2026-01-09,2026-01-14
+TC-00017,Verify Mini-cart drawer - edge cases,WI-0010,COMP-CART,Functional,Low,Manual,2026-01-19,2026-01-19
+TC-00018,Verify Azure AD B2C SSO login - UI,WI-0011,COMP-WEB,Functional,Medium,Manual,2026-01-19,2026-01-19
+TC-00019,Verify Azure AD B2C SSO login - UI,WI-0011,COMP-WEB,Regression,High,Automated,2026-01-19,2026-01-29
+TC-00020,Verify Azure AD B2C SSO login - UI,WI-0011,COMP-WEB,Integration,High,Automated,2026-01-19,2026-02-13
+TC-00021,Verify Promo code entry (UI) - validation,WI-0012,COMP-CART,Functional,Medium,Manual,2026-01-19,2026-01-19
+TC-00022,Verify Customer registration - extend,WI-0013,COMP-ACCT,Functional,High,Manual,2026-01-21,2026-01-21
+TC-00023,Verify Faceted search filters - validation,WI-0015,COMP-CAT,Functional,Low,Manual,2026-01-19,2026-01-19
+TC-00024,Verify Faceted search filters - validation,WI-0015,COMP-CAT,Regression,Medium,Automated,2026-01-23,2026-01-27
+TC-00025,Verify Search autocomplete - build,WI-0017,COMP-WEB,Functional,High,Manual,2026-01-19,2026-01-19
+TC-00026,Verify Search autocomplete - build,WI-0017,COMP-WEB,Regression,Low,Candidate for automation,2026-01-19,2026-01-19
+TC-00027,Verify Search autocomplete - build,WI-0017,COMP-WEB,Integration,Low,Automated,2026-01-19,2026-02-06
+TC-00028,Verify Cart price recalculation - integrate,WI-0019,COMP-WEB,Functional,Medium,Manual,2026-02-02,2026-02-02
+TC-00029,Verify Cart price recalculation - integrate,WI-0019,COMP-WEB,Integration,Low,Candidate for automation,2026-02-05,2026-02-05
+TC-00030,Verify Observability dashboards - integrate,WI-0021,COMP-PLAT,Functional,Medium,Manual,2026-02-02,2026-02-02
+TC-00031,Verify Observability dashboards - integrate,WI-0021,COMP-PLAT,Regression,Medium,Automated,2026-02-06,2026-02-25
+TC-00032,Verify Product image zoom - API,WI-0022,COMP-WEB,Functional,Medium,Manual,2026-02-06,2026-02-06
+TC-00033,Verify Marketing consent preferences (UK GDPR) - API,WI-0024,COMP-ACCT,Functional,Low,Manual,2026-02-04,2026-02-04
+TC-00034,Verify Marketing consent preferences (UK GDPR) - API,WI-0024,COMP-ACCT,Regression,High,Automated,2026-02-02,2026-02-12
+TC-00035,Verify Marketing consent preferences (UK GDPR) - API,WI-0024,COMP-ACCT,Integration,Medium,Automated,2026-02-04,2026-02-17
+TC-00036,Verify Faceted search filters - build,WI-0025,COMP-CAT,Functional,Medium,Manual,2026-02-02,2026-02-02
+TC-00037,Verify Faceted search filters - build,WI-0025,COMP-CAT,Regression,High,Automated,2026-02-03,2026-02-12
+TC-00038,Verify Cart price recalculation - build,WI-0026,COMP-WEB,Functional,High,Manual,2026-02-04,2026-02-04
+TC-00039,Verify Cart price recalculation - build,WI-0026,COMP-WEB,Regression,Medium,Automated,2026-02-06,2026-02-13
+TC-00040,Verify Product detail page - validation,WI-0029,COMP-WEB,Functional,Medium,Manual,2026-02-04,2026-02-04
+TC-00041,Verify Product detail page - validation,WI-0029,COMP-WEB,Regression,High,Automated,2026-02-03,2026-02-11
+TC-00042,Verify Product detail page - validation,WI-0029,COMP-WEB,Integration,Medium,Automated,2026-02-06,2026-02-25
+TC-00043,Verify Order history view - validation,WI-0030,COMP-WEB,Functional,High,Manual,2026-02-02,2026-02-02
+TC-00044,Verify Order history view - validation,WI-0030,COMP-WEB,Regression,Medium,Candidate for automation,2026-02-06,2026-02-06
+TC-00045,Verify WCAG 2.2 AA fixes - cart & PDP,WI-0031,COMP-WEB,Functional,Medium,Manual,2026-02-05,2026-02-05
+TC-00046,Verify WCAG 2.2 AA fixes - cart & PDP,WI-0031,COMP-WEB,Regression,Medium,Automated,2026-02-02,2026-02-10
+TC-00047,Verify Order history view - edge cases,WI-0033,COMP-ACCT,Functional,Medium,Manual,2026-02-19,2026-02-19
+TC-00048,Verify Order history view - edge cases,WI-0033,COMP-ACCT,Regression,Medium,Candidate for automation,2026-02-18,2026-02-18
+TC-00049,Verify Add to cart - extend,WI-0034,COMP-WEB,Functional,Medium,Manual,2026-02-19,2026-02-19
+TC-00050,Verify AWS landing zone (IaC) - harden,WI-0035,COMP-PLAT,Functional,High,Manual,2026-02-17,2026-02-17
+TC-00051,Verify AWS landing zone (IaC) - harden,WI-0035,COMP-PLAT,Regression,Medium,Automated,2026-02-17,2026-02-26
+TC-00052,Verify AWS landing zone (IaC) - harden,WI-0035,COMP-PLAT,Integration,Low,Candidate for automation,2026-02-19,2026-02-19
+TC-00053,Verify Order history view - API,WI-0036,COMP-ACCT,Functional,Medium,Manual,2026-02-16,2026-02-16
+TC-00054,Verify Order history view - API,WI-0036,COMP-ACCT,Regression,Low,Candidate for automation,2026-02-18,2026-02-18
+TC-00055,Verify Order history view - build,WI-0037,COMP-WEB,Functional,Medium,Manual,2026-02-18,2026-02-18
+TC-00056,Verify Order history view - build,WI-0037,COMP-WEB,Regression,Medium,Automated,2026-02-17,2026-03-09
+TC-00057,Verify AWS landing zone (IaC) - API,WI-0038,COMP-PLAT,Functional,High,Manual,2026-02-18,2026-02-18
+TC-00058,Verify AWS landing zone (IaC) - API,WI-0038,COMP-PLAT,Integration,Medium,Automated,2026-02-19,2026-02-26
+TC-00059,Verify Azure AD B2C SSO login - extend,WI-0039,COMP-WEB,Functional,Medium,Manual,2026-02-18,2026-02-18
+TC-00060,Verify Azure AD B2C SSO login - extend,WI-0039,COMP-WEB,Regression,Medium,Automated,2026-02-20,2026-03-02
+TC-00061,Verify Azure AD B2C SSO login - extend,WI-0039,COMP-WEB,Integration,Medium,Candidate for automation,2026-02-18,2026-02-18
+TC-00062,Verify Marketing consent preferences (UK GDPR) - extend,WI-0040,COMP-WEB,Functional,Medium,Manual,2026-02-20,2026-02-20
+TC-00063,Verify Marketing consent preferences (UK GDPR) - extend,WI-0040,COMP-WEB,Regression,High,Automated,2026-02-19,2026-03-10
+TC-00064,Verify Blue-green deploy pipeline - integrate,WI-0042,COMP-PLAT,Functional,Medium,Manual,2026-02-16,2026-02-16
+TC-00065,Verify Blue-green deploy pipeline - integrate,WI-0042,COMP-PLAT,Regression,High,Candidate for automation,2026-02-16,2026-02-16
+TC-00066,Verify Blue-green deploy pipeline - integrate,WI-0042,COMP-PLAT,Integration,Medium,Automated,2026-02-16,2026-02-25
+TC-00067,Verify Stub IdP for SSO while client B2C tenant pending,WI-0044,COMP-WEB,Functional,Low,Manual,2026-02-16,2026-02-16
+TC-00068,Verify Stub IdP for SSO while client B2C tenant pending,WI-0044,COMP-WEB,Regression,Medium,Candidate for automation,2026-02-17,2026-02-17
+TC-00069,Verify Stub IdP for SSO while client B2C tenant pending,WI-0045,COMP-WEB,Functional,Low,Manual,2026-02-16,2026-02-16
+TC-00070,Verify Stub IdP for SSO while client B2C tenant pending,WI-0045,COMP-WEB,Regression,Medium,Candidate for automation,2026-02-18,2026-02-18
+TC-00071,Verify Inventory sync job - API,WI-0046,COMP-WEB,Functional,Low,Manual,2026-03-02,2026-03-02
+TC-00072,Verify Inventory sync job - edge cases,WI-0049,COMP-WEB,Functional,Medium,Manual,2026-03-03,2026-03-03
+TC-00073,Verify Reserve-in-store hold - integrate,WI-0051,COMP-INV,Functional,Medium,Manual,2026-03-06,2026-03-06
+TC-00074,Verify Reserve-in-store hold - integrate,WI-0051,COMP-INV,Regression,High,Automated,2026-03-02,2026-03-11
+TC-00075,Verify Store stock lookup - extend,WI-0052,COMP-INV,Functional,Low,Manual,2026-03-23,2026-03-23
+TC-00076,Verify Store stock lookup - extend,WI-0052,COMP-INV,Regression,Medium,Candidate for automation,2026-03-20,2026-03-20
+TC-00077,Verify Store stock lookup - extend,WI-0052,COMP-INV,Integration,High,Automated,2026-03-18,2026-03-27
+TC-00078,Verify Card payment via PSP (tokenised) - edge cases,WI-0053,COMP-WEB,Functional,Medium,Manual,2026-03-17,2026-03-17
+TC-00079,Verify Cancellation workflow - extend,WI-0054,COMP-OMS,Functional,Medium,Manual,2026-03-18,2026-03-18
+TC-00080,Verify Cancellation workflow - extend,WI-0054,COMP-OMS,Regression,Medium,Automated,2026-03-16,2026-03-31
+TC-00081,Verify Order confirmation page - edge cases,WI-0055,COMP-WEB,Functional,Low,Manual,2026-03-16,2026-03-16
+TC-00082,Verify Order confirmation page - edge cases,WI-0055,COMP-WEB,Integration,High,Automated,2026-03-16,2026-04-07
+TC-00083,Verify Store stock lookup - integrate,WI-0056,COMP-WEB,Functional,High,Manual,2026-03-23,2026-03-23
+TC-00084,Verify Store stock lookup - integrate,WI-0056,COMP-WEB,Regression,Medium,Automated,2026-03-23,2026-03-24
+TC-00085,Verify Store stock lookup - integrate,WI-0056,COMP-WEB,Integration,Medium,Automated,2026-03-16,2026-03-27
+TC-00086,Verify Store picker map - extend,WI-0057,COMP-WEB,Functional,Medium,Manual,2026-03-20,2026-03-20
+TC-00087,Verify Returns initiation - harden,WI-0058,COMP-OMS,Functional,Medium,Manual,2026-03-18,2026-03-18
+TC-00088,Verify Returns initiation - harden,WI-0058,COMP-OMS,Regression,Medium,Automated,2026-03-23,2026-04-07
+TC-00089,Verify Store stock lookup - validation,WI-0060,COMP-WEB,Functional,Medium,Manual,2026-03-30,2026-03-30
+TC-00090,Verify Store stock lookup - validation,WI-0060,COMP-WEB,Regression,Low,Automated,2026-04-02,2026-04-08
+TC-00091,Verify Store associate pick list - edge cases,WI-0061,COMP-INV,Functional,High,Manual,2026-03-31,2026-03-31
+TC-00092,Verify Store associate pick list - integrate,WI-0062,COMP-INV,Functional,Medium,Manual,2026-04-02,2026-04-02
+TC-00093,Verify Checkout address step - extend,WI-0064,COMP-WEB,Functional,Medium,Manual,2026-04-06,2026-04-06
+TC-00094,Verify Checkout address step - extend,WI-0064,COMP-WEB,Regression,Medium,Automated,2026-04-02,2026-04-17
+TC-00095,Verify Order confirmation page - validation,WI-0066,COMP-PAY,Functional,Low,Manual,2026-04-06,2026-04-06
+TC-00096,Verify Order confirmation page - validation,WI-0066,COMP-PAY,Regression,Medium,Candidate for automation,2026-03-31,2026-03-31
+TC-00097,Verify Order confirmation page - validation,WI-0066,COMP-PAY,Integration,High,Automated,2026-03-31,2026-04-17
+TC-00098,Verify OMS error queue & replay - API,WI-0067,COMP-OMS,Functional,Low,Manual,2026-03-31,2026-03-31
+TC-00099,Verify OMS error queue & replay - API,WI-0067,COMP-OMS,Regression,Medium,Automated,2026-04-06,2026-04-07
+TC-00100,Verify Shipment tracking notifications - integrate,WI-0068,COMP-OMS,Functional,Medium,Manual,2026-03-30,2026-03-30
+TC-00101,Verify Store associate pick list - API,WI-0069,COMP-INV,Functional,Medium,Manual,2026-04-02,2026-04-02
+TC-00102,Verify Store associate pick list - API,WI-0069,COMP-INV,Integration,Low,Automated,2026-03-31,2026-04-10
+TC-00103,Verify Cancellation workflow - edge cases,WI-0070,COMP-OMS,Functional,Medium,Manual,2026-03-30,2026-03-30
+TC-00104,Verify Cancellation workflow - edge cases,WI-0070,COMP-OMS,Regression,Low,Candidate for automation,2026-04-06,2026-04-06
+TC-00105,Verify Pay-in-3 BNPL option - validation,WI-0072,COMP-WEB,Functional,Low,Manual,2026-04-01,2026-04-01
+TC-00106,Verify Pay-in-3 BNPL option - validation,WI-0072,COMP-WEB,Integration,High,Automated,2026-04-06,2026-04-08
+TC-00107,Verify Inventory sync job - harden,WI-0073,COMP-INV,Functional,Medium,Manual,2026-04-02,2026-04-02
+TC-00108,Verify Inventory sync job - harden,WI-0073,COMP-INV,Regression,Low,Automated,2026-03-30,2026-04-22
+TC-00109,Verify Click-and-collect slot booking - validation,WI-0074,COMP-INV,Functional,High,Manual,2026-04-16,2026-04-16
+TC-00110,Verify Delivery option selection - harden,WI-0076,COMP-PAY,Functional,Medium,Manual,2026-04-15,2026-04-15
+TC-00111,Verify Delivery option selection - harden,WI-0076,COMP-PAY,Regression,Medium,Automated,2026-04-17,2026-04-29
+TC-00112,Verify Delivery option selection - harden,WI-0076,COMP-PAY,Integration,High,Automated,2026-04-13,2026-05-06
+TC-00113,Verify Order status sync - API,WI-0077,COMP-OMS,Functional,High,Manual,2026-04-15,2026-04-15
+TC-00114,Verify Order status sync - API,WI-0077,COMP-OMS,Regression,Medium,Automated,2026-04-16,2026-04-30
+TC-00115,Verify Order status sync - API,WI-0077,COMP-OMS,Integration,High,Automated,2026-04-16,2026-04-30
+TC-00116,Verify Cancellation workflow - API,WI-0078,COMP-OMS,Functional,Low,Manual,2026-04-15,2026-04-15
+TC-00117,Verify Cancellation workflow - API,WI-0078,COMP-OMS,Regression,Low,Automated,2026-04-14,2026-04-23
+TC-00118,Verify Click-and-collect slot booking - build,WI-0079,COMP-WEB,Functional,Low,Manual,2026-04-14,2026-04-14
+TC-00119,Verify Click-and-collect slot booking - build,WI-0079,COMP-WEB,Regression,Medium,Automated,2026-04-14,2026-04-21
+TC-00120,Verify Click-and-collect slot booking - build,WI-0079,COMP-WEB,Integration,Medium,Automated,2026-04-14,2026-04-24
+TC-00121,Verify 3-D Secure 2 challenge flow - integrate,WI-0081,COMP-PAY,Functional,Low,Manual,2026-04-14,2026-04-14
+TC-00122,Verify 3-D Secure 2 challenge flow - integrate,WI-0081,COMP-PAY,Regression,Medium,Automated,2026-04-13,2026-05-08
+TC-00123,Verify Store stock lookup - edge cases,WI-0082,COMP-INV,Functional,Medium,Manual,2026-04-16,2026-04-16
+TC-00124,Verify Reserve-in-store hold - edge cases,WI-0083,COMP-WEB,Functional,Medium,Manual,2026-04-13,2026-04-13
+TC-00125,Verify Reserve-in-store hold - edge cases,WI-0083,COMP-WEB,Regression,Medium,Automated,2026-04-15,2026-04-22
+TC-00126,Verify Reserve-in-store hold - edge cases,WI-0083,COMP-WEB,Integration,Low,Automated,2026-04-13,2026-04-21
+TC-00127,Verify Click-and-collect slot booking - build,WI-0084,COMP-WEB,Functional,High,Manual,2026-04-17,2026-04-17
+TC-00128,Verify Click-and-collect slot booking - build,WI-0084,COMP-WEB,Integration,Medium,Automated,2026-04-16,2026-04-24
+TC-00129,Verify Pay-in-3 BNPL option - PSP integrate,WI-0085,COMP-WEB,Functional,Medium,Manual,2026-04-14,2026-04-14
+TC-00130,Verify Pay-in-3 BNPL option - PSP integrate,WI-0085,COMP-WEB,Regression,Medium,Automated,2026-04-17,2026-05-06
+TC-00131,Verify Pay-in-3 BNPL option - checkout UI,WI-0086,COMP-PAY,Functional,High,Manual,2026-04-13,2026-04-13
+TC-00132,Verify Pay-in-3 BNPL option - checkout UI,WI-0086,COMP-PAY,Integration,High,Automated,2026-04-14,2026-04-22
+TC-00133,Verify Pay-in-3 BNPL option - refunds,WI-0087,COMP-PAY,Functional,High,Manual,2026-04-14,2026-04-14
+TC-00134,Verify Pay-in-3 BNPL option - refunds,WI-0087,COMP-PAY,Regression,Medium,Automated,2026-04-16,2026-04-22
+TC-00135,Verify GA cutover runbook - validation,WI-0089,COMP-ANLT,Functional,High,Manual,2026-04-30,2026-04-30
+TC-00136,Verify GA cutover runbook - validation,WI-0089,COMP-ANLT,Regression,Medium,Automated,2026-04-28,2026-05-08
+TC-00137,Verify Tier benefits display - edge cases,WI-0090,COMP-WEB,Functional,High,Manual,2026-04-27,2026-04-27
+TC-00138,Verify Loyalty points earn - validation,WI-0093,COMP-LOYAL,Functional,Low,Manual,2026-04-29,2026-04-29
+TC-00139,Verify Discount rounding fix - basket totals,WI-0095,COMP-WEB,Functional,Medium,Manual,2026-04-28,2026-04-28
+TC-00140,Verify Discount rounding fix - basket totals,WI-0095,COMP-WEB,Regression,Low,Automated,2026-04-29,2026-05-08
+TC-00141,Verify Birthday offers - harden,WI-0096,COMP-LOYAL,Functional,Medium,Manual,2026-05-11,2026-05-11
+TC-00142,Verify Birthday offers - harden,WI-0096,COMP-LOYAL,Regression,High,Automated,2026-05-12,2026-05-22
+TC-00143,Verify GA cutover runbook - validation,WI-0097,COMP-PLAT,Functional,Low,Manual,2026-05-12,2026-05-12
+TC-00144,Verify GA cutover runbook - validation,WI-0097,COMP-PLAT,Regression,Medium,Automated,2026-05-15,2026-05-18
+TC-00145,Verify GA cutover runbook - validation,WI-0097,COMP-PLAT,Integration,High,Automated,2026-05-14,2026-05-18
+TC-00146,Verify Load test to 2x peak - integrate,WI-0098,COMP-ANLT,Functional,High,Manual,2026-05-14,2026-05-14
+TC-00147,Verify Load test to 2x peak - integrate,WI-0098,COMP-ANLT,Regression,High,Automated,2026-05-13,2026-05-19
+TC-00148,Verify Recommendations widget - harden,WI-0099,COMP-PLAT,Functional,Medium,Manual,2026-05-15,2026-05-15
+TC-00149,Verify Recommendations widget - harden,WI-0099,COMP-PLAT,Regression,High,Automated,2026-05-11,2026-06-02
+TC-00150,Verify Recommendations widget - harden,WI-0099,COMP-PLAT,Integration,Medium,Automated,2026-05-11,2026-05-19
+TC-00151,Verify Bundle discounts - harden,WI-0100,COMP-WEB,Functional,High,Manual,2026-05-15,2026-05-15
+TC-00152,Verify Bundle discounts - harden,WI-0100,COMP-WEB,Regression,High,Automated,2026-05-15,2026-05-27
+TC-00153,Verify Bundle discounts - harden,WI-0100,COMP-WEB,Integration,Medium,Automated,2026-05-14,2026-05-19
+TC-00154,Verify Sales dashboard for merchandisers - validation,WI-0101,COMP-WEB,Functional,Medium,Manual,2026-05-13,2026-05-13
+TC-00155,Verify Personalised home banners - API,WI-0102,COMP-WEB,Functional,Low,Manual,2026-05-15,2026-05-15
+TC-00156,Verify Personalised home banners - API,WI-0102,COMP-WEB,Regression,High,Automated,2026-05-14,2026-05-20
+TC-00157,Verify Load test to 2x peak - extend,WI-0103,COMP-PLAT,Functional,Medium,Manual,2026-05-13,2026-05-13
+TC-00158,Verify Load test to 2x peak - extend,WI-0103,COMP-PLAT,Regression,Medium,Candidate for automation,2026-05-11,2026-05-11
+TC-00159,Verify Promotion rules engine - build,WI-0106,COMP-LOYAL,Functional,Medium,Manual,2026-05-25,2026-05-25
+TC-00160,Verify Promotion rules engine - build,WI-0106,COMP-LOYAL,Integration,Medium,Candidate for automation,2026-05-28,2026-05-28
+TC-00161,Verify Sales dashboard for merchandisers - extend,WI-0107,COMP-WEB,Functional,Medium,Manual,2026-05-26,2026-05-26
+TC-00162,Verify Sales dashboard for merchandisers - extend,WI-0107,COMP-WEB,Regression,High,Automated,2026-05-29,2026-06-18
+TC-00163,Verify Core Web Vitals optimisation - integrate,WI-0109,COMP-ANLT,Functional,Low,Manual,2026-05-27,2026-05-27
+TC-00164,Verify Core Web Vitals optimisation - integrate,WI-0109,COMP-ANLT,Regression,Medium,Automated,2026-05-25,2026-06-05
+TC-00165,Verify Load test to 2x peak - API,WI-0110,COMP-WEB,Functional,High,Manual,2026-05-25,2026-05-25
+TC-00166,Verify Tier benefits display - harden,WI-0112,COMP-LOYAL,Functional,Medium,Manual,2026-05-26,2026-05-26
+TC-00167,Verify Load test to 2x peak - build,WI-0113,COMP-PLAT,Functional,Low,Manual,2026-05-28,2026-05-28
+TC-00168,Verify Load test to 2x peak - API,WI-0114,COMP-ANLT,Functional,Low,Manual,2026-06-08,2026-06-08
+TC-00169,Verify Load test to 2x peak - API,WI-0114,COMP-ANLT,Regression,Medium,Automated,2026-06-10,2026-06-16
+TC-00170,Verify Birthday offers - harden,WI-0116,COMP-WEB,Functional,Low,Manual,2026-06-10,2026-06-10
+TC-00171,Verify Birthday offers - harden,WI-0116,COMP-WEB,Regression,Medium,Candidate for automation,2026-06-08,2026-06-08
+TC-00172,Verify Member-only pricing - extend,WI-0117,COMP-LOYAL,Functional,Low,Manual,2026-06-11,2026-06-11
+TC-00173,Verify Member-only pricing - extend,WI-0117,COMP-LOYAL,Regression,Medium,Automated,2026-06-12,2026-06-15
+TC-00174,Verify Loyalty points redeem at checkout - integrate,WI-0118,COMP-LOYAL,Functional,Low,Manual,2026-06-08,2026-06-08
+TC-00175,Verify Loyalty points redeem at checkout - integrate,WI-0118,COMP-LOYAL,Integration,Medium,Automated,2026-06-08,2026-06-18
+TC-00176,Verify Sales dashboard for merchandisers - build,WI-0119,COMP-PLAT,Functional,High,Manual,2026-06-09,2026-06-09
+TC-00177,Verify Sales dashboard for merchandisers - build,WI-0119,COMP-PLAT,Regression,High,Candidate for automation,2026-06-12,2026-06-12
+TC-00178,Verify Tier benefits display - extend,WI-0120,COMP-WEB,Functional,Low,Manual,2026-06-12,2026-06-12
+TC-00179,Verify Tier benefits display - extend,WI-0120,COMP-WEB,Regression,Medium,Automated,2026-06-09,2026-06-15
+TC-00180,Verify GA cutover runbook - harden,WI-0121,COMP-ANLT,Functional,Low,Manual,2026-06-08,2026-06-08
+TC-00181,Verify GA cutover runbook - harden,WI-0121,COMP-ANLT,Regression,Low,Automated,2026-06-11,2026-06-15
+TC-00182,Verify GA cutover runbook - harden,WI-0121,COMP-ANLT,Integration,Medium,Automated,2026-06-12,2026-06-17
+TC-00183,Verify CDN & caching tuning - validation,WI-0122,COMP-ANLT,Functional,Low,Manual,2026-06-09,2026-06-09

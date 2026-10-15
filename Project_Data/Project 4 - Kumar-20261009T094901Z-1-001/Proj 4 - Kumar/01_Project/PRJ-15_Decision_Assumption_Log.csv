@@ -1,0 +1,5 @@
+entry_id,entry_type,description,decided_by,decision_date,impact,validated_flag,status
+DA-01,Assumption,Client would provide production-equivalent bureau sandbox from Sprint 1,EMP-100,2025-09-01,Medium,No - sandbox access delayed (see DEP-01),Invalidated
+DA-02,Decision,Use rules-engine based underwriting for MVP instead of ML scoring model,EMP-103,2025-09-15,High,Yes,Active
+DA-03,Assumption,RBI KYC/AML rules would remain stable through the project,EMP-102,2025-09-01,High,No - regulatory change mid-project (CR-001),Invalidated
+DA-04,Decision,Prioritize automation of disbursement/payment regression suite after Release 2 escape,EMP-109,2026-01-12,High,Yes,Active

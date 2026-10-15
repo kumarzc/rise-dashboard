@@ -1,0 +1,7 @@
+survey_date,team_id,respondent_count,engagement_score,workload_score,clarity_score,manager_score,top_concerns
+2026-01-30,TEAM-SS-01,11,4.2,4.0,4.3,4.3,None significant
+2026-02-27,TEAM-SS-01,12,3.9,3.6,3.8,4.1,Waiting on client SSO tenant; late scope adds
+2026-03-27,TEAM-SS-01,11,4.2,4.0,4.2,4.3,None significant
+2026-04-24,TEAM-SS-01,12,3.6,3.2,3.7,4.0,Overtime during REL-02 hardening; perf test pressure
+2026-05-22,TEAM-SS-01,11,4.0,3.8,4.0,4.2,Backfill ramp-up; promo rules complexity
+2026-06-19,TEAM-SS-01,10,4.4,4.1,4.4,4.4,None significant

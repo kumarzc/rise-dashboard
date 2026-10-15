@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kaitiaki — one-pager</title>
+<style>
+  :root {
+    --ink: #1c1914;
+    --paper: #f3eee4;
+    --rule: #c9bfae;
+    --teal: #143f39;
+    --teal-2: #1f5c53;
+    --amber: #c45c26;
+    --green: #2f6b45;
+    --red: #9b2335;
+    --muted: #6b6458;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font: 13px/1.4 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    padding: 18px 22px 14px;
+  }
+  @page { size: A4 landscape; margin: 10mm; }
+  .page {
+    height: 100%;
+    display: grid;
+    grid-template-rows: auto auto 1fr auto auto;
+    gap: 10px;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+  header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    border-bottom: 3px solid var(--ink);
+    padding-bottom: 8px;
+  }
+  .kicker { font: 600 10px/1 ui-sans-serif, system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--teal); }
+  h1 { margin: 2px 0 0; font-size: 34px; letter-spacing: -.02em; font-weight: 700; }
+  .sub { color: var(--muted); font-size: 13px; }
+  .rag {
+    font: 700 12px/1 ui-sans-serif, system-ui, sans-serif;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    background: var(--amber);
+    color: #fff;
+    padding: 10px 14px;
+    align-self: start;
+  }
+  .kpis {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+  }
+  .kpi {
+    border: 1px solid var(--rule);
+    padding: 8px 10px 7px;
+    background: #faf7f0;
+  }
+  .kpi b { display: block; font: 700 18px/1.1 ui-sans-serif, system-ui, sans-serif; letter-spacing: -.03em; }
+  .kpi span { font: 600 9px/1.2 ui-sans-serif, system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .mid {
+    display: grid;
+    grid-template-columns: 1.35fr .9fr .9fr;
+    gap: 16px;
+    min-height: 0;
+  }
+  h2 {
+    font: 700 11px/1 ui-sans-serif, system-ui, sans-serif;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--teal);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 4px;
+    margin: 0 0 8px;
+  }
+  p { margin: 0 0 8px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  th, td { text-align: left; padding: 3px 6px 3px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font: 600 9px/1 ui-sans-serif, system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .dot { font-weight: 700; }
+  .dot.a { color: var(--amber); }
+  .dot.g { color: var(--green); }
+  .dot.r { color: var(--red); }
+  .counts {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 8px;
+    border-top: 2px solid var(--ink);
+    padding-top: 8px;
+  }
+  .counts div { text-align: center; }
+  .counts b { display: block; font: 700 20px/1 ui-sans-serif, system-ui, sans-serif; }
+  .counts span { font: 600 9px/1.2 ui-sans-serif, system-ui, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    font: 11px/1.35 ui-sans-serif, system-ui, sans-serif;
+    color: var(--muted);
+    border-top: 1px solid var(--rule);
+    padding-top: 6px;
+  }
+  footer a { color: var(--teal-2); }
+  .live { color: var(--ink); }
+  .live strong { color: var(--red); }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div>
+      <div class="kicker">Trident Media · Privacy Office · AI CoE · Sprint 7 of 13</div>
+      <h1>Project Kaitiaki</h1>
+      <div class="sub">Opt-out automation under the Privacy Act 2020 · 8 Jun – 4 Dec 2026 · as of 6 Sep 2026</div>
+    </div>
+    <div class="rag">RAG Amber</div>
+  </header>
+
+  <section class="kpis">
+    <div class="kpi"><span>Envelope</span><b>500k</b></div>
+    <div class="kpi"><span>YTD actual</span><b>244.8k</b></div>
+    <div class="kpi"><span>EAC</span><b>499.2k</b></div>
+    <div class="kpi"><span>Team / FTE</span><b>10 · 9.2</b></div>
+    <div class="kpi"><span>Elapsed</span><b>50%</b></div>
+    <div class="kpi"><span>Complete (call)</span><b>~45%</b></div>
+    <div class="kpi"><span>Hours logged</span><b>4,818</b></div>
+  </section>
+
+  <section class="mid">
+    <div>
+      <h2>What this is</h2>
+      <p>Internal software to collapse a five-phase, 15-BU spreadsheet chase into an agentic workflow. Requesters email privacyoffice@trident.co.nz. The office has <strong>30 days</strong> to stop every Trident list mailing identity X. Target cycle time: a few days, with a human still sending the reply.</p>
+      <p>Design (M1) and intake MVP (M2) landed on date. Beta is the live fight: the first Salesforce write suppressed a <em>Commercial</em> lead, and the CRM freeze now blocks nzNews UAT. Manual process still runs in parallel — one case sat at day 22 this week.</p>
+      <p>On budget (EAC 800 under). Not late yet; <strong>M3 coverage</strong> is at risk. Quality Amber: classifier false positives and one Highest-severity UAT defect that a Sprint 6 retro already predicted.</p>
+    </div>
+    <div>
+      <h2>Milestones planned vs actual</h2>
+      <table>
+        <tr><th>MS</th><th>Plan</th><th>Actual / forecast</th></tr>
+        <tr><td>M1 Design</td><td>17 Jul</td><td>17 Jul · <span class="dot g">on time</span></td></tr>
+        <tr><td>M2 MVP</td><td>28 Aug</td><td>28 Aug · <span class="dot a">defects</span></td></tr>
+        <tr><td>M3 Beta</td><td>9 Oct</td><td>at risk · <span class="dot a">freeze</span></td></tr>
+        <tr><td>M4 Prod</td><td>20 Nov</td><td>holds if M3 ≤ 1 sprint</td></tr>
+        <tr><td>M5 Hand</td><td>4 Dec</td><td>holds</td></tr>
+      </table>
+      <p style="margin-top:8px">Stack: React, Node, Postgres, n8n, in-VPC classifier, AWS Auckland. 15 BUs; 3 connectors in UAT/build.</p>
+    </div>
+    <div>
+      <h2>Workstreams</h2>
+      <table>
+        <tr><th>Epic</th><th>RAG</th></tr>
+        <tr><td>KAI-1 Qualification</td><td><span class="dot a">Amber</span> FPs / te reo</td></tr>
+        <tr><td>KAI-2 Fan-out</td><td><span class="dot a">Amber</span> orch in S7</td></tr>
+        <tr><td>KAI-3 n8n BUs</td><td><span class="dot r">Red</span> KAI-71 + freeze</td></tr>
+        <tr><td>KAI-4 Closure</td><td><span class="dot g">Green</span> not started</td></tr>
+        <tr><td>KAI-5 Console</td><td><span class="dot a">Amber</span> matrix WIP</td></tr>
+      </table>
+      <p style="margin-top:8px">Top risk R-01 (15 systems) score 20. Open escalations: ESC-03 freeze, ESC-05 te reo gate. Steering 11 Sep.</p>
+    </div>
+  </section>
+
+  <section class="counts">
+    <div><b>55</b><span>JIRA issues</span></div>
+    <div><b>36</b><span>User stories</span></div>
+    <div><b>20</b><span>Bugs · 10 open</span></div>
+    <div><b>15</b><span>Issues · 12 open</span></div>
+    <div><b>5</b><span>Escalations</span></div>
+    <div><b>7</b><span>Risks</span></div>
+    <div><b>8</b><span>Decisions</span></div>
+    <div><b>4</b><span>Retros (s1,3,4,6)</span></div>
+  </section>
+
+  <footer>
+    <div class="live"><strong>Live:</strong> KAI-71 wrong-BU suppress — Helen Croft halted UAT. Option A: 48h write window week of 14 Sep. Option B: M3 at 6/15 BUs.</div>
+    <div>Artifacts: <a href="artifacts/INDEX.md">INDEX.md</a> · 32 files · 33,530 LOC incl. tests · coverage 72%</div>
+  </footer>
+</div>
+</body>
+</html>

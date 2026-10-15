@@ -1,0 +1,130 @@
+work_item_id,project_id,item_type,parent_id,epic_id,title,priority_rank,story_points,business_value,status,created_date,sprint_id,assignee_id,component_id,labels,planned_release_id
+WI-0001,PRJ-SS01,Story,EPIC-09-F1,EPIC-09,AWS landing zone (IaC) - build,P2-High,3,Critical,Done,2025-12-21,SPR-01,EMP-205,COMP-PLAT,api,REL-01
+WI-0002,PRJ-SS01,Spike,EPIC-09-F3,EPIC-09,QA/Staging environments - edge cases,P3-Medium,3,Critical,Done,2025-12-17,SPR-01,EMP-207,COMP-PLAT,api,REL-01
+WI-0003,PRJ-SS01,Story,EPIC-09-F3,EPIC-09,QA/Staging environments - edge cases,P1-Critical,8,Critical,Done,2025-12-20,SPR-01,EMP-205,COMP-PLAT,api,REL-01
+WI-0004,PRJ-SS01,Story,EPIC-09-F4,EPIC-09,Observability dashboards - edge cases,P1-Critical,8,Critical,Done,2025-12-17,SPR-01,EMP-207,COMP-PLAT,security,REL-01
+WI-0005,PRJ-SS01,Story,EPIC-03-F2,EPIC-03,Azure AD B2C SSO login - edge cases,P1-Critical,2,High,Done,2025-12-18,SPR-01,EMP-204,COMP-WEB,performance,REL-01
+WI-0006,PRJ-SS01,Story,EPIC-01-F10,EPIC-01,SEO metadata - extend,P2-High,5,High,Done,2026-01-02,SPR-02,EMP-204,COMP-CAT,ui,REL-01
+WI-0007,PRJ-SS01,Story,EPIC-01-F3,EPIC-01,Faceted search filters - build,P2-High,8,High,Done,2026-01-01,SPR-01,EMP-207,COMP-WEB,integration,REL-01
+WI-0008,PRJ-SS01,Story,EPIC-09-F5,EPIC-09,Secrets management - API,P1-Critical,3,Critical,Done,2025-12-29,SPR-01,EMP-204,COMP-PLAT,integration,REL-01
+WI-0009,PRJ-SS01,Spike,EPIC-09-F5,EPIC-09,Secrets management - validation,P3-Medium,3,Critical,Done,2025-12-28,SPR-01,EMP-203,COMP-PLAT,ui,REL-01
+WI-0010,PRJ-SS01,Story,EPIC-02-F2,EPIC-02,Mini-cart drawer - edge cases,P1-Critical,3,Critical,Done,2025-12-31,SPR-02,EMP-204,COMP-CART,integration,REL-01
+WI-0011,PRJ-SS01,Story,EPIC-03-F2,EPIC-03,Azure AD B2C SSO login - UI,P1-Critical,5,High,Done,2025-12-31,SPR-02,EMP-204,COMP-WEB,customer-facing,REL-01
+WI-0012,PRJ-SS01,Story,EPIC-02-F8,EPIC-02,Promo code entry (UI) - validation,P3-Medium,8,Critical,Done,2026-01-10,SPR-02,EMP-206,COMP-CART,integration,REL-01
+WI-0013,PRJ-SS01,Story,EPIC-03-F1,EPIC-03,Customer registration - extend,P4-Low,2,High,Done,2026-01-16,SPR-02,EMP-206,COMP-ACCT,ui,REL-01
+WI-0014,PRJ-SS01,Task,EPIC-02-F3,EPIC-02,Update cart quantities - build,P2-High,5,Critical,Done,2026-01-09,SPR-02,EMP-204,COMP-CART,integration,REL-01
+WI-0015,PRJ-SS01,Story,EPIC-01-F3,EPIC-01,Faceted search filters - validation,P2-High,8,High,Done,2026-01-03,SPR-02,EMP-206,COMP-CAT,customer-facing,REL-01
+WI-0016,PRJ-SS01,Task,EPIC-02-F7,EPIC-02,Guest cart merge on login - build,P2-High,1,Critical,Done,2026-01-02,SPR-02,EMP-206,COMP-WEB,api,REL-01
+WI-0017,PRJ-SS01,Story,EPIC-01-F4,EPIC-01,Search autocomplete - build,P3-Medium,3,High,Done,2026-01-06,SPR-03,EMP-205,COMP-WEB,performance,REL-01
+WI-0018,PRJ-SS01,Task,EPIC-02-F6,EPIC-02,Cart price recalculation - build,P3-Medium,3,Critical,Done,2026-01-02,SPR-02,EMP-205,COMP-WEB,performance,REL-01
+WI-0019,PRJ-SS01,Story,EPIC-02-F6,EPIC-02,Cart price recalculation - integrate,P3-Medium,3,Critical,Done,2026-01-24,SPR-03,EMP-207,COMP-WEB,ui,REL-01
+WI-0020,PRJ-SS01,Task,EPIC-09-F6,EPIC-09,Blue-green deploy pipeline - integrate,P1-Critical,5,Critical,Done,2026-01-13,SPR-03,EMP-210,COMP-PLAT,ui,REL-01
+WI-0021,PRJ-SS01,Story,EPIC-09-F4,EPIC-09,Observability dashboards - integrate,P4-Low,5,Critical,Done,2026-01-23,SPR-03,EMP-204,COMP-PLAT,integration,REL-01
+WI-0022,PRJ-SS01,Story,EPIC-01-F5,EPIC-01,Product image zoom - API,P4-Low,3,High,Done,2026-01-30,SPR-03,EMP-207,COMP-WEB,security,REL-01
+WI-0023,PRJ-SS01,Task,EPIC-09-F6,EPIC-09,Blue-green deploy pipeline - UI,P4-Low,5,Critical,Done,2026-01-14,SPR-03,EMP-210,COMP-PLAT,performance,REL-01
+WI-0024,PRJ-SS01,Story,EPIC-03-F6,EPIC-03,Marketing consent preferences (UK GDPR) - API,P2-High,5,High,Done,2026-01-17,SPR-03,EMP-207,COMP-ACCT,performance,REL-01
+WI-0025,PRJ-SS01,Story,EPIC-01-F3,EPIC-01,Faceted search filters - build,P4-Low,5,High,Done,2026-01-22,SPR-03,EMP-207,COMP-CAT,ui,REL-01
+WI-0026,PRJ-SS01,Story,EPIC-02-F6,EPIC-02,Cart price recalculation - build,P3-Medium,3,Critical,Done,2026-01-28,SPR-03,EMP-205,COMP-WEB,security,REL-01
+WI-0027,PRJ-SS01,Task,EPIC-02-F9,EPIC-02,Delivery estimate in cart - integrate,P3-Medium,2,Critical,Done,2026-01-22,SPR-04,EMP-206,COMP-CART,customer-facing,REL-01
+WI-0028,PRJ-SS01,Spike,EPIC-03-F1,EPIC-03,Customer registration - UI,P2-High,3,High,Done,2026-01-24,SPR-03,EMP-203,COMP-WEB,performance,REL-01
+WI-0029,PRJ-SS01,Story,EPIC-01-F2,EPIC-01,Product detail page - validation,P3-Medium,5,High,Done,2026-01-20,SPR-03,EMP-205,COMP-WEB,ui,REL-01
+WI-0030,PRJ-SS01,Story,EPIC-03-F5,EPIC-03,Order history view - validation,P1-Critical,3,High,Done,2026-01-17,SPR-03,EMP-207,COMP-WEB,security,REL-01
+WI-0031,PRJ-SS01,Story,EPIC-02-F9,EPIC-02,WCAG 2.2 AA fixes - cart & PDP,P1-Critical,3,Critical,Done,2026-02-05,SPR-03,EMP-206,COMP-WEB,"added-mid-sprint,CR-003,accessibility",REL-01
+WI-0032,PRJ-SS01,Task,EPIC-09-F1,EPIC-09,AWS landing zone (IaC) - UI,P4-Low,5,Critical,Done,2026-01-29,SPR-06,EMP-210,COMP-PLAT,descoped-from-SPR-04,REL-01
+WI-0033,PRJ-SS01,Story,EPIC-03-F5,EPIC-03,Order history view - edge cases,P4-Low,5,High,Done,2026-02-06,SPR-04,EMP-205,COMP-ACCT,performance,REL-01
+WI-0034,PRJ-SS01,Story,EPIC-02-F1,EPIC-02,Add to cart - extend,P3-Medium,5,Critical,Done,2026-02-07,SPR-04,EMP-206,COMP-WEB,customer-facing,REL-01
+WI-0035,PRJ-SS01,Story,EPIC-09-F1,EPIC-09,AWS landing zone (IaC) - harden,P3-Medium,3,Critical,Done,2026-02-08,SPR-04,EMP-206,COMP-PLAT,api,REL-01
+WI-0036,PRJ-SS01,Story,EPIC-03-F5,EPIC-03,Order history view - API,P2-High,3,High,Done,2026-02-07,SPR-04,EMP-207,COMP-ACCT,customer-facing,REL-01
+WI-0037,PRJ-SS01,Story,EPIC-03-F5,EPIC-03,Order history view - build,P3-Medium,1,High,Done,2026-02-09,SPR-04,EMP-207,COMP-WEB,integration,REL-01
+WI-0038,PRJ-SS01,Story,EPIC-09-F1,EPIC-09,AWS landing zone (IaC) - API,P3-Medium,3,Critical,Done,2026-02-13,SPR-06,EMP-206,COMP-PLAT,performance,REL-01
+WI-0039,PRJ-SS01,Story,EPIC-03-F2,EPIC-03,Azure AD B2C SSO login - extend,P4-Low,1,High,Done,2026-02-11,SPR-04,EMP-205,COMP-WEB,ui,REL-01
+WI-0040,PRJ-SS01,Story,EPIC-03-F6,EPIC-03,Marketing consent preferences (UK GDPR) - extend,P1-Critical,2,High,Done,2026-01-29,SPR-04,EMP-207,COMP-WEB,integration,REL-01
+WI-0041,PRJ-SS01,Task,EPIC-01-F6,EPIC-01,Sort by price/popularity - UI,P3-Medium,8,High,Done,2026-01-27,SPR-04,EMP-207,COMP-CAT,customer-facing,REL-01
+WI-0042,PRJ-SS01,Story,EPIC-09-F6,EPIC-09,Blue-green deploy pipeline - integrate,P2-High,5,Critical,Done,2026-02-13,SPR-04,EMP-204,COMP-PLAT,security,REL-01
+WI-0043,PRJ-SS01,Tech Debt,EPIC-02-F9,EPIC-02,Delivery estimate in cart - extend,P3-Medium,3,Critical,Done,2026-02-13,SPR-04,EMP-207,COMP-WEB,security,REL-01
+WI-0044,PRJ-SS01,Story,EPIC-03-F4,EPIC-03,Stub IdP for SSO while client B2C tenant pending,P1-Critical,3,High,Done,2026-02-20,SPR-04,EMP-204,COMP-WEB,"added-mid-sprint,dependency-workaround",REL-01
+WI-0045,PRJ-SS01,Story,EPIC-03-F1,EPIC-03,Stub IdP for SSO while client B2C tenant pending,P2-High,3,High,Done,2026-02-22,SPR-04,EMP-206,COMP-WEB,"added-mid-sprint,dependency-workaround",REL-01
+WI-0046,PRJ-SS01,Story,EPIC-06-F5,EPIC-06,Inventory sync job - API,P3-Medium,8,High,Done,2026-02-17,SPR-05,EMP-207,COMP-WEB,ui,REL-02
+WI-0047,PRJ-SS01,Spike,EPIC-04-F8,EPIC-04,Refund API - validation,P1-Critical,3,Critical,Done,2026-02-16,SPR-05,EMP-206,COMP-PAY,security,REL-02
+WI-0048,PRJ-SS01,Tech Debt,EPIC-05-F3,EPIC-05,Cancellation workflow - integrate,P4-Low,8,Critical,Done,2026-02-13,SPR-05,EMP-204,COMP-OMS,ui,REL-02
+WI-0049,PRJ-SS01,Story,EPIC-06-F5,EPIC-06,Inventory sync job - edge cases,P2-High,8,High,Done,2026-02-13,SPR-05,EMP-207,COMP-WEB,integration,REL-02
+WI-0050,PRJ-SS01,Tech Debt,EPIC-05-F6,EPIC-05,OMS error queue & replay - build,P2-High,5,Critical,Done,2026-02-15,SPR-05,EMP-205,COMP-OMS,security,REL-02
+WI-0051,PRJ-SS01,Story,EPIC-06-F4,EPIC-06,Reserve-in-store hold - integrate,P3-Medium,5,High,Done,2026-02-16,SPR-05,EMP-204,COMP-INV,security,REL-02
+WI-0052,PRJ-SS01,Story,EPIC-06-F1,EPIC-06,Store stock lookup - extend,P1-Critical,5,High,Done,2026-03-13,SPR-06,EMP-206,COMP-INV,api,REL-02
+WI-0053,PRJ-SS01,Story,EPIC-04-F3,EPIC-04,Card payment via PSP (tokenised) - edge cases,P1-Critical,5,Critical,Done,2026-03-02,SPR-06,EMP-206,COMP-WEB,security,REL-02
+WI-0054,PRJ-SS01,Story,EPIC-05-F3,EPIC-05,Cancellation workflow - extend,P1-Critical,5,Critical,Done,2026-03-06,SPR-06,EMP-206,COMP-OMS,api,REL-02
+WI-0055,PRJ-SS01,Story,EPIC-04-F6,EPIC-04,Order confirmation page - edge cases,P1-Critical,1,Critical,Done,2026-03-06,SPR-06,EMP-206,COMP-WEB,api,REL-02
+WI-0056,PRJ-SS01,Story,EPIC-06-F1,EPIC-06,Store stock lookup - integrate,P2-High,3,High,Done,2026-03-10,SPR-06,EMP-204,COMP-WEB,api,REL-02
+WI-0057,PRJ-SS01,Story,EPIC-06-F3,EPIC-06,Store picker map - extend,P2-High,5,High,Done,2026-03-05,SPR-06,EMP-205,COMP-WEB,security,REL-02
+WI-0058,PRJ-SS01,Story,EPIC-05-F4,EPIC-05,Returns initiation - harden,P3-Medium,5,Critical,Done,2026-02-24,SPR-06,EMP-207,COMP-OMS,integration,REL-02
+WI-0059,PRJ-SS01,Tech Debt,EPIC-04-F2,EPIC-04,Delivery option selection - harden,P4-Low,3,Critical,Done,2026-03-08,SPR-08,EMP-206,COMP-PAY,performance,REL-02
+WI-0060,PRJ-SS01,Story,EPIC-06-F1,EPIC-06,Store stock lookup - validation,P2-High,3,High,Done,2026-03-11,SPR-07,EMP-205,COMP-WEB,ui,REL-02
+WI-0061,PRJ-SS01,Story,EPIC-06-F6,EPIC-06,Store associate pick list - edge cases,P2-High,5,High,Done,2026-03-20,SPR-07,EMP-205,COMP-INV,performance,REL-02
+WI-0062,PRJ-SS01,Story,EPIC-06-F6,EPIC-06,Store associate pick list - integrate,P3-Medium,2,High,Done,2026-03-10,SPR-07,EMP-207,COMP-INV,api,REL-02
+WI-0063,PRJ-SS01,Spike,EPIC-06-F1,EPIC-06,Store stock lookup - validation,P1-Critical,2,High,Done,2026-03-12,SPR-07,EMP-204,COMP-WEB,ui,REL-02
+WI-0064,PRJ-SS01,Story,EPIC-04-F1,EPIC-04,Checkout address step - extend,P4-Low,3,Critical,Done,2026-03-25,SPR-07,EMP-206,COMP-WEB,security,REL-02
+WI-0065,PRJ-SS01,Tech Debt,EPIC-05-F3,EPIC-05,Cancellation workflow - UI,P3-Medium,1,Critical,Done,2026-03-23,SPR-07,EMP-205,COMP-OMS,customer-facing,REL-02
+WI-0066,PRJ-SS01,Story,EPIC-04-F6,EPIC-04,Order confirmation page - validation,P3-Medium,2,Critical,Done,2026-03-11,SPR-07,EMP-204,COMP-PAY,integration,REL-02
+WI-0067,PRJ-SS01,Story,EPIC-05-F6,EPIC-05,OMS error queue & replay - API,P4-Low,3,Critical,Done,2026-03-16,SPR-07,EMP-204,COMP-OMS,customer-facing,REL-02
+WI-0068,PRJ-SS01,Story,EPIC-05-F5,EPIC-05,Shipment tracking notifications - integrate,P3-Medium,5,Critical,Done,2026-03-15,SPR-07,EMP-206,COMP-OMS,security,REL-02
+WI-0069,PRJ-SS01,Story,EPIC-06-F6,EPIC-06,Store associate pick list - API,P2-High,5,High,Done,2026-03-11,SPR-07,EMP-206,COMP-INV,api,REL-02
+WI-0070,PRJ-SS01,Story,EPIC-05-F3,EPIC-05,Cancellation workflow - edge cases,P2-High,3,Critical,Done,2026-03-16,SPR-07,EMP-204,COMP-OMS,ui,REL-02
+WI-0071,PRJ-SS01,Task,EPIC-04-F1,EPIC-04,Checkout address step - validation,P2-High,2,Critical,Done,2026-03-20,SPR-07,EMP-206,COMP-WEB,ui,REL-02
+WI-0072,PRJ-SS01,Story,EPIC-04-F9,EPIC-04,Pay-in-3 BNPL option - validation,P3-Medium,3,Critical,Done,2026-03-10,SPR-07,EMP-204,COMP-WEB,integration,REL-02
+WI-0073,PRJ-SS01,Story,EPIC-06-F5,EPIC-06,Inventory sync job - harden,P3-Medium,2,High,Done,2026-04-05,SPR-07,EMP-207,COMP-INV,added-mid-sprint,REL-02
+WI-0074,PRJ-SS01,Story,EPIC-06-F2,EPIC-06,Click-and-collect slot booking - validation,P4-Low,2,High,Done,2026-04-06,SPR-09,EMP-205,COMP-INV,performance,REL-02
+WI-0075,PRJ-SS01,Spike,EPIC-06-F2,EPIC-06,Click-and-collect slot booking - API,P3-Medium,3,High,Done,2026-03-26,SPR-08,EMP-212,COMP-WEB,security,REL-02
+WI-0076,PRJ-SS01,Story,EPIC-04-F2,EPIC-04,Delivery option selection - harden,P3-Medium,8,Critical,Done,2026-03-25,SPR-08,EMP-206,COMP-PAY,api,REL-02
+WI-0077,PRJ-SS01,Story,EPIC-05-F2,EPIC-05,Order status sync - API,P3-Medium,5,Critical,Done,2026-03-29,SPR-08,EMP-207,COMP-OMS,security,REL-02
+WI-0078,PRJ-SS01,Story,EPIC-05-F3,EPIC-05,Cancellation workflow - API,P1-Critical,3,Critical,Done,2026-03-28,SPR-08,EMP-204,COMP-OMS,integration,REL-02
+WI-0079,PRJ-SS01,Story,EPIC-06-F2,EPIC-06,Click-and-collect slot booking - build,P4-Low,5,High,Done,2026-04-01,SPR-10,EMP-207,COMP-WEB,descoped-from-SPR-08,REL-02
+WI-0080,PRJ-SS01,Task,EPIC-05-F3,EPIC-05,Cancellation workflow - edge cases,P3-Medium,5,Critical,Done,2026-03-26,SPR-08,EMP-212,COMP-OMS,ui,REL-02
+WI-0081,PRJ-SS01,Story,EPIC-04-F4,EPIC-04,3-D Secure 2 challenge flow - integrate,P3-Medium,5,Critical,Done,2026-03-29,SPR-08,EMP-205,COMP-PAY,api,REL-02
+WI-0082,PRJ-SS01,Story,EPIC-06-F1,EPIC-06,Store stock lookup - edge cases,P2-High,3,High,Done,2026-04-07,SPR-08,EMP-207,COMP-INV,customer-facing,REL-02
+WI-0083,PRJ-SS01,Story,EPIC-06-F4,EPIC-06,Reserve-in-store hold - edge cases,P1-Critical,2,High,Done,2026-03-25,SPR-09,EMP-207,COMP-WEB,ui,REL-02
+WI-0084,PRJ-SS01,Story,EPIC-06-F2,EPIC-06,Click-and-collect slot booking - build,P2-High,3,High,Done,2026-04-07,SPR-08,EMP-206,COMP-WEB,security,REL-02
+WI-0085,PRJ-SS01,Story,EPIC-04-F10,EPIC-04,Pay-in-3 BNPL option - PSP integrate,P1-Critical,3,Critical,Done,2026-04-17,SPR-08,EMP-207,COMP-WEB,"added-mid-sprint,CR-001,bnpl",REL-02
+WI-0086,PRJ-SS01,Story,EPIC-04-F5,EPIC-04,Pay-in-3 BNPL option - checkout UI,P1-Critical,2,Critical,Done,2026-04-17,SPR-08,EMP-205,COMP-PAY,"added-mid-sprint,CR-001,bnpl",REL-02
+WI-0087,PRJ-SS01,Story,EPIC-04-F3,EPIC-04,Pay-in-3 BNPL option - refunds,P1-Critical,3,Critical,Done,2026-04-16,SPR-09,EMP-212,COMP-PAY,"added-mid-sprint,CR-001,bnpl",REL-02
+WI-0088,PRJ-SS01,Task,EPIC-08-F8,EPIC-08,GA cutover runbook - API,P3-Medium,5,Medium,Done,2026-04-11,SPR-10,EMP-207,COMP-WEB,ui,REL-03
+WI-0089,PRJ-SS01,Story,EPIC-08-F8,EPIC-08,GA cutover runbook - validation,P3-Medium,8,Medium,Done,2026-04-11,SPR-09,EMP-207,COMP-ANLT,customer-facing,REL-03
+WI-0090,PRJ-SS01,Story,EPIC-07-F3,EPIC-07,Tier benefits display - edge cases,P4-Low,5,High,Done,2026-04-13,SPR-09,EMP-212,COMP-WEB,ui,REL-03
+WI-0091,PRJ-SS01,Spike,EPIC-08-F6,EPIC-08,Load test to 2x peak - integrate,P2-High,3,Medium,Done,2026-04-10,SPR-09,EMP-212,COMP-WEB,performance,REL-03
+WI-0092,PRJ-SS01,Tech Debt,EPIC-07-F2,EPIC-07,Loyalty points redeem at checkout - validation,P4-Low,3,High,Done,2026-04-16,SPR-09,EMP-207,COMP-WEB,performance,REL-03
+WI-0093,PRJ-SS01,Story,EPIC-07-F1,EPIC-07,Loyalty points earn - validation,P3-Medium,3,High,Done,2026-04-15,SPR-09,EMP-204,COMP-LOYAL,ui,REL-03
+WI-0094,PRJ-SS01,Spike,EPIC-08-F2,EPIC-08,Recommendations widget - UI,P2-High,3,Medium,Done,2026-04-19,SPR-09,EMP-204,COMP-PLAT,performance,REL-03
+WI-0095,PRJ-SS01,Story,EPIC-04-F6,EPIC-04,Discount rounding fix - basket totals,P1-Critical,3,Critical,Done,2026-04-29,SPR-09,EMP-204,COMP-WEB,"added-mid-sprint,hotfix,prod-defect",REL-02
+WI-0096,PRJ-SS01,Story,EPIC-07-F7,EPIC-07,Birthday offers - harden,P3-Medium,5,High,Done,2026-05-01,SPR-10,EMP-212,COMP-LOYAL,ui,REL-03
+WI-0097,PRJ-SS01,Story,EPIC-08-F8,EPIC-08,GA cutover runbook - validation,P2-High,2,Medium,Done,2026-04-29,SPR-10,EMP-204,COMP-PLAT,security,REL-03
+WI-0098,PRJ-SS01,Story,EPIC-08-F6,EPIC-08,Load test to 2x peak - integrate,P3-Medium,13,Medium,Done,2026-04-23,SPR-10,EMP-207,COMP-ANLT,security,REL-03
+WI-0099,PRJ-SS01,Story,EPIC-08-F2,EPIC-08,Recommendations widget - harden,P4-Low,5,Medium,Done,2026-05-01,SPR-10,EMP-204,COMP-PLAT,customer-facing,REL-03
+WI-0100,PRJ-SS01,Story,EPIC-07-F5,EPIC-07,Bundle discounts - harden,P2-High,2,High,Done,2026-04-27,SPR-10,EMP-204,COMP-WEB,integration,REL-03
+WI-0101,PRJ-SS01,Story,EPIC-08-F4,EPIC-08,Sales dashboard for merchandisers - validation,P2-High,3,Medium,Done,2026-05-03,SPR-11,EMP-212,COMP-WEB,customer-facing,REL-03
+WI-0102,PRJ-SS01,Story,EPIC-08-F3,EPIC-08,Personalised home banners - API,P2-High,1,Medium,Done,2026-04-25,SPR-10,EMP-207,COMP-WEB,integration,REL-03
+WI-0103,PRJ-SS01,Story,EPIC-08-F6,EPIC-08,Load test to 2x peak - extend,P2-High,5,Medium,Done,2026-04-22,SPR-10,EMP-204,COMP-PLAT,api,REL-03
+WI-0104,PRJ-SS01,Task,EPIC-08-F7,EPIC-08,Core Web Vitals optimisation - extend,P1-Critical,3,Medium,Done,2026-04-24,SPR-10,EMP-204,COMP-PLAT,api,REL-03
+WI-0105,PRJ-SS01,Tech Debt,EPIC-07-F2,EPIC-07,Loyalty points redeem at checkout - validation,P4-Low,2,High,To Do,2026-05-13,,EMP-205,COMP-WEB,descoped-post-GA,POST-GA
+WI-0106,PRJ-SS01,Story,EPIC-07-F4,EPIC-07,Promotion rules engine - build,P4-Low,8,High,Done,2026-05-11,SPR-11,EMP-212,COMP-LOYAL,integration,REL-03
+WI-0107,PRJ-SS01,Story,EPIC-08-F4,EPIC-08,Sales dashboard for merchandisers - extend,P2-High,8,Medium,Done,2026-05-22,SPR-11,EMP-212,COMP-WEB,performance,REL-03
+WI-0108,PRJ-SS01,Spike,EPIC-07-F5,EPIC-07,Bundle discounts - integrate,P1-Critical,3,High,Done,2026-05-08,SPR-11,EMP-203,COMP-LOYAL,ui,REL-03
+WI-0109,PRJ-SS01,Story,EPIC-08-F7,EPIC-08,Core Web Vitals optimisation - integrate,P4-Low,3,Medium,Done,2026-05-22,SPR-11,EMP-212,COMP-ANLT,ui,REL-03
+WI-0110,PRJ-SS01,Story,EPIC-08-F6,EPIC-08,Load test to 2x peak - API,P4-Low,8,Medium,Done,2026-05-14,SPR-11,EMP-204,COMP-WEB,api,REL-03
+WI-0111,PRJ-SS01,Task,EPIC-08-F1,EPIC-08,Clickstream event tracking - build,P3-Medium,5,Medium,Done,2026-05-10,SPR-11,EMP-205,COMP-WEB,api,REL-03
+WI-0112,PRJ-SS01,Story,EPIC-07-F3,EPIC-07,Tier benefits display - harden,P2-High,5,High,Done,2026-05-21,SPR-11,EMP-212,COMP-LOYAL,api,REL-03
+WI-0113,PRJ-SS01,Story,EPIC-08-F6,EPIC-08,Load test to 2x peak - build,P3-Medium,5,Medium,Done,2026-05-08,SPR-11,EMP-212,COMP-PLAT,customer-facing,REL-03
+WI-0114,PRJ-SS01,Story,EPIC-08-F6,EPIC-08,Load test to 2x peak - API,P3-Medium,8,Medium,Done,2026-05-23,SPR-12,EMP-204,COMP-ANLT,integration,REL-03
+WI-0115,PRJ-SS01,Task,EPIC-08-F2,EPIC-08,Recommendations widget - validation,P3-Medium,5,Medium,Done,2026-05-24,SPR-12,EMP-207,COMP-ANLT,customer-facing,REL-03
+WI-0116,PRJ-SS01,Story,EPIC-07-F7,EPIC-07,Birthday offers - harden,P3-Medium,5,High,Done,2026-05-28,SPR-12,EMP-204,COMP-WEB,ui,REL-03
+WI-0117,PRJ-SS01,Story,EPIC-07-F6,EPIC-07,Member-only pricing - extend,P1-Critical,8,High,Done,2026-05-31,SPR-12,EMP-207,COMP-LOYAL,ui,REL-03
+WI-0118,PRJ-SS01,Story,EPIC-07-F2,EPIC-07,Loyalty points redeem at checkout - integrate,P4-Low,3,High,Done,2026-06-02,SPR-12,EMP-212,COMP-LOYAL,performance,REL-03
+WI-0119,PRJ-SS01,Story,EPIC-08-F4,EPIC-08,Sales dashboard for merchandisers - build,P3-Medium,3,Medium,Done,2026-05-28,SPR-12,EMP-205,COMP-PLAT,integration,REL-03
+WI-0120,PRJ-SS01,Story,EPIC-07-F3,EPIC-07,Tier benefits display - extend,P3-Medium,3,High,Done,2026-06-02,SPR-12,EMP-204,COMP-WEB,api,REL-03
+WI-0121,PRJ-SS01,Story,EPIC-08-F8,EPIC-08,GA cutover runbook - harden,P4-Low,2,Medium,Done,2026-05-21,SPR-12,EMP-204,COMP-ANLT,performance,REL-03
+WI-0122,PRJ-SS01,Story,EPIC-08-F5,EPIC-08,CDN & caching tuning - validation,P1-Critical,5,Medium,Done,2026-05-31,SPR-12,EMP-205,COMP-ANLT,performance,REL-03
+WI-0123,PRJ-SS01,Task,EPIC-07-F7,EPIC-07,Birthday offers - validation,P2-High,5,High,Done,2026-06-04,SPR-12,EMP-205,COMP-LOYAL,customer-facing,REL-03
+WI-0124,PRJ-SS01,Task,EPIC-07-F5,EPIC-07,Bundle discounts - integrate,P4-Low,3,High,To Do,2026-05-20,,,COMP-WEB,post-GA,POST-GA
+WI-0125,PRJ-SS01,Story,EPIC-08-F2,EPIC-08,Recommendations widget - integrate,P3-Medium,2,Medium,To Do,2026-05-20,,,COMP-WEB,post-GA,POST-GA
+WI-0126,PRJ-SS01,Story,EPIC-07-F5,EPIC-07,Bundle discounts - API,P2-High,13,High,To Do,2026-05-20,,,COMP-LOYAL,post-GA,POST-GA
+WI-0127,PRJ-SS01,Story,EPIC-08-F2,EPIC-08,Recommendations widget - extend,P4-Low,5,Medium,To Do,2026-05-20,,,COMP-ANLT,post-GA,POST-GA
+WI-0128,PRJ-SS01,Story,EPIC-08-F5,EPIC-08,CDN & caching tuning - edge cases,P1-Critical,3,Medium,To Do,2026-05-20,,,COMP-WEB,post-GA,POST-GA
+WI-0129,PRJ-SS01,Story,EPIC-07-F7,EPIC-07,Birthday offers - edge cases,P4-Low,5,High,To Do,2026-05-20,,,COMP-WEB,post-GA,POST-GA

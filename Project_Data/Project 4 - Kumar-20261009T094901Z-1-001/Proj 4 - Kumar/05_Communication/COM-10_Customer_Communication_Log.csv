@@ -1,0 +1,39 @@
+interaction_id,interaction_date,channel,participant_ids,topic,initiated_by,sentiment,follow_up_required
+CC-0001,2025-09-03,Email,"EMP-100,Client Program Sponsor",Escalation follow-up,EMP-100,Positive,False
+CC-0002,2025-09-02,Call,"EMP-100,Client Program Sponsor",UAT coordination,EMP-100,Positive,False
+CC-0003,2025-09-21,Call,"EMP-100,Client Program Sponsor",Status update,EMP-100,Positive,False
+CC-0004,2025-09-24,Call,"EMP-100,Client Program Sponsor",UAT coordination,EMP-100,Positive,False
+CC-0005,2025-10-03,Email,"EMP-100,Client Program Sponsor",Status update,EMP-100,Positive,False
+CC-0006,2025-09-29,Email,"EMP-100,Client Program Sponsor",Release planning,EMP-100,Positive,False
+CC-0007,2025-10-27,Email,"EMP-100,Client Program Sponsor",Escalation follow-up,EMP-100,Neutral,True
+CC-0008,2025-10-27,Email,"EMP-100,Client Program Sponsor",Escalation follow-up,EMP-100,Neutral,True
+CC-0009,2025-10-21,Call,"EMP-100,Client Program Sponsor",Recovery plan review,EMP-100,Neutral,True
+CC-0010,2025-11-05,Call,"EMP-100,Client Program Sponsor",Release planning,EMP-100,Neutral,True
+CC-0011,2025-11-02,Email,"EMP-100,Client Program Sponsor",Release planning,EMP-100,Neutral,True
+CC-0012,2025-11-17,Call,"EMP-100,Client Program Sponsor",Recovery plan review,EMP-100,Neutral,True
+CC-0013,2025-11-26,Call,"EMP-100,Client Program Sponsor",Status update,EMP-100,Neutral,True
+CC-0014,2025-12-01,Call,"EMP-100,Client Program Sponsor",Status update,Client,Negative,True
+CC-0015,2025-12-10,Call,"EMP-100,Client Program Sponsor",Release planning,Client,Negative,True
+CC-0016,2025-12-10,Email,"EMP-100,Client Program Sponsor",Release planning,EMP-100,Negative,True
+CC-0017,2025-12-09,Email,"EMP-100,Client Program Sponsor",Escalation follow-up,EMP-100,Neutral,True
+CC-0018,2025-12-19,Call,"EMP-100,Client Program Sponsor",Status update,Client,Negative,True
+CC-0019,2025-12-21,Email,"EMP-100,Client Program Sponsor",Release planning,Client,Neutral,True
+CC-0020,2025-12-24,Call,"EMP-100,Client Program Sponsor",Release planning,Client,Negative,True
+CC-0021,2026-01-10,Email,"EMP-100,Client Program Sponsor",Recovery plan review,EMP-100,Negative,True
+CC-0022,2025-12-30,Call,"EMP-100,Client Program Sponsor",UAT coordination,Client,Negative,True
+CC-0023,2026-01-24,Email,"EMP-100,Client Program Sponsor",Recovery plan review,Client,Neutral,True
+CC-0024,2026-01-17,Email,"EMP-100,Client Program Sponsor",Release planning,Client,Neutral,True
+CC-0025,2026-01-24,Email,"EMP-100,Client Program Sponsor",Status update,Client,Negative,True
+CC-0026,2026-02-03,Call,"EMP-100,Client Program Sponsor",UAT coordination,EMP-100,Negative,True
+CC-0027,2026-01-21,Call,"EMP-100,Client Program Sponsor",Status update,Client,Negative,True
+CC-0028,2026-02-22,Call,"EMP-100,Client Program Sponsor",Status update,EMP-100,Neutral,True
+CC-0029,2026-02-24,Call,"EMP-100,Client Program Sponsor",Recovery plan review,EMP-100,Neutral,True
+CC-0030,2026-02-06,Email,"EMP-100,Client Program Sponsor",UAT coordination,EMP-100,Neutral,True
+CC-0031,2026-03-09,Email,"EMP-100,Client Program Sponsor",UAT coordination,EMP-100,Neutral,True
+CC-0032,2026-03-08,Call,"EMP-100,Client Program Sponsor",Status update,EMP-100,Neutral,True
+CC-0033,2026-03-11,Call,"EMP-100,Client Program Sponsor",Status update,EMP-100,Neutral,True
+CC-0034,2026-04-02,Email,"EMP-100,Client Program Sponsor",Escalation follow-up,EMP-100,Neutral,True
+CC-0035,2026-03-29,Email,"EMP-100,Client Program Sponsor",Status update,EMP-100,Neutral,True
+CC-0036,2026-04-03,Call,"EMP-100,Client Program Sponsor",Status update,EMP-100,Neutral,True
+CC-0037,2026-04-15,Email,"EMP-100,Client Program Sponsor",Escalation follow-up,EMP-100,Positive,False
+CC-0038,2026-04-05,Email,"EMP-100,Client Program Sponsor",Recovery plan review,EMP-100,Positive,False

@@ -1,0 +1,4 @@
+uat_cycle_id,release_id,planned_start,planned_end,actual_start,actual_end,scenarios_total,scenarios_passed,defects_raised,signoff_status,signoff_date,signed_by
+UAT-REL-01,REL-01,2025-10-21,2025-10-26,2025-10-25,2025-10-30,40,36,5,Signed off,2025-11-01,Client Business Owner (Meridian Trust Bank)
+UAT-REL-02,REL-02,2026-01-13,2026-01-18,2026-01-24,2026-02-05,40,29,14,Signed off with exceptions,2026-02-14,Client Business Owner (Meridian Trust Bank)
+UAT-REL-03,REL-03,2026-04-07,2026-04-12,2026-04-18,2026-04-23,40,37,6,Signed off,2026-04-26,Client Business Owner (Meridian Trust Bank)

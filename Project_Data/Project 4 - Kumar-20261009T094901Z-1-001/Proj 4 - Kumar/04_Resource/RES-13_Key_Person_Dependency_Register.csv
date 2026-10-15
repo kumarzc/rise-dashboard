@@ -1,0 +1,5 @@
+area_or_component_id,primary_owner_id,backup_owner_id,criticality,coverage_status
+COMP-BUREAU,EMP-104,,Critical,No backup - materialized as attrition risk (RSK-01)
+COMP-UNDERWRITE,EMP-103,EMP-105,Critical,Backup identified
+COMP-COMPLIANCE,EMP-102,,High,No backup
+COMP-DEVOPS,EMP-112,,High,No backup - single DevOps engineer on project

@@ -1,0 +1,36 @@
+feedback_id,sprint_id,stakeholder_id,feedback_type,description,resulting_backlog_item_id,priority
+FB-SPR-01-1,SPR-01,Client Product Owner,Positive,Asked for more granular compliance audit trail,WI-0239,Low
+FB-SPR-01-2,SPR-01,Client Product Owner,Positive,Flagged unclear error message copy,WI-0237,Low
+FB-SPR-02-1,SPR-02,Client Product Owner,Change request,Requested demo of disbursement retry fix,,High
+FB-SPR-02-2,SPR-02,Client Product Owner,Positive,Asked for more granular compliance audit trail,WI-0248,Low
+FB-SPR-03-1,SPR-03,Client Product Owner,Change request,Requested additional validation on income field,,High
+FB-SPR-03-2,SPR-03,Client Product Owner,Positive,Flagged unclear error message copy,,High
+FB-SPR-04-1,SPR-04,Client Product Owner,Clarification needed,Requested demo of disbursement retry fix,,High
+FB-SPR-04-2,SPR-04,Client Product Owner,UX suggestion,Asked for more granular compliance audit trail,,Low
+FB-SPR-04-3,SPR-04,Client Product Owner,Positive,Requested demo of disbursement retry fix,WI-0244,Low
+FB-SPR-05-1,SPR-05,Client Product Owner,Positive,Requested demo of disbursement retry fix,,High
+FB-SPR-05-2,SPR-05,Client Product Owner,UX suggestion,Asked for more granular compliance audit trail,WI-0115,Medium
+FB-SPR-05-3,SPR-05,Client Product Owner,UX suggestion,Requested additional validation on income field,WI-0118,Low
+FB-SPR-06-1,SPR-06,Client Product Owner,Clarification needed,Requested demo of disbursement retry fix,,Medium
+FB-SPR-06-2,SPR-06,Client Product Owner,Clarification needed,Requested additional validation on income field,,High
+FB-SPR-06-3,SPR-06,Client Product Owner,Clarification needed,Flagged unclear error message copy,,Low
+FB-SPR-06-4,SPR-06,Client Product Owner,UX suggestion,Flagged unclear error message copy,,Medium
+FB-SPR-07-1,SPR-07,Client Product Owner,Positive,Flagged unclear error message copy,WI-0097,Low
+FB-SPR-07-2,SPR-07,Client Product Owner,UX suggestion,Flagged unclear error message copy,,High
+FB-SPR-07-3,SPR-07,Client Product Owner,Clarification needed,Requested additional validation on income field,WI-0231,Low
+FB-SPR-07-4,SPR-07,Client Product Owner,Positive,Praised faster eKYC flow,,High
+FB-SPR-08-1,SPR-08,Client Product Owner,Change request,Praised faster eKYC flow,,High
+FB-SPR-08-2,SPR-08,Client Product Owner,Change request,Asked for more granular compliance audit trail,,High
+FB-SPR-08-3,SPR-08,Client Product Owner,Change request,Praised faster eKYC flow,,Low
+FB-SPR-08-4,SPR-08,Client Product Owner,Clarification needed,Flagged unclear error message copy,WI-0146,Medium
+FB-SPR-09-1,SPR-09,Client Product Owner,Change request,Praised faster eKYC flow,,High
+FB-SPR-09-2,SPR-09,Client Product Owner,Positive,Flagged unclear error message copy,,Low
+FB-SPR-09-3,SPR-09,Client Product Owner,Change request,Flagged unclear error message copy,WI-0205,High
+FB-SPR-10-1,SPR-10,Client Product Owner,Clarification needed,Requested demo of disbursement retry fix,,Medium
+FB-SPR-10-2,SPR-10,Client Product Owner,Change request,Asked for more granular compliance audit trail,WI-0183,Low
+FB-SPR-10-3,SPR-10,Client Product Owner,Change request,Requested additional validation on income field,,High
+FB-SPR-11-1,SPR-11,Client Product Owner,Positive,Flagged unclear error message copy,,High
+FB-SPR-11-2,SPR-11,Client Product Owner,UX suggestion,Asked for more granular compliance audit trail,WI-0206,Low
+FB-SPR-11-3,SPR-11,Client Product Owner,Positive,Requested demo of disbursement retry fix,,Low
+FB-SPR-12-1,SPR-12,Client Product Owner,Clarification needed,Asked for more granular compliance audit trail,,Low
+FB-SPR-12-2,SPR-12,Client Product Owner,Change request,Flagged unclear error message copy,WI-0181,Medium

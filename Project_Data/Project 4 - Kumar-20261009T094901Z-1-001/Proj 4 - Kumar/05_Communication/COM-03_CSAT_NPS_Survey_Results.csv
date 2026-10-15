@@ -1,0 +1,4 @@
+survey_id,survey_date,respondent_stakeholder_id,csat_score,nps_score,dimension_scores,comments
+CSAT-SPR-04,2025-10-30,Client Program Sponsor + Product Owner,3.6,15,"Communication: 3.5, Quality: 3.3, Timeliness: 3.6",Some concern about pace and scope changes
+CSAT-SPR-08,2026-02-05,Client Program Sponsor + Product Owner,3.2,5,"Communication: 3.1, Quality: 2.9, Timeliness: 2.8",Significant dissatisfaction with delays and the disbursement defect; expects a recovery plan
+CSAT-SPR-12,2026-04-23,Client Program Sponsor + Product Owner,4.5,38,"Communication: 4.4, Quality: 4.5, Timeliness: 4.5",Satisfied with progress and transparency

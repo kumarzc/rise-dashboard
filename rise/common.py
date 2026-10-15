@@ -163,19 +163,67 @@ def norm_rag(x) -> str | None:
     return None
 
 
+def _layout_root(folder: Path):
+    """Folder that holds the artifact-blueprint layout (it contains 00_Metadata), or None."""
+    folder = Path(folder)
+    if (folder / "00_Metadata").is_dir():
+        return folder
+    for m in sorted(folder.rglob("00_Metadata")):
+        return m.parent
+    return None
+
+
+def _clean_name(folder_name: str) -> str:
+    n = re.sub(r"-\d{8}T\d+Z.*$", "", folder_name)          # Google Drive download suffix
+    n = re.sub(r"^Project\s*\d+\s*[-:]?\s*", "", n).strip(" -_")
+    return n or folder_name
+
+
+def discover_new_projects(base: Path, data_root: str, claimed: set, taken_ids: set) -> list[dict]:
+    """New project folders dropped into Project_Data that config/projects.yaml does not mention.
+    Folders in the artifact-blueprint layout are picked up automatically; anything else is reported as unsupported."""
+    root = Path(base) / data_root
+    out = []
+    if not root.is_dir():
+        return out
+    for child in sorted(root.iterdir()):
+        if not child.is_dir() or child.name.startswith((".", "_")) or child.name in claimed:
+            continue
+        m = re.match(r"Project\s*(\d+)", child.name)
+        pid = f"P{int(m.group(1))}" if m and f"P{int(m.group(1))}" not in taken_ids else None
+        if pid is None:
+            k = max([int(i[1:]) for i in taken_ids if i[1:].isdigit()] + [5]) + 1
+            pid = f"P{k}"
+        taken_ids.add(pid)
+        layout = _layout_root(child)
+        name = _clean_name(child.name)
+        out.append(dict(id=pid, code=f"AUTO-{pid}", name=name, adapter="blueprint" if layout else None, folder=child.name,
+                        path=layout or child, auto=True))
+    return out
+
+
 def load_config():
     cfg = yaml.safe_load(open(ROOT / "config" / "projects.yaml", encoding="utf-8"))
-    out = []
+    out, claimed, data_base = [], set(), None
     for p in cfg["projects"]:
         # Project_Data may sit inside the code folder or one level up (RISE/Project_Data next to RISE/RISE_Code)
         hits = []
         for base in (ROOT, ROOT.parent):
             hits = sorted(glob.glob(str(base / cfg["data_root"] / p["folder"])))
             if hits:
+                data_base = data_base or base
                 break
         p = dict(p)
         p["path"] = Path(hits[0]) if hits else None
+        if hits:
+            try:
+                claimed.add(Path(hits[0]).relative_to((data_base or base) / cfg["data_root"]).parts[0])
+            except ValueError:
+                pass
         out.append(p)
+    if data_base is None:
+        data_base = next((b for b in (ROOT, ROOT.parent) if (b / cfg["data_root"]).is_dir()), ROOT)
+    out += discover_new_projects(data_base, cfg["data_root"], claimed, {p["id"] for p in out})
     return out
 
 

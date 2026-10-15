@@ -1,0 +1,4 @@
+release_id,review_date,open_critical_defects,coverage_target_met,perf_ok,security_ok,uat_signoff,decision,exceptions_granted
+REL-01,2025-10-29,0,True,True,True,Yes,Go,
+REL-02,2026-02-04,2,False,False,False,"Yes, with exceptions",Conditional Go - go live with 2 known Sev1/Sev2 fixes fast-tracked post go-live,Escalated to steering committee; VP Digital Lending approved conditional go-live
+REL-03,2026-04-22,0,True,True,True,Yes,Go,

@@ -1,0 +1,5 @@
+escalation_id,raised_date,escalation_level,raised_by,category,description,related_item_id,owner,resolved_date,status
+ESC-001,2026-02-20,L1,Client Product Owner,Schedule risk,SSO story at risk for REL-01 due to IdP tenant delay (client dependency),SPR-04,EMP-200,2026-02-26,Closed
+ESC-002,2026-04-17,L1,Client QA Lead,Quality/performance,Checkout load test failed (p95 4.1s vs 2s target),SPR-08,EMP-203,2026-04-24,Closed
+ESC-003,2026-04-22,L2,Client Programme Sponsor,Schedule slip,REL-02 go-live moved from 24-Apr to 29-Apr,SPR-08,EMP-200,2026-04-29,Closed
+ESC-004,2026-05-05,L1,Client eCommerce Ops,Production defect,Discount rounding overcharge in production (DEF SEV2),SPR-09,EMP-204,2026-05-07,Closed

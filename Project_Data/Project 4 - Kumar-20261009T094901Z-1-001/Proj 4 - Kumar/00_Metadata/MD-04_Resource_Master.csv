@@ -1,0 +1,16 @@
+resource_id,full_name,role_id,role_title,role_category,location,time_zone,join_date,exit_date,employment_type,standard_hrs_per_day,reporting_manager_id,team_id,grade
+EMP-100,Shreya Rao,PM-R,Project Manager,PM,"Bengaluru, India",IST (UTC+5:30),2025-08-25,,Full-time,8,,TEAM-LF-01,P4
+EMP-101,Ananya Iyer,SCRU-R,Scrum Master,Scrum Master,"Bengaluru, India",IST (UTC+5:30),2025-08-25,,Full-time,8,EMP-100,TEAM-LF-01,P3
+EMP-102,Manoj Gupta,BA-R,Business Analyst,BA,"Bengaluru, India",IST (UTC+5:30),2025-08-25,,Full-time,8,EMP-100,TEAM-LF-01,P3
+EMP-103,Vikram Verma,ARCH-R,Solution Architect,Architect,"Bengaluru, India",IST (UTC+5:30),2025-08-25,,Full-time,8,EMP-100,TEAM-LF-01,P5
+EMP-104,Neha Joshi,DEVE-R,Senior Developer,Developer,"Bengaluru, India",IST (UTC+5:30),2025-08-25,2025-11-22,Full-time,8,EMP-100,TEAM-LF-01,P2-P3
+EMP-105,Pooja Shetty,DEVE-R,Developer,Developer,"Bengaluru, India",IST (UTC+5:30),2025-08-25,,Full-time,8,EMP-100,TEAM-LF-01,P2-P3
+EMP-106,Lakshmi Murthy,DEVE-R,Developer,Developer,"Bengaluru, India",IST (UTC+5:30),2025-08-25,,Full-time,8,EMP-100,TEAM-LF-01,P2-P3
+EMP-107,Nikhil Nair,DEVE-R,Developer,Developer,"Bengaluru, India",IST (UTC+5:30),2025-08-25,,Full-time,8,EMP-100,TEAM-LF-01,P2-P3
+EMP-108,Karthik Reddy,DEVE-R,Developer (Backfill),Developer,"Bengaluru, India",IST (UTC+5:30),2025-12-18,,Full-time,8,EMP-100,TEAM-LF-01,P2-P3
+EMP-109,Aditya Pillai,QA-R,Senior QA Engineer,QA,"Bengaluru, India",IST (UTC+5:30),2025-08-25,,Full-time,8,EMP-100,TEAM-LF-01,P2-P3
+EMP-110,Kavya Bhat,QA-R,QA Engineer,QA,"Bengaluru, India",IST (UTC+5:30),2025-08-25,2026-02-26,Full-time,8,EMP-100,TEAM-LF-01,P2-P3
+EMP-111,Suresh Desai,QA-R,QA Automation Engineer,QA,"Bengaluru, India",IST (UTC+5:30),2025-08-25,,Full-time,8,EMP-100,TEAM-LF-01,P2-P3
+EMP-112,Priya Patil,DEVO-R,DevOps Engineer,DevOps,"Bengaluru, India",IST (UTC+5:30),2025-08-25,,Full-time,8,EMP-100,TEAM-LF-01,P3
+EMP-113,Meera Agarwal,UX-R,UX Designer,UX,"Bengaluru, India",IST (UTC+5:30),2025-08-25,,Full-time,8,EMP-100,TEAM-LF-01,P3
+EMP-114,Rohit Pillai,QA-R,QA Engineer (Backfill),QA,"Bengaluru, India",IST (UTC+5:30),2026-03-18,,Full-time,8,EMP-100,TEAM-LF-01,P2-P3

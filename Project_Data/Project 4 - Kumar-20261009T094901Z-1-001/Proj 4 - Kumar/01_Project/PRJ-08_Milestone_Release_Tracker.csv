@@ -1,0 +1,4 @@
+milestone_id,release_id,baseline_date,forecast_date,actual_date,status,slip_days,slip_reason
+MS-REL-01,REL-01,2025-10-26,2025-10-30,2025-10-30,Completed,4,Minor slip - eKYC vendor API delays
+MS-REL-02,REL-02,2026-01-18,2026-02-05,2026-02-05,Completed,18,"Key attrition, scope increase from regulatory CR, critical defect escape"
+MS-REL-03,REL-03,2026-04-12,2026-04-23,2026-04-23,Completed,11,"Carry-over stabilization from Release 2, second attrition"

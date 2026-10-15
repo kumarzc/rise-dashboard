@@ -1,0 +1,2024 @@
+timesheet_id,resource_id,work_date,sprint_id,work_item_id,activity_type,hours,billable_flag,approval_status
+TS-000001,EMP-100,2025-09-01,SPR-01,,Testing,8.6,True,Approved
+TS-000002,EMP-100,2025-09-02,SPR-01,,Meetings,8.0,True,Approved
+TS-000003,EMP-100,2025-09-03,SPR-01,,Testing,8.3,True,Approved
+TS-000004,EMP-100,2025-09-04,SPR-01,,Development,8.0,True,Approved
+TS-000005,EMP-100,2025-09-08,SPR-01,,Design/BA,8.0,True,Approved
+TS-000006,EMP-100,2025-09-09,SPR-01,,Testing,8.0,True,Approved
+TS-000007,EMP-100,2025-09-10,SPR-01,,Development,8.0,True,Approved
+TS-000008,EMP-100,2025-09-11,SPR-01,,Development,8.0,True,Approved
+TS-000009,EMP-100,2025-09-12,SPR-01,,Code Review,8.0,True,Approved
+TS-000010,EMP-100,2025-09-15,SPR-02,,Development,8.5,True,Approved
+TS-000011,EMP-100,2025-09-16,SPR-02,,Meetings,8.0,True,Approved
+TS-000012,EMP-100,2025-09-17,SPR-02,,Testing,8.2,True,Approved
+TS-000013,EMP-100,2025-09-18,SPR-02,,Meetings,8.7,True,Approved
+TS-000014,EMP-100,2025-09-19,SPR-02,,Meetings,8.0,True,Approved
+TS-000015,EMP-100,2025-09-22,SPR-02,,Meetings,8.1,True,Approved
+TS-000016,EMP-100,2025-09-23,SPR-02,,Meetings,8.0,True,Approved
+TS-000017,EMP-100,2025-09-24,SPR-02,,Code Review,8.0,True,Approved
+TS-000018,EMP-100,2025-09-25,SPR-02,,Meetings,8.0,True,Approved
+TS-000019,EMP-100,2025-09-26,SPR-02,,Meetings,8.0,True,Approved
+TS-000020,EMP-100,2025-09-29,SPR-03,,Development,8.0,True,Approved
+TS-000021,EMP-100,2025-09-30,SPR-03,,Testing,8.0,True,Approved
+TS-000022,EMP-100,2025-10-01,SPR-03,,Development,8.3,True,Approved
+TS-000023,EMP-100,2025-10-03,SPR-03,,Development,8.0,True,Approved
+TS-000024,EMP-100,2025-10-06,SPR-03,,Development,8.0,True,Approved
+TS-000025,EMP-100,2025-10-07,SPR-03,,Testing,8.0,True,Approved
+TS-000026,EMP-100,2025-10-08,SPR-03,,Development,8.4,True,Approved
+TS-000027,EMP-100,2025-10-09,SPR-03,,Development,8.0,True,Approved
+TS-000028,EMP-100,2025-10-10,SPR-03,,Design/BA,8.0,True,Approved
+TS-000029,EMP-100,2025-10-13,SPR-03,,Meetings,8.0,True,Approved
+TS-000030,EMP-100,2025-10-14,SPR-04,,Support/Production fix,8.0,True,Approved
+TS-000031,EMP-100,2025-10-15,SPR-04,,Testing,8.0,True,Approved
+TS-000032,EMP-100,2025-10-16,SPR-04,,Testing,8.0,True,Approved
+TS-000033,EMP-100,2025-10-17,SPR-04,,Code Review,8.0,True,Approved
+TS-000034,EMP-100,2025-10-22,SPR-04,,Meetings,8.0,True,Approved
+TS-000035,EMP-100,2025-10-23,SPR-04,,Development,8.8,True,Approved
+TS-000036,EMP-100,2025-10-24,SPR-04,,Testing,8.3,True,Approved
+TS-000037,EMP-100,2025-10-27,SPR-04,,Testing,8.0,True,Approved
+TS-000038,EMP-100,2025-10-28,SPR-04,,Development,8.0,True,Approved
+TS-000039,EMP-100,2025-10-29,SPR-04,,Testing,8.0,True,Approved
+TS-000040,EMP-100,2025-10-30,SPR-04,,Support/Production fix,8.4,True,Approved
+TS-000041,EMP-100,2025-10-31,SPR-05,,Testing,10.1,True,Approved
+TS-000042,EMP-100,2025-11-03,SPR-05,,Testing,8.0,True,Approved
+TS-000043,EMP-100,2025-11-04,SPR-05,,Testing,8.0,True,Approved
+TS-000044,EMP-100,2025-11-05,SPR-05,,Development,8.0,True,Approved
+TS-000045,EMP-100,2025-11-06,SPR-05,,Development,8.0,True,Approved
+TS-000046,EMP-100,2025-11-07,SPR-05,,Development,8.0,True,Approved
+TS-000047,EMP-100,2025-11-10,SPR-05,,Development,8.0,True,Approved
+TS-000048,EMP-100,2025-11-11,SPR-05,,Support/Production fix,8.0,True,Approved
+TS-000049,EMP-100,2025-11-12,SPR-05,,Design/BA,8.8,True,Approved
+TS-000050,EMP-100,2025-11-13,SPR-05,,Design/BA,8.0,True,Approved
+TS-000051,EMP-100,2025-11-14,SPR-05,,Testing,8.0,True,Approved
+TS-000052,EMP-100,2025-11-17,SPR-05,,Development,8.0,True,Approved
+TS-000053,EMP-100,2025-11-18,SPR-05,,Design/BA,8.0,True,Approved
+TS-000054,EMP-100,2025-11-19,SPR-05,,Testing,8.0,True,Approved
+TS-000055,EMP-100,2025-11-20,SPR-05,,Meetings,9.3,True,Approved
+TS-000056,EMP-100,2025-11-21,SPR-05,,Meetings,8.2,True,Approved
+TS-000057,EMP-100,2025-11-24,SPR-06,,Meetings,8.0,True,Approved
+TS-000058,EMP-100,2025-11-25,SPR-06,,Code Review,8.0,True,Approved
+TS-000059,EMP-100,2025-11-26,SPR-06,,Development,9.4,True,Approved
+TS-000060,EMP-100,2025-11-27,SPR-06,,Design/BA,8.0,True,Approved
+TS-000061,EMP-100,2025-11-28,SPR-06,,Testing,8.0,True,Approved
+TS-000062,EMP-100,2025-12-01,SPR-06,,Design/BA,8.0,True,Approved
+TS-000063,EMP-100,2025-12-02,SPR-06,,Testing,9.3,True,Approved
+TS-000064,EMP-100,2025-12-03,SPR-06,,Development,10.0,True,Approved
+TS-000065,EMP-100,2025-12-04,SPR-06,,Development,8.0,True,Approved
+TS-000066,EMP-100,2025-12-05,SPR-06,,Development,8.0,True,Approved
+TS-000067,EMP-100,2025-12-08,SPR-06,,Development,8.0,True,Approved
+TS-000068,EMP-100,2025-12-09,SPR-06,,Development,8.3,True,Approved
+TS-000069,EMP-100,2025-12-10,SPR-06,,Meetings,8.0,True,Approved
+TS-000070,EMP-100,2025-12-11,SPR-06,,Support/Production fix,11.4,True,Approved
+TS-000071,EMP-100,2025-12-12,SPR-06,,Testing,11.2,True,Approved
+TS-000072,EMP-100,2025-12-15,SPR-06,,Meetings,8.0,True,Approved
+TS-000073,EMP-100,2025-12-16,SPR-06,,Meetings,10.5,True,Approved
+TS-000074,EMP-100,2025-12-17,SPR-06,,Design/BA,11.2,True,Approved
+TS-000075,EMP-100,2025-12-18,SPR-07,,Testing,8.0,True,Approved
+TS-000076,EMP-100,2025-12-19,SPR-07,,Design/BA,10.0,True,Approved
+TS-000077,EMP-100,2025-12-22,SPR-07,,Design/BA,8.0,True,Approved
+TS-000078,EMP-100,2025-12-23,SPR-07,,Development,8.0,True,Approved
+TS-000079,EMP-100,2025-12-24,SPR-07,,Testing,8.0,True,Approved
+TS-000080,EMP-100,2025-12-26,SPR-07,,Testing,8.0,True,Approved
+TS-000081,EMP-100,2025-12-29,SPR-07,,Meetings,8.0,True,Approved
+TS-000082,EMP-100,2025-12-30,SPR-07,,Code Review,10.2,True,Approved
+TS-000083,EMP-100,2025-12-31,SPR-07,,Testing,8.0,True,Approved
+TS-000084,EMP-100,2026-01-02,SPR-07,,Testing,10.8,True,Approved
+TS-000085,EMP-100,2026-01-05,SPR-07,,Development,8.0,True,Approved
+TS-000086,EMP-100,2026-01-06,SPR-07,,Meetings,8.0,True,Approved
+TS-000087,EMP-100,2026-01-07,SPR-07,,Development,8.0,True,Approved
+TS-000088,EMP-100,2026-01-08,SPR-07,,Development,8.0,True,Approved
+TS-000089,EMP-100,2026-01-09,SPR-07,,Testing,8.0,True,Approved
+TS-000090,EMP-100,2026-01-12,SPR-08,,Design/BA,8.0,True,Approved
+TS-000091,EMP-100,2026-01-13,SPR-08,,Testing,8.0,True,Approved
+TS-000092,EMP-100,2026-01-15,SPR-08,,Meetings,8.0,True,Approved
+TS-000093,EMP-100,2026-01-16,SPR-08,,Meetings,11.6,True,Approved
+TS-000094,EMP-100,2026-01-19,SPR-08,,Testing,8.0,True,Approved
+TS-000095,EMP-100,2026-01-20,SPR-08,,Development,9.4,True,Approved
+TS-000096,EMP-100,2026-01-21,SPR-08,,Development,8.0,True,Approved
+TS-000097,EMP-100,2026-01-22,SPR-08,,Development,8.0,True,Approved
+TS-000098,EMP-100,2026-01-23,SPR-08,,Development,9.3,True,Approved
+TS-000099,EMP-100,2026-01-27,SPR-08,,Development,8.0,True,Approved
+TS-000100,EMP-100,2026-01-28,SPR-08,,Meetings,8.0,True,Approved
+TS-000101,EMP-100,2026-01-29,SPR-08,,Development,8.0,True,Approved
+TS-000102,EMP-100,2026-01-30,SPR-08,,Meetings,10.5,True,Approved
+TS-000103,EMP-100,2026-02-02,SPR-08,,Development,9.5,True,Approved
+TS-000104,EMP-100,2026-02-03,SPR-08,,Meetings,8.0,True,Approved
+TS-000105,EMP-100,2026-02-04,SPR-08,,Development,11.6,True,Approved
+TS-000106,EMP-100,2026-02-05,SPR-08,,Testing,10.9,True,Approved
+TS-000107,EMP-100,2026-02-06,SPR-09,,Development,8.0,True,Approved
+TS-000108,EMP-100,2026-02-09,SPR-09,,Design/BA,8.0,True,Approved
+TS-000109,EMP-100,2026-02-10,SPR-09,,Development,8.0,True,Approved
+TS-000110,EMP-100,2026-02-11,SPR-09,,Testing,8.3,True,Approved
+TS-000111,EMP-100,2026-02-12,SPR-09,,Design/BA,8.0,True,Approved
+TS-000112,EMP-100,2026-02-13,SPR-09,,Development,8.6,True,Approved
+TS-000113,EMP-100,2026-02-16,SPR-09,,Testing,8.0,True,Approved
+TS-000114,EMP-100,2026-02-17,SPR-09,,Testing,8.3,True,Approved
+TS-000115,EMP-100,2026-02-18,SPR-09,,Development,8.0,True,Approved
+TS-000116,EMP-100,2026-02-19,SPR-09,,Code Review,8.1,True,Approved
+TS-000117,EMP-100,2026-02-20,SPR-09,,Development,8.0,True,Approved
+TS-000118,EMP-100,2026-02-23,SPR-09,,Meetings,8.0,True,Approved
+TS-000119,EMP-100,2026-02-24,SPR-09,,Code Review,8.0,True,Approved
+TS-000120,EMP-100,2026-02-25,SPR-09,,Design/BA,8.0,True,Approved
+TS-000121,EMP-100,2026-02-26,SPR-09,,Development,8.6,True,Approved
+TS-000122,EMP-100,2026-02-27,SPR-10,,Development,8.0,True,Approved
+TS-000123,EMP-100,2026-03-02,SPR-10,,Design/BA,8.0,True,Approved
+TS-000124,EMP-100,2026-03-03,SPR-10,,Meetings,8.0,True,Approved
+TS-000125,EMP-100,2026-03-04,SPR-10,,Development,8.0,True,Approved
+TS-000126,EMP-100,2026-03-05,SPR-10,,Testing,8.0,True,Approved
+TS-000127,EMP-100,2026-03-06,SPR-10,,Development,8.0,True,Approved
+TS-000128,EMP-100,2026-03-09,SPR-10,,Design/BA,8.2,True,Approved
+TS-000129,EMP-100,2026-03-10,SPR-10,,Development,8.0,True,Approved
+TS-000130,EMP-100,2026-03-11,SPR-10,,Meetings,8.0,True,Approved
+TS-000131,EMP-100,2026-03-12,SPR-10,,Testing,8.0,True,Approved
+TS-000132,EMP-100,2026-03-13,SPR-10,,Development,8.9,True,Approved
+TS-000133,EMP-100,2026-03-16,SPR-10,,Code Review,8.0,True,Approved
+TS-000134,EMP-100,2026-03-17,SPR-10,,Development,9.1,True,Approved
+TS-000135,EMP-100,2026-03-18,SPR-11,,Code Review,8.4,True,Approved
+TS-000136,EMP-100,2026-03-19,SPR-11,,Code Review,8.6,True,Approved
+TS-000137,EMP-100,2026-03-23,SPR-11,,Meetings,8.0,True,Approved
+TS-000138,EMP-100,2026-03-24,SPR-11,,Design/BA,8.0,True,Approved
+TS-000139,EMP-100,2026-03-25,SPR-11,,Development,10.0,True,Approved
+TS-000140,EMP-100,2026-03-26,SPR-11,,Design/BA,9.4,True,Approved
+TS-000141,EMP-100,2026-03-27,SPR-11,,Design/BA,8.7,True,Approved
+TS-000142,EMP-100,2026-03-30,SPR-11,,Development,8.9,True,Approved
+TS-000143,EMP-100,2026-04-01,SPR-11,,Development,8.3,True,Approved
+TS-000144,EMP-100,2026-04-02,SPR-11,,Code Review,8.0,True,Approved
+TS-000145,EMP-100,2026-04-03,SPR-11,,Testing,8.4,True,Approved
+TS-000146,EMP-100,2026-04-06,SPR-12,,Development,8.2,True,Approved
+TS-000147,EMP-100,2026-04-07,SPR-12,,Design/BA,8.8,True,Approved
+TS-000148,EMP-100,2026-04-08,SPR-12,,Meetings,8.0,True,Approved
+TS-000149,EMP-100,2026-04-09,SPR-12,,Development,8.6,True,Approved
+TS-000150,EMP-100,2026-04-10,SPR-12,,Design/BA,8.1,True,Approved
+TS-000151,EMP-100,2026-04-13,SPR-12,,Meetings,8.3,True,Approved
+TS-000152,EMP-100,2026-04-15,SPR-12,,Testing,8.0,True,Approved
+TS-000153,EMP-100,2026-04-16,SPR-12,,Code Review,8.0,True,Approved
+TS-000154,EMP-100,2026-04-17,SPR-12,,Design/BA,8.5,True,Approved
+TS-000155,EMP-100,2026-04-20,SPR-12,,Development,8.0,True,Approved
+TS-000156,EMP-100,2026-04-21,SPR-12,,Development,8.0,True,Approved
+TS-000157,EMP-100,2026-04-22,SPR-12,,Design/BA,8.2,True,Approved
+TS-000158,EMP-100,2026-04-23,SPR-12,,Development,8.0,True,Approved
+TS-000159,EMP-101,2025-09-01,SPR-01,,Development,8.0,True,Approved
+TS-000160,EMP-101,2025-09-02,SPR-01,,Testing,8.6,True,Approved
+TS-000161,EMP-101,2025-09-03,SPR-01,,Development,8.2,True,Approved
+TS-000162,EMP-101,2025-09-04,SPR-01,,Testing,8.0,True,Approved
+TS-000163,EMP-101,2025-09-08,SPR-01,,Development,8.3,True,Approved
+TS-000164,EMP-101,2025-09-09,SPR-01,,Development,8.0,True,Approved
+TS-000165,EMP-101,2025-09-10,SPR-01,,Design/BA,8.0,True,Approved
+TS-000166,EMP-101,2025-09-11,SPR-01,,Code Review,8.0,True,Approved
+TS-000167,EMP-101,2025-09-12,SPR-01,,Development,8.0,True,Approved
+TS-000168,EMP-101,2025-09-15,SPR-02,,Development,8.1,True,Approved
+TS-000169,EMP-101,2025-09-16,SPR-02,,Development,8.0,True,Approved
+TS-000170,EMP-101,2025-09-17,SPR-02,,Support/Production fix,8.0,True,Approved
+TS-000171,EMP-101,2025-09-18,SPR-02,,Development,8.0,True,Approved
+TS-000172,EMP-101,2025-09-19,SPR-02,,Code Review,8.2,True,Approved
+TS-000173,EMP-101,2025-09-22,SPR-02,,Code Review,8.0,True,Approved
+TS-000174,EMP-101,2025-09-23,SPR-02,,Testing,8.0,True,Approved
+TS-000175,EMP-101,2025-09-24,SPR-02,,Development,8.0,True,Approved
+TS-000176,EMP-101,2025-09-25,SPR-02,,Design/BA,8.0,True,Approved
+TS-000177,EMP-101,2025-09-26,SPR-02,,Testing,8.1,True,Approved
+TS-000178,EMP-101,2025-09-29,SPR-03,,Development,8.0,True,Approved
+TS-000179,EMP-101,2025-09-30,SPR-03,,Design/BA,8.3,True,Approved
+TS-000180,EMP-101,2025-10-01,SPR-03,,Meetings,8.0,True,Approved
+TS-000181,EMP-101,2025-10-03,SPR-03,,Development,8.6,True,Approved
+TS-000182,EMP-101,2025-10-06,SPR-03,,Development,8.0,True,Approved
+TS-000183,EMP-101,2025-10-07,SPR-03,,Testing,8.0,True,Approved
+TS-000184,EMP-101,2025-10-08,SPR-03,,Code Review,8.0,True,Approved
+TS-000185,EMP-101,2025-10-09,SPR-03,,Development,8.5,True,Approved
+TS-000186,EMP-101,2025-10-10,SPR-03,,Code Review,8.0,True,Approved
+TS-000187,EMP-101,2025-10-13,SPR-03,,Code Review,8.0,True,Approved
+TS-000188,EMP-101,2025-10-14,SPR-04,,Development,9.5,True,Approved
+TS-000189,EMP-101,2025-10-15,SPR-04,,Development,9.0,True,Approved
+TS-000190,EMP-101,2025-10-16,SPR-04,,Development,8.9,True,Approved
+TS-000191,EMP-101,2025-10-17,SPR-04,,Testing,8.0,True,Approved
+TS-000192,EMP-101,2025-10-22,SPR-04,,Testing,8.0,True,Approved
+TS-000193,EMP-101,2025-10-23,SPR-04,,Code Review,8.0,True,Approved
+TS-000194,EMP-101,2025-10-24,SPR-04,,Development,8.0,True,Approved
+TS-000195,EMP-101,2025-10-27,SPR-04,,Development,8.0,True,Approved
+TS-000196,EMP-101,2025-10-28,SPR-04,,Testing,8.5,True,Approved
+TS-000197,EMP-101,2025-10-29,SPR-04,,Development,8.0,True,Approved
+TS-000198,EMP-101,2025-10-30,SPR-04,,Development,8.2,True,Approved
+TS-000199,EMP-101,2025-10-31,SPR-05,,Development,10.2,True,Approved
+TS-000200,EMP-101,2025-11-03,SPR-05,,Support/Production fix,8.0,True,Approved
+TS-000201,EMP-101,2025-11-04,SPR-05,,Development,9.6,True,Approved
+TS-000202,EMP-101,2025-11-05,SPR-05,,Development,8.0,True,Approved
+TS-000203,EMP-101,2025-11-06,SPR-05,,Support/Production fix,8.0,True,Approved
+TS-000204,EMP-101,2025-11-07,SPR-05,,Development,9.6,True,Approved
+TS-000205,EMP-101,2025-11-10,SPR-05,,Development,8.0,True,Approved
+TS-000206,EMP-101,2025-11-11,SPR-05,,Meetings,8.0,True,Approved
+TS-000207,EMP-101,2025-11-12,SPR-05,,Development,8.0,True,Approved
+TS-000208,EMP-101,2025-11-13,SPR-05,,Testing,8.0,True,Approved
+TS-000209,EMP-101,2025-11-14,SPR-05,,Development,8.0,True,Approved
+TS-000210,EMP-101,2025-11-17,SPR-05,,Testing,9.9,True,Approved
+TS-000211,EMP-101,2025-11-18,SPR-05,,Development,8.0,True,Approved
+TS-000212,EMP-101,2025-11-19,SPR-05,,Support/Production fix,8.0,True,Approved
+TS-000213,EMP-101,2025-11-20,SPR-05,,Testing,8.0,True,Approved
+TS-000214,EMP-101,2025-11-21,SPR-05,,Development,8.0,True,Approved
+TS-000215,EMP-101,2025-11-24,SPR-06,,Development,8.0,True,Approved
+TS-000216,EMP-101,2025-11-25,SPR-06,,Testing,8.0,True,Approved
+TS-000217,EMP-101,2025-11-26,SPR-06,,Development,8.0,True,Approved
+TS-000218,EMP-101,2025-11-27,SPR-06,,Meetings,8.0,True,Approved
+TS-000219,EMP-101,2025-11-28,SPR-06,,Testing,10.3,True,Approved
+TS-000220,EMP-101,2025-12-01,SPR-06,,Code Review,12.0,True,Approved
+TS-000221,EMP-101,2025-12-02,SPR-06,,Meetings,8.0,True,Approved
+TS-000222,EMP-101,2025-12-03,SPR-06,,Code Review,8.0,True,Approved
+TS-000223,EMP-101,2025-12-04,SPR-06,,Development,8.6,True,Approved
+TS-000224,EMP-101,2025-12-05,SPR-06,,Design/BA,8.0,True,Approved
+TS-000225,EMP-101,2025-12-08,SPR-06,,Meetings,8.9,True,Approved
+TS-000226,EMP-101,2025-12-09,SPR-06,,Development,8.0,True,Approved
+TS-000227,EMP-101,2025-12-10,SPR-06,,Design/BA,8.0,True,Approved
+TS-000228,EMP-101,2025-12-11,SPR-06,,Development,8.0,True,Approved
+TS-000229,EMP-101,2025-12-12,SPR-06,,Development,12.0,True,Approved
+TS-000230,EMP-101,2025-12-15,SPR-06,,Development,8.0,True,Approved
+TS-000231,EMP-101,2025-12-16,SPR-06,,Development,8.0,True,Approved
+TS-000232,EMP-101,2025-12-17,SPR-06,,Development,8.0,True,Approved
+TS-000233,EMP-101,2025-12-18,SPR-07,,Testing,9.2,True,Approved
+TS-000234,EMP-101,2025-12-19,SPR-07,,Development,8.0,True,Approved
+TS-000235,EMP-101,2025-12-22,SPR-07,,Development,10.4,True,Approved
+TS-000236,EMP-101,2025-12-23,SPR-07,,Design/BA,9.9,True,Approved
+TS-000237,EMP-101,2025-12-24,SPR-07,,Testing,8.5,True,Approved
+TS-000238,EMP-101,2025-12-26,SPR-07,,Code Review,8.0,True,Approved
+TS-000239,EMP-101,2025-12-29,SPR-07,,Meetings,8.0,True,Approved
+TS-000240,EMP-101,2025-12-30,SPR-07,,Development,8.0,True,Approved
+TS-000241,EMP-101,2025-12-31,SPR-07,,Meetings,10.3,True,Approved
+TS-000242,EMP-101,2026-01-02,SPR-07,,Testing,10.4,True,Approved
+TS-000243,EMP-101,2026-01-05,SPR-07,,Development,8.7,True,Approved
+TS-000244,EMP-101,2026-01-06,SPR-07,,Testing,9.4,True,Approved
+TS-000245,EMP-101,2026-01-07,SPR-07,,Development,8.0,True,Approved
+TS-000246,EMP-101,2026-01-08,SPR-07,,Testing,10.1,True,Approved
+TS-000247,EMP-101,2026-01-09,SPR-07,,Development,8.0,True,Approved
+TS-000248,EMP-101,2026-01-12,SPR-08,,Code Review,10.2,True,Approved
+TS-000249,EMP-101,2026-01-13,SPR-08,,Development,8.0,True,Approved
+TS-000250,EMP-101,2026-01-15,SPR-08,,Testing,10.9,True,Approved
+TS-000251,EMP-101,2026-01-16,SPR-08,,Testing,8.0,True,Approved
+TS-000252,EMP-101,2026-01-19,SPR-08,,Development,8.0,True,Approved
+TS-000253,EMP-101,2026-01-20,SPR-08,,Code Review,8.0,True,Approved
+TS-000254,EMP-101,2026-01-21,SPR-08,,Development,8.0,True,Approved
+TS-000255,EMP-101,2026-01-22,SPR-08,,Development,8.0,True,Approved
+TS-000256,EMP-101,2026-01-23,SPR-08,,Testing,8.9,True,Approved
+TS-000257,EMP-101,2026-01-27,SPR-08,,Code Review,8.0,True,Approved
+TS-000258,EMP-101,2026-01-28,SPR-08,,Development,8.0,True,Approved
+TS-000259,EMP-101,2026-01-29,SPR-08,,Development,8.0,True,Approved
+TS-000260,EMP-101,2026-01-30,SPR-08,,Support/Production fix,9.8,True,Approved
+TS-000261,EMP-101,2026-02-02,SPR-08,,Development,11.7,True,Approved
+TS-000262,EMP-101,2026-02-03,SPR-08,,Development,8.0,True,Approved
+TS-000263,EMP-101,2026-02-04,SPR-08,,Design/BA,8.0,True,Approved
+TS-000264,EMP-101,2026-02-05,SPR-08,,Development,8.0,True,Approved
+TS-000265,EMP-101,2026-02-06,SPR-09,,Development,8.0,True,Approved
+TS-000266,EMP-101,2026-02-09,SPR-09,,Development,8.5,True,Approved
+TS-000267,EMP-101,2026-02-10,SPR-09,,Development,8.1,True,Approved
+TS-000268,EMP-101,2026-02-11,SPR-09,,Design/BA,8.0,True,Approved
+TS-000269,EMP-101,2026-02-12,SPR-09,,Meetings,8.6,True,Approved
+TS-000270,EMP-101,2026-02-13,SPR-09,,Meetings,8.0,True,Approved
+TS-000271,EMP-101,2026-02-16,SPR-09,,Development,8.5,True,Approved
+TS-000272,EMP-101,2026-02-17,SPR-09,,Development,8.6,True,Approved
+TS-000273,EMP-101,2026-02-18,SPR-09,,Testing,8.0,True,Approved
+TS-000274,EMP-101,2026-02-19,SPR-09,,Testing,8.0,True,Approved
+TS-000275,EMP-101,2026-02-20,SPR-09,,Development,8.1,True,Approved
+TS-000276,EMP-101,2026-02-23,SPR-09,,Development,8.0,True,Approved
+TS-000277,EMP-101,2026-02-24,SPR-09,,Development,8.2,True,Approved
+TS-000278,EMP-101,2026-02-25,SPR-09,,Development,8.0,True,Approved
+TS-000279,EMP-101,2026-02-26,SPR-09,,Development,8.0,True,Approved
+TS-000280,EMP-101,2026-02-27,SPR-10,,Testing,8.0,True,Approved
+TS-000281,EMP-101,2026-03-02,SPR-10,,Support/Production fix,8.0,True,Approved
+TS-000282,EMP-101,2026-03-03,SPR-10,,Development,8.0,True,Approved
+TS-000283,EMP-101,2026-03-04,SPR-10,,Meetings,8.0,True,Approved
+TS-000284,EMP-101,2026-03-05,SPR-10,,Development,8.0,True,Approved
+TS-000285,EMP-101,2026-03-06,SPR-10,,Testing,8.4,True,Approved
+TS-000286,EMP-101,2026-03-09,SPR-10,,Development,8.0,True,Approved
+TS-000287,EMP-101,2026-03-10,SPR-10,,Testing,8.7,True,Approved
+TS-000288,EMP-101,2026-03-11,SPR-10,,Development,8.8,True,Approved
+TS-000289,EMP-101,2026-03-12,SPR-10,,Development,8.0,True,Approved
+TS-000290,EMP-101,2026-03-13,SPR-10,,Code Review,8.0,True,Approved
+TS-000291,EMP-101,2026-03-16,SPR-10,,Development,8.0,True,Approved
+TS-000292,EMP-101,2026-03-17,SPR-10,,Testing,9.1,True,Approved
+TS-000293,EMP-101,2026-03-18,SPR-11,,Testing,8.0,True,Approved
+TS-000294,EMP-101,2026-03-19,SPR-11,,Development,8.5,True,Approved
+TS-000295,EMP-101,2026-03-23,SPR-11,,Development,8.0,True,Approved
+TS-000296,EMP-101,2026-03-24,SPR-11,,Code Review,8.0,True,Approved
+TS-000297,EMP-101,2026-03-25,SPR-11,,Development,9.0,True,Approved
+TS-000298,EMP-101,2026-03-26,SPR-11,,Development,8.0,True,Approved
+TS-000299,EMP-101,2026-03-27,SPR-11,,Meetings,8.0,True,Approved
+TS-000300,EMP-101,2026-03-30,SPR-11,,Design/BA,8.0,True,Approved
+TS-000301,EMP-101,2026-04-01,SPR-11,,Development,8.0,True,Approved
+TS-000302,EMP-101,2026-04-02,SPR-11,,Testing,9.9,True,Approved
+TS-000303,EMP-101,2026-04-03,SPR-11,,Development,8.0,True,Approved
+TS-000304,EMP-101,2026-04-06,SPR-12,,Testing,8.0,True,Approved
+TS-000305,EMP-101,2026-04-07,SPR-12,,Development,8.0,True,Approved
+TS-000306,EMP-101,2026-04-08,SPR-12,,Testing,8.0,True,Approved
+TS-000307,EMP-101,2026-04-09,SPR-12,,Development,8.0,True,Approved
+TS-000308,EMP-101,2026-04-10,SPR-12,,Development,8.9,True,Approved
+TS-000309,EMP-101,2026-04-13,SPR-12,,Development,8.0,True,Approved
+TS-000310,EMP-101,2026-04-15,SPR-12,,Code Review,8.0,True,Approved
+TS-000311,EMP-101,2026-04-16,SPR-12,,Development,8.0,True,Approved
+TS-000312,EMP-101,2026-04-17,SPR-12,,Meetings,8.0,True,Approved
+TS-000313,EMP-101,2026-04-20,SPR-12,,Testing,8.2,True,Approved
+TS-000314,EMP-101,2026-04-21,SPR-12,,Development,8.0,True,Approved
+TS-000315,EMP-101,2026-04-22,SPR-12,,Development,8.0,True,Approved
+TS-000316,EMP-101,2026-04-23,SPR-12,,Testing,8.0,True,Approved
+TS-000317,EMP-102,2025-09-01,SPR-01,,Development,8.0,True,Approved
+TS-000318,EMP-102,2025-09-02,SPR-01,,Support/Production fix,8.5,True,Approved
+TS-000319,EMP-102,2025-09-03,SPR-01,,Development,8.1,True,Approved
+TS-000320,EMP-102,2025-09-04,SPR-01,,Testing,8.0,True,Approved
+TS-000321,EMP-102,2025-09-08,SPR-01,,Development,8.0,True,Approved
+TS-000322,EMP-102,2025-09-09,SPR-01,,Development,8.0,True,Approved
+TS-000323,EMP-102,2025-09-10,SPR-01,,Testing,8.3,True,Approved
+TS-000324,EMP-102,2025-09-11,SPR-01,,Development,8.1,True,Approved
+TS-000325,EMP-102,2025-09-12,SPR-01,,Meetings,8.0,True,Approved
+TS-000326,EMP-102,2025-09-15,SPR-02,,Testing,8.0,True,Approved
+TS-000327,EMP-102,2025-09-16,SPR-02,,Development,8.3,True,Approved
+TS-000328,EMP-102,2025-09-17,SPR-02,,Meetings,8.0,True,Approved
+TS-000329,EMP-102,2025-09-18,SPR-02,,Development,8.3,True,Approved
+TS-000330,EMP-102,2025-09-19,SPR-02,,Testing,8.0,True,Approved
+TS-000331,EMP-102,2025-09-22,SPR-02,,Development,8.0,True,Approved
+TS-000332,EMP-102,2025-09-23,SPR-02,,Development,8.0,True,Approved
+TS-000333,EMP-102,2025-09-24,SPR-02,,Development,8.0,True,Approved
+TS-000334,EMP-102,2025-09-25,SPR-02,,Support/Production fix,8.7,True,Approved
+TS-000335,EMP-102,2025-09-26,SPR-02,,Development,8.0,True,Approved
+TS-000336,EMP-102,2025-09-29,SPR-03,,Development,8.5,True,Approved
+TS-000337,EMP-102,2025-09-30,SPR-03,,Development,8.0,True,Approved
+TS-000338,EMP-102,2025-10-01,SPR-03,,Development,8.0,True,Approved
+TS-000339,EMP-102,2025-10-03,SPR-03,,Testing,8.4,True,Approved
+TS-000340,EMP-102,2025-10-06,SPR-03,,Testing,8.6,True,Approved
+TS-000341,EMP-102,2025-10-07,SPR-03,,Testing,8.7,True,Approved
+TS-000342,EMP-102,2025-10-08,SPR-03,,Development,8.0,True,Approved
+TS-000343,EMP-102,2025-10-09,SPR-03,,Code Review,8.0,True,Approved
+TS-000344,EMP-102,2025-10-10,SPR-03,,Code Review,8.0,True,Approved
+TS-000345,EMP-102,2025-10-13,SPR-03,,Testing,8.0,True,Approved
+TS-000346,EMP-102,2025-10-14,SPR-04,,Development,9.2,True,Approved
+TS-000347,EMP-102,2025-10-15,SPR-04,,Support/Production fix,8.0,True,Approved
+TS-000348,EMP-102,2025-10-16,SPR-04,,Design/BA,8.0,True,Approved
+TS-000349,EMP-102,2025-10-17,SPR-04,,Development,8.0,True,Approved
+TS-000350,EMP-102,2025-10-22,SPR-04,,Development,8.7,True,Approved
+TS-000351,EMP-102,2025-10-23,SPR-04,,Development,9.0,True,Approved
+TS-000352,EMP-102,2025-10-24,SPR-04,,Testing,8.6,True,Approved
+TS-000353,EMP-102,2025-10-27,SPR-04,,Development,8.0,True,Approved
+TS-000354,EMP-102,2025-10-28,SPR-04,,Support/Production fix,8.0,True,Approved
+TS-000355,EMP-102,2025-10-29,SPR-04,,Testing,8.1,True,Approved
+TS-000356,EMP-102,2025-10-30,SPR-04,,Code Review,9.5,True,Approved
+TS-000357,EMP-102,2025-10-31,SPR-05,,Development,9.3,True,Approved
+TS-000358,EMP-102,2025-11-03,SPR-05,,Design/BA,8.0,True,Approved
+TS-000359,EMP-102,2025-11-04,SPR-05,,Development,8.0,True,Approved
+TS-000360,EMP-102,2025-11-05,SPR-05,,Testing,10.7,True,Approved
+TS-000361,EMP-102,2025-11-06,SPR-05,,Development,8.0,True,Approved
+TS-000362,EMP-102,2025-11-07,SPR-05,,Development,8.3,True,Approved
+TS-000363,EMP-102,2025-11-10,SPR-05,,Development,8.7,True,Approved
+TS-000364,EMP-102,2025-11-11,SPR-05,,Testing,8.0,True,Approved
+TS-000365,EMP-102,2025-11-12,SPR-05,,Development,8.0,True,Approved
+TS-000366,EMP-102,2025-11-13,SPR-05,,Development,8.0,True,Approved
+TS-000367,EMP-102,2025-11-14,SPR-05,,Testing,9.0,True,Approved
+TS-000368,EMP-102,2025-11-17,SPR-05,,Code Review,8.0,True,Approved
+TS-000369,EMP-102,2025-11-18,SPR-05,,Support/Production fix,8.0,True,Approved
+TS-000370,EMP-102,2025-11-19,SPR-05,,Testing,8.0,True,Approved
+TS-000371,EMP-102,2025-11-20,SPR-05,,Design/BA,8.0,True,Approved
+TS-000372,EMP-102,2025-11-21,SPR-05,,Development,8.0,True,Approved
+TS-000373,EMP-102,2025-11-24,SPR-06,,Development,8.0,True,Approved
+TS-000374,EMP-102,2025-11-25,SPR-06,,Testing,9.9,True,Approved
+TS-000375,EMP-102,2025-11-26,SPR-06,,Development,10.3,True,Approved
+TS-000376,EMP-102,2025-11-27,SPR-06,,Development,8.0,True,Approved
+TS-000377,EMP-102,2025-11-28,SPR-06,,Testing,8.0,True,Approved
+TS-000378,EMP-102,2025-12-01,SPR-06,,Testing,8.0,True,Approved
+TS-000379,EMP-102,2025-12-02,SPR-06,,Development,8.0,True,Approved
+TS-000380,EMP-102,2025-12-03,SPR-06,,Code Review,8.0,True,Approved
+TS-000381,EMP-102,2025-12-04,SPR-06,,Development,8.0,True,Approved
+TS-000382,EMP-102,2025-12-05,SPR-06,,Development,8.0,True,Approved
+TS-000383,EMP-102,2025-12-08,SPR-06,,Design/BA,10.3,True,Approved
+TS-000384,EMP-102,2025-12-09,SPR-06,,Code Review,8.0,True,Approved
+TS-000385,EMP-102,2025-12-10,SPR-06,,Code Review,9.6,True,Approved
+TS-000386,EMP-102,2025-12-11,SPR-06,,Development,12.2,True,Approved
+TS-000387,EMP-102,2025-12-12,SPR-06,,Development,8.0,True,Approved
+TS-000388,EMP-102,2025-12-15,SPR-06,,Design/BA,8.0,True,Approved
+TS-000389,EMP-102,2025-12-16,SPR-06,,Development,11.9,True,Approved
+TS-000390,EMP-102,2025-12-17,SPR-06,,Testing,11.0,True,Approved
+TS-000391,EMP-102,2025-12-18,SPR-07,,Meetings,10.3,True,Approved
+TS-000392,EMP-102,2025-12-19,SPR-07,,Testing,8.0,True,Approved
+TS-000393,EMP-102,2025-12-22,SPR-07,,Meetings,8.0,True,Approved
+TS-000394,EMP-102,2025-12-23,SPR-07,,Development,8.0,True,Approved
+TS-000395,EMP-102,2025-12-24,SPR-07,,Support/Production fix,8.0,True,Approved
+TS-000396,EMP-102,2025-12-26,SPR-07,,Development,8.0,True,Approved
+TS-000397,EMP-102,2025-12-29,SPR-07,,Development,8.0,True,Approved
+TS-000398,EMP-102,2025-12-30,SPR-07,,Development,9.1,True,Approved
+TS-000399,EMP-102,2025-12-31,SPR-07,,Meetings,10.1,True,Approved
+TS-000400,EMP-102,2026-01-02,SPR-07,,Development,8.2,True,Approved
+TS-000401,EMP-102,2026-01-05,SPR-07,,Meetings,8.0,True,Approved
+TS-000402,EMP-102,2026-01-06,SPR-07,,Development,8.0,True,Approved
+TS-000403,EMP-102,2026-01-07,SPR-07,,Testing,9.0,True,Approved
+TS-000404,EMP-102,2026-01-08,SPR-07,,Development,8.0,True,Approved
+TS-000405,EMP-102,2026-01-09,SPR-07,,Development,8.0,True,Approved
+TS-000406,EMP-102,2026-01-12,SPR-08,,Development,12.1,True,Approved
+TS-000407,EMP-102,2026-01-13,SPR-08,,Development,10.6,True,Approved
+TS-000408,EMP-102,2026-01-15,SPR-08,,Testing,8.5,True,Approved
+TS-000409,EMP-102,2026-01-16,SPR-08,,Design/BA,8.0,True,Approved
+TS-000410,EMP-102,2026-01-19,SPR-08,,Development,10.2,True,Approved
+TS-000411,EMP-102,2026-01-20,SPR-08,,Code Review,8.0,True,Approved
+TS-000412,EMP-102,2026-01-21,SPR-08,,Testing,10.7,True,Approved
+TS-000413,EMP-102,2026-01-22,SPR-08,,Support/Production fix,12.1,True,Approved
+TS-000414,EMP-102,2026-01-23,SPR-08,,Meetings,8.0,True,Approved
+TS-000415,EMP-102,2026-01-27,SPR-08,,Meetings,8.0,True,Approved
+TS-000416,EMP-102,2026-01-28,SPR-08,,Development,8.0,True,Approved
+TS-000417,EMP-102,2026-01-29,SPR-08,,Testing,8.0,True,Approved
+TS-000418,EMP-102,2026-01-30,SPR-08,,Development,11.8,True,Approved
+TS-000419,EMP-102,2026-02-02,SPR-08,,Development,8.0,True,Approved
+TS-000420,EMP-102,2026-02-03,SPR-08,,Development,8.0,True,Approved
+TS-000421,EMP-102,2026-02-04,SPR-08,,Meetings,8.0,True,Approved
+TS-000422,EMP-102,2026-02-05,SPR-08,,Support/Production fix,8.0,True,Approved
+TS-000423,EMP-102,2026-02-06,SPR-09,,Development,8.3,True,Approved
+TS-000424,EMP-102,2026-02-09,SPR-09,,Code Review,8.0,True,Approved
+TS-000425,EMP-102,2026-02-10,SPR-09,,Development,8.0,True,Approved
+TS-000426,EMP-102,2026-02-11,SPR-09,,Testing,8.3,True,Approved
+TS-000427,EMP-102,2026-02-12,SPR-09,,Development,8.0,True,Approved
+TS-000428,EMP-102,2026-02-13,SPR-09,,Support/Production fix,8.6,True,Approved
+TS-000429,EMP-102,2026-02-16,SPR-09,,Testing,8.0,True,Approved
+TS-000430,EMP-102,2026-02-17,SPR-09,,Development,8.0,True,Approved
+TS-000431,EMP-102,2026-02-18,SPR-09,,Testing,8.0,True,Approved
+TS-000432,EMP-102,2026-02-19,SPR-09,,Development,8.6,True,Approved
+TS-000433,EMP-102,2026-02-20,SPR-09,,Development,8.3,True,Approved
+TS-000434,EMP-102,2026-02-23,SPR-09,,Development,8.0,True,Approved
+TS-000435,EMP-102,2026-02-24,SPR-09,,Meetings,8.0,True,Approved
+TS-000436,EMP-102,2026-02-25,SPR-09,,Meetings,8.6,True,Approved
+TS-000437,EMP-102,2026-02-26,SPR-09,,Meetings,8.4,True,Approved
+TS-000438,EMP-102,2026-02-27,SPR-10,,Code Review,9.2,True,Approved
+TS-000439,EMP-102,2026-03-02,SPR-10,,Design/BA,8.0,True,Approved
+TS-000440,EMP-102,2026-03-03,SPR-10,,Testing,8.0,True,Approved
+TS-000441,EMP-102,2026-03-04,SPR-10,,Development,9.2,True,Approved
+TS-000442,EMP-102,2026-03-05,SPR-10,,Testing,8.0,True,Approved
+TS-000443,EMP-102,2026-03-06,SPR-10,,Code Review,8.6,True,Approved
+TS-000444,EMP-102,2026-03-09,SPR-10,,Meetings,8.0,True,Approved
+TS-000445,EMP-102,2026-03-10,SPR-10,,Development,8.2,True,Approved
+TS-000446,EMP-102,2026-03-11,SPR-10,,Development,8.0,True,Approved
+TS-000447,EMP-102,2026-03-12,SPR-10,,Development,8.0,True,Approved
+TS-000448,EMP-102,2026-03-13,SPR-10,,Development,8.5,True,Approved
+TS-000449,EMP-102,2026-03-16,SPR-10,,Development,8.0,True,Approved
+TS-000450,EMP-102,2026-03-17,SPR-10,,Development,8.0,True,Approved
+TS-000451,EMP-102,2026-03-18,SPR-11,,Development,8.0,True,Approved
+TS-000452,EMP-102,2026-03-19,SPR-11,,Testing,8.0,True,Approved
+TS-000453,EMP-102,2026-03-23,SPR-11,,Meetings,8.0,True,Approved
+TS-000454,EMP-102,2026-03-24,SPR-11,,Support/Production fix,8.0,True,Approved
+TS-000455,EMP-102,2026-03-25,SPR-11,,Development,8.0,True,Approved
+TS-000456,EMP-102,2026-03-26,SPR-11,,Meetings,8.0,True,Approved
+TS-000457,EMP-102,2026-03-27,SPR-11,,Development,8.1,True,Approved
+TS-000458,EMP-102,2026-03-30,SPR-11,,Support/Production fix,8.0,True,Approved
+TS-000459,EMP-102,2026-04-01,SPR-11,,Development,8.1,True,Approved
+TS-000460,EMP-102,2026-04-02,SPR-11,,Development,8.0,True,Approved
+TS-000461,EMP-102,2026-04-03,SPR-11,,Meetings,8.0,True,Approved
+TS-000462,EMP-102,2026-04-06,SPR-12,,Code Review,8.5,True,Approved
+TS-000463,EMP-102,2026-04-07,SPR-12,,Development,8.8,True,Approved
+TS-000464,EMP-102,2026-04-08,SPR-12,,Testing,8.4,True,Approved
+TS-000465,EMP-102,2026-04-09,SPR-12,,Support/Production fix,8.1,True,Approved
+TS-000466,EMP-102,2026-04-10,SPR-12,,Development,8.0,True,Approved
+TS-000467,EMP-102,2026-04-13,SPR-12,,Development,8.8,True,Approved
+TS-000468,EMP-102,2026-04-15,SPR-12,,Testing,8.0,True,Approved
+TS-000469,EMP-102,2026-04-16,SPR-12,,Testing,8.0,True,Approved
+TS-000470,EMP-102,2026-04-17,SPR-12,,Testing,8.0,True,Approved
+TS-000471,EMP-102,2026-04-20,SPR-12,,Development,8.0,True,Approved
+TS-000472,EMP-102,2026-04-21,SPR-12,,Code Review,8.0,True,Approved
+TS-000473,EMP-102,2026-04-22,SPR-12,,Development,8.0,True,Approved
+TS-000474,EMP-102,2026-04-23,SPR-12,,Testing,8.0,True,Approved
+TS-000475,EMP-103,2025-09-01,SPR-01,,Development,8.0,True,Approved
+TS-000476,EMP-103,2025-09-02,SPR-01,,Testing,8.4,True,Approved
+TS-000477,EMP-103,2025-09-03,SPR-01,,Development,8.6,True,Approved
+TS-000478,EMP-103,2025-09-04,SPR-01,,Development,8.0,True,Approved
+TS-000479,EMP-103,2025-09-08,SPR-01,,Development,8.0,True,Approved
+TS-000480,EMP-103,2025-09-09,SPR-01,,Support/Production fix,8.6,True,Approved
+TS-000481,EMP-103,2025-09-10,SPR-01,,Testing,8.0,True,Approved
+TS-000482,EMP-103,2025-09-11,SPR-01,,Testing,8.0,True,Approved
+TS-000483,EMP-103,2025-09-12,SPR-01,,Support/Production fix,8.0,True,Approved
+TS-000484,EMP-103,2025-09-15,SPR-02,,Design/BA,8.5,True,Approved
+TS-000485,EMP-103,2025-09-16,SPR-02,,Design/BA,8.0,True,Approved
+TS-000486,EMP-103,2025-09-17,SPR-02,,Development,8.5,True,Approved
+TS-000487,EMP-103,2025-09-18,SPR-02,,Meetings,8.6,True,Approved
+TS-000488,EMP-103,2025-09-19,SPR-02,,Development,8.5,True,Approved
+TS-000489,EMP-103,2025-09-22,SPR-02,,Code Review,8.3,True,Approved
+TS-000490,EMP-103,2025-09-23,SPR-02,,Meetings,8.0,True,Approved
+TS-000491,EMP-103,2025-09-24,SPR-02,,Development,8.7,True,Approved
+TS-000492,EMP-103,2025-09-25,SPR-02,,Development,8.0,True,Approved
+TS-000493,EMP-103,2025-09-26,SPR-02,,Development,8.2,True,Approved
+TS-000494,EMP-103,2025-09-29,SPR-03,,Development,8.0,True,Approved
+TS-000495,EMP-103,2025-09-30,SPR-03,,Development,8.2,True,Approved
+TS-000496,EMP-103,2025-10-01,SPR-03,,Design/BA,8.0,True,Approved
+TS-000497,EMP-103,2025-10-03,SPR-03,,Code Review,8.0,True,Approved
+TS-000498,EMP-103,2025-10-06,SPR-03,,Testing,8.1,True,Approved
+TS-000499,EMP-103,2025-10-07,SPR-03,,Design/BA,8.0,True,Approved
+TS-000500,EMP-103,2025-10-08,SPR-03,,Development,8.0,True,Approved
+TS-000501,EMP-103,2025-10-09,SPR-03,,Testing,8.0,True,Approved
+TS-000502,EMP-103,2025-10-10,SPR-03,,Code Review,8.0,True,Approved
+TS-000503,EMP-103,2025-10-13,SPR-03,,Development,8.0,True,Approved
+TS-000504,EMP-103,2025-10-14,SPR-04,,Development,8.0,True,Approved
+TS-000505,EMP-103,2025-10-15,SPR-04,,Development,8.0,True,Approved
+TS-000506,EMP-103,2025-10-16,SPR-04,,Design/BA,8.0,True,Approved
+TS-000507,EMP-103,2025-10-17,SPR-04,,Development,9.3,True,Approved
+TS-000508,EMP-103,2025-10-22,SPR-04,,Code Review,9.6,True,Approved
+TS-000509,EMP-103,2025-10-23,SPR-04,,Development,8.0,True,Approved
+TS-000510,EMP-103,2025-10-24,SPR-04,,Development,8.2,True,Approved
+TS-000511,EMP-103,2025-10-27,SPR-04,,Development,8.0,True,Approved
+TS-000512,EMP-103,2025-10-28,SPR-04,,Development,9.4,True,Approved
+TS-000513,EMP-103,2025-10-29,SPR-04,,Development,8.0,True,Approved
+TS-000514,EMP-103,2025-10-30,SPR-04,,Development,8.0,True,Approved
+TS-000515,EMP-103,2025-10-31,SPR-05,,Testing,8.4,True,Approved
+TS-000516,EMP-103,2025-11-03,SPR-05,,Design/BA,8.0,True,Approved
+TS-000517,EMP-103,2025-11-04,SPR-05,,Development,8.0,True,Approved
+TS-000518,EMP-103,2025-11-05,SPR-05,,Development,10.0,True,Approved
+TS-000519,EMP-103,2025-11-06,SPR-05,,Development,8.0,True,Approved
+TS-000520,EMP-103,2025-11-07,SPR-05,,Design/BA,9.6,True,Approved
+TS-000521,EMP-103,2025-11-10,SPR-05,,Development,8.0,True,Approved
+TS-000522,EMP-103,2025-11-11,SPR-05,,Code Review,8.0,True,Approved
+TS-000523,EMP-103,2025-11-12,SPR-05,,Testing,8.0,True,Approved
+TS-000524,EMP-103,2025-11-13,SPR-05,,Code Review,10.6,True,Approved
+TS-000525,EMP-103,2025-11-14,SPR-05,,Meetings,8.0,True,Approved
+TS-000526,EMP-103,2025-11-17,SPR-05,,Development,8.0,True,Approved
+TS-000527,EMP-103,2025-11-18,SPR-05,,Testing,9.9,True,Approved
+TS-000528,EMP-103,2025-11-19,SPR-05,,Development,8.0,True,Approved
+TS-000529,EMP-103,2025-11-20,SPR-05,,Testing,8.0,True,Approved
+TS-000530,EMP-103,2025-11-21,SPR-05,,Testing,8.0,True,Approved
+TS-000531,EMP-103,2025-11-24,SPR-06,,Development,8.0,True,Approved
+TS-000532,EMP-103,2025-11-25,SPR-06,,Testing,8.0,True,Approved
+TS-000533,EMP-103,2025-11-26,SPR-06,,Development,8.0,True,Approved
+TS-000534,EMP-103,2025-11-27,SPR-06,,Testing,8.0,True,Approved
+TS-000535,EMP-103,2025-11-28,SPR-06,,Development,8.0,True,Approved
+TS-000536,EMP-103,2025-12-01,SPR-06,,Development,11.8,True,Approved
+TS-000537,EMP-103,2025-12-02,SPR-06,,Development,8.0,True,Approved
+TS-000538,EMP-103,2025-12-03,SPR-06,,Testing,8.0,True,Approved
+TS-000539,EMP-103,2025-12-04,SPR-06,,Development,8.0,True,Approved
+TS-000540,EMP-103,2025-12-05,SPR-06,,Design/BA,8.0,True,Approved
+TS-000541,EMP-103,2025-12-08,SPR-06,,Testing,9.7,True,Approved
+TS-000542,EMP-103,2025-12-09,SPR-06,,Design/BA,12.1,True,Approved
+TS-000543,EMP-103,2025-12-10,SPR-06,,Meetings,8.0,True,Approved
+TS-000544,EMP-103,2025-12-11,SPR-06,,Testing,8.6,True,Approved
+TS-000545,EMP-103,2025-12-12,SPR-06,,Meetings,8.0,True,Approved
+TS-000546,EMP-103,2025-12-15,SPR-06,,Meetings,8.0,True,Approved
+TS-000547,EMP-103,2025-12-16,SPR-06,,Development,8.0,True,Approved
+TS-000548,EMP-103,2025-12-17,SPR-06,,Design/BA,8.0,True,Approved
+TS-000549,EMP-103,2025-12-18,SPR-07,,Testing,8.0,True,Approved
+TS-000550,EMP-103,2025-12-19,SPR-07,,Support/Production fix,8.0,True,Approved
+TS-000551,EMP-103,2025-12-22,SPR-07,,Development,10.1,True,Approved
+TS-000552,EMP-103,2025-12-23,SPR-07,,Development,8.0,True,Approved
+TS-000553,EMP-103,2025-12-24,SPR-07,,Design/BA,8.0,True,Approved
+TS-000554,EMP-103,2025-12-26,SPR-07,,Testing,8.0,True,Approved
+TS-000555,EMP-103,2025-12-29,SPR-07,,Development,8.0,True,Approved
+TS-000556,EMP-103,2025-12-30,SPR-07,,Meetings,8.0,True,Approved
+TS-000557,EMP-103,2025-12-31,SPR-07,,Meetings,10.1,True,Approved
+TS-000558,EMP-103,2026-01-02,SPR-07,,Development,8.0,True,Approved
+TS-000559,EMP-103,2026-01-05,SPR-07,,Testing,10.6,True,Approved
+TS-000560,EMP-103,2026-01-06,SPR-07,,Testing,8.0,True,Approved
+TS-000561,EMP-103,2026-01-07,SPR-07,,Testing,8.0,True,Approved
+TS-000562,EMP-103,2026-01-08,SPR-07,,Development,8.0,True,Approved
+TS-000563,EMP-103,2026-01-09,SPR-07,,Meetings,9.4,True,Approved
+TS-000564,EMP-103,2026-01-12,SPR-08,,Development,10.2,True,Approved
+TS-000565,EMP-103,2026-01-13,SPR-08,,Testing,9.8,True,Approved
+TS-000566,EMP-103,2026-01-15,SPR-08,,Development,9.0,True,Approved
+TS-000567,EMP-103,2026-01-16,SPR-08,,Testing,11.9,True,Approved
+TS-000568,EMP-103,2026-01-19,SPR-08,,Design/BA,8.1,True,Approved
+TS-000569,EMP-103,2026-01-20,SPR-08,,Testing,10.9,True,Approved
+TS-000570,EMP-103,2026-01-21,SPR-08,,Development,12.0,True,Approved
+TS-000571,EMP-103,2026-01-22,SPR-08,,Development,8.0,True,Approved
+TS-000572,EMP-103,2026-01-23,SPR-08,,Development,8.0,True,Approved
+TS-000573,EMP-103,2026-01-27,SPR-08,,Meetings,9.5,True,Approved
+TS-000574,EMP-103,2026-01-28,SPR-08,,Testing,8.0,True,Approved
+TS-000575,EMP-103,2026-01-29,SPR-08,,Development,8.0,True,Approved
+TS-000576,EMP-103,2026-01-30,SPR-08,,Development,11.5,True,Approved
+TS-000577,EMP-103,2026-02-02,SPR-08,,Development,8.0,True,Approved
+TS-000578,EMP-103,2026-02-03,SPR-08,,Development,8.0,True,Approved
+TS-000579,EMP-103,2026-02-04,SPR-08,,Meetings,8.0,True,Approved
+TS-000580,EMP-103,2026-02-05,SPR-08,,Development,8.0,True,Approved
+TS-000581,EMP-103,2026-02-06,SPR-09,,Development,8.0,True,Approved
+TS-000582,EMP-103,2026-02-09,SPR-09,,Design/BA,8.0,True,Approved
+TS-000583,EMP-103,2026-02-10,SPR-09,,Development,8.0,True,Approved
+TS-000584,EMP-103,2026-02-11,SPR-09,,Development,8.7,True,Approved
+TS-000585,EMP-103,2026-02-12,SPR-09,,Development,8.1,True,Approved
+TS-000586,EMP-103,2026-02-13,SPR-09,,Design/BA,8.2,True,Approved
+TS-000587,EMP-103,2026-02-16,SPR-09,,Design/BA,8.2,True,Approved
+TS-000588,EMP-103,2026-02-17,SPR-09,,Support/Production fix,8.0,True,Approved
+TS-000589,EMP-103,2026-02-18,SPR-09,,Development,8.2,True,Approved
+TS-000590,EMP-103,2026-02-19,SPR-09,,Development,8.1,True,Approved
+TS-000591,EMP-103,2026-02-20,SPR-09,,Code Review,8.4,True,Approved
+TS-000592,EMP-103,2026-02-23,SPR-09,,Testing,8.0,True,Approved
+TS-000593,EMP-103,2026-02-24,SPR-09,,Development,8.0,True,Approved
+TS-000594,EMP-103,2026-02-25,SPR-09,,Development,8.6,True,Approved
+TS-000595,EMP-103,2026-02-26,SPR-09,,Development,8.4,True,Approved
+TS-000596,EMP-103,2026-02-27,SPR-10,,Design/BA,8.0,True,Approved
+TS-000597,EMP-103,2026-03-02,SPR-10,,Development,8.3,True,Approved
+TS-000598,EMP-103,2026-03-03,SPR-10,,Development,8.0,True,Approved
+TS-000599,EMP-103,2026-03-04,SPR-10,,Code Review,8.0,True,Approved
+TS-000600,EMP-103,2026-03-05,SPR-10,,Development,8.4,True,Approved
+TS-000601,EMP-103,2026-03-06,SPR-10,,Design/BA,8.0,True,Approved
+TS-000602,EMP-103,2026-03-09,SPR-10,,Testing,8.0,True,Approved
+TS-000603,EMP-103,2026-03-10,SPR-10,,Testing,8.0,True,Approved
+TS-000604,EMP-103,2026-03-11,SPR-10,,Meetings,8.0,True,Approved
+TS-000605,EMP-103,2026-03-12,SPR-10,,Testing,8.0,True,Approved
+TS-000606,EMP-103,2026-03-13,SPR-10,,Development,9.0,True,Approved
+TS-000607,EMP-103,2026-03-16,SPR-10,,Development,8.7,True,Approved
+TS-000608,EMP-103,2026-03-17,SPR-10,,Meetings,8.3,True,Approved
+TS-000609,EMP-103,2026-03-18,SPR-11,,Development,8.0,True,Approved
+TS-000610,EMP-103,2026-03-19,SPR-11,,Support/Production fix,9.7,True,Approved
+TS-000611,EMP-103,2026-03-23,SPR-11,,Development,8.7,True,Approved
+TS-000612,EMP-103,2026-03-24,SPR-11,,Meetings,9.6,True,Approved
+TS-000613,EMP-103,2026-03-25,SPR-11,,Code Review,8.3,True,Approved
+TS-000614,EMP-103,2026-03-26,SPR-11,,Code Review,9.8,True,Approved
+TS-000615,EMP-103,2026-03-27,SPR-11,,Development,9.2,True,Approved
+TS-000616,EMP-103,2026-03-30,SPR-11,,Support/Production fix,10.0,True,Approved
+TS-000617,EMP-103,2026-04-01,SPR-11,,Design/BA,8.0,True,Approved
+TS-000618,EMP-103,2026-04-02,SPR-11,,Support/Production fix,8.0,True,Approved
+TS-000619,EMP-103,2026-04-03,SPR-11,,Code Review,8.0,True,Approved
+TS-000620,EMP-103,2026-04-06,SPR-12,,Development,8.0,True,Approved
+TS-000621,EMP-103,2026-04-07,SPR-12,,Design/BA,8.0,True,Approved
+TS-000622,EMP-103,2026-04-08,SPR-12,,Development,8.5,True,Approved
+TS-000623,EMP-103,2026-04-09,SPR-12,,Development,8.0,True,Approved
+TS-000624,EMP-103,2026-04-10,SPR-12,,Testing,8.3,True,Approved
+TS-000625,EMP-103,2026-04-13,SPR-12,,Development,8.0,True,Approved
+TS-000626,EMP-103,2026-04-15,SPR-12,,Development,8.0,True,Approved
+TS-000627,EMP-103,2026-04-16,SPR-12,,Development,8.0,True,Approved
+TS-000628,EMP-103,2026-04-17,SPR-12,,Meetings,8.0,True,Approved
+TS-000629,EMP-103,2026-04-20,SPR-12,,Support/Production fix,8.5,True,Approved
+TS-000630,EMP-103,2026-04-21,SPR-12,,Development,8.0,True,Approved
+TS-000631,EMP-103,2026-04-22,SPR-12,,Testing,8.4,True,Approved
+TS-000632,EMP-103,2026-04-23,SPR-12,,Development,8.0,True,Approved
+TS-000633,EMP-104,2025-09-01,SPR-01,,Development,8.0,True,Approved
+TS-000634,EMP-104,2025-09-02,SPR-01,,Development,8.0,True,Approved
+TS-000635,EMP-104,2025-09-03,SPR-01,,Support/Production fix,8.0,True,Approved
+TS-000636,EMP-104,2025-09-04,SPR-01,,Development,8.7,True,Approved
+TS-000637,EMP-104,2025-09-08,SPR-01,,Design/BA,8.8,True,Approved
+TS-000638,EMP-104,2025-09-09,SPR-01,,Testing,8.0,True,Approved
+TS-000639,EMP-104,2025-09-10,SPR-01,,Meetings,8.4,True,Approved
+TS-000640,EMP-104,2025-09-11,SPR-01,,Meetings,8.1,True,Approved
+TS-000641,EMP-104,2025-09-12,SPR-01,,Development,8.0,True,Approved
+TS-000642,EMP-104,2025-09-15,SPR-02,,Support/Production fix,8.6,True,Approved
+TS-000643,EMP-104,2025-09-16,SPR-02,,Support/Production fix,8.0,True,Approved
+TS-000644,EMP-104,2025-09-17,SPR-02,,Development,8.0,True,Approved
+TS-000645,EMP-104,2025-09-18,SPR-02,,Testing,8.0,True,Approved
+TS-000646,EMP-104,2025-09-19,SPR-02,,Development,8.0,True,Approved
+TS-000647,EMP-104,2025-09-22,SPR-02,,Design/BA,8.3,True,Approved
+TS-000648,EMP-104,2025-09-23,SPR-02,,Development,8.2,True,Approved
+TS-000649,EMP-104,2025-09-24,SPR-02,,Design/BA,8.0,True,Approved
+TS-000650,EMP-104,2025-09-25,SPR-02,,Code Review,8.0,True,Approved
+TS-000651,EMP-104,2025-09-26,SPR-02,,Design/BA,8.0,True,Approved
+TS-000652,EMP-104,2025-09-29,SPR-03,,Development,8.5,True,Approved
+TS-000653,EMP-104,2025-09-30,SPR-03,,Development,8.0,True,Approved
+TS-000654,EMP-104,2025-10-01,SPR-03,,Development,8.0,True,Approved
+TS-000655,EMP-104,2025-10-03,SPR-03,,Design/BA,8.0,True,Approved
+TS-000656,EMP-104,2025-10-06,SPR-03,,Development,8.0,True,Approved
+TS-000657,EMP-104,2025-10-07,SPR-03,,Development,8.0,True,Approved
+TS-000658,EMP-104,2025-10-08,SPR-03,,Development,8.0,True,Approved
+TS-000659,EMP-104,2025-10-09,SPR-03,,Code Review,8.1,True,Approved
+TS-000660,EMP-104,2025-10-10,SPR-03,,Meetings,8.3,True,Approved
+TS-000661,EMP-104,2025-10-13,SPR-03,,Development,8.5,True,Approved
+TS-000662,EMP-104,2025-10-14,SPR-04,,Development,9.1,True,Approved
+TS-000663,EMP-104,2025-10-15,SPR-04,,Support/Production fix,8.0,True,Approved
+TS-000664,EMP-104,2025-10-16,SPR-04,,Development,8.0,True,Approved
+TS-000665,EMP-104,2025-10-17,SPR-04,,Development,8.0,True,Approved
+TS-000666,EMP-104,2025-10-22,SPR-04,,Code Review,8.0,True,Approved
+TS-000667,EMP-104,2025-10-23,SPR-04,,Meetings,8.3,True,Approved
+TS-000668,EMP-104,2025-10-24,SPR-04,,Design/BA,8.0,True,Approved
+TS-000669,EMP-104,2025-10-27,SPR-04,,Support/Production fix,8.0,True,Approved
+TS-000670,EMP-104,2025-10-28,SPR-04,,Code Review,8.0,True,Approved
+TS-000671,EMP-104,2025-10-29,SPR-04,,Meetings,8.0,True,Approved
+TS-000672,EMP-104,2025-10-30,SPR-04,,Development,8.0,True,Approved
+TS-000673,EMP-104,2025-10-31,SPR-05,,Testing,9.3,True,Approved
+TS-000674,EMP-104,2025-11-03,SPR-05,,Code Review,8.0,True,Approved
+TS-000675,EMP-104,2025-11-04,SPR-05,,Testing,8.0,True,Approved
+TS-000676,EMP-104,2025-11-05,SPR-05,,Design/BA,8.0,True,Approved
+TS-000677,EMP-104,2025-11-06,SPR-05,,Development,9.5,True,Approved
+TS-000678,EMP-104,2025-11-07,SPR-05,,Testing,9.2,True,Approved
+TS-000679,EMP-104,2025-11-10,SPR-05,,Development,8.0,True,Approved
+TS-000680,EMP-104,2025-11-11,SPR-05,,Development,8.0,True,Approved
+TS-000681,EMP-104,2025-11-12,SPR-05,,Development,9.9,True,Approved
+TS-000682,EMP-104,2025-11-13,SPR-05,,Meetings,9.0,True,Approved
+TS-000683,EMP-104,2025-11-14,SPR-05,,Testing,8.0,True,Approved
+TS-000684,EMP-104,2025-11-17,SPR-05,,Development,8.0,True,Approved
+TS-000685,EMP-104,2025-11-18,SPR-05,,Testing,8.0,True,Approved
+TS-000686,EMP-104,2025-11-19,SPR-05,,Development,8.0,True,Approved
+TS-000687,EMP-104,2025-11-20,SPR-05,,Development,8.0,True,Approved
+TS-000688,EMP-104,2025-11-21,SPR-05,,Design/BA,9.7,True,Approved
+TS-000689,EMP-105,2025-09-01,SPR-01,,Development,8.0,True,Approved
+TS-000690,EMP-105,2025-09-02,SPR-01,,Development,8.0,True,Approved
+TS-000691,EMP-105,2025-09-03,SPR-01,,Development,8.3,True,Approved
+TS-000692,EMP-105,2025-09-04,SPR-01,,Design/BA,8.0,True,Approved
+TS-000693,EMP-105,2025-09-08,SPR-01,,Development,8.0,True,Approved
+TS-000694,EMP-105,2025-09-09,SPR-01,,Development,8.0,True,Approved
+TS-000695,EMP-105,2025-09-10,SPR-01,,Meetings,8.0,True,Approved
+TS-000696,EMP-105,2025-09-11,SPR-01,,Development,8.0,True,Approved
+TS-000697,EMP-105,2025-09-12,SPR-01,,Development,8.5,True,Approved
+TS-000698,EMP-105,2025-09-15,SPR-02,,Design/BA,8.0,True,Approved
+TS-000699,EMP-105,2025-09-16,SPR-02,,Development,8.0,True,Approved
+TS-000700,EMP-105,2025-09-17,SPR-02,,Testing,8.0,True,Approved
+TS-000701,EMP-105,2025-09-18,SPR-02,,Support/Production fix,8.0,True,Approved
+TS-000702,EMP-105,2025-09-19,SPR-02,,Code Review,8.0,True,Approved
+TS-000703,EMP-105,2025-09-22,SPR-02,,Meetings,8.0,True,Approved
+TS-000704,EMP-105,2025-09-23,SPR-02,,Meetings,8.0,True,Approved
+TS-000705,EMP-105,2025-09-24,SPR-02,,Design/BA,8.3,True,Approved
+TS-000706,EMP-105,2025-09-25,SPR-02,,Design/BA,8.0,True,Approved
+TS-000707,EMP-105,2025-09-26,SPR-02,,Development,8.0,True,Approved
+TS-000708,EMP-105,2025-09-29,SPR-03,,Design/BA,8.1,True,Approved
+TS-000709,EMP-105,2025-09-30,SPR-03,,Meetings,8.5,True,Approved
+TS-000710,EMP-105,2025-10-01,SPR-03,,Development,8.0,True,Approved
+TS-000711,EMP-105,2025-10-03,SPR-03,,Development,8.0,True,Approved
+TS-000712,EMP-105,2025-10-06,SPR-03,,Design/BA,8.0,True,Approved
+TS-000713,EMP-105,2025-10-07,SPR-03,,Design/BA,8.1,True,Approved
+TS-000714,EMP-105,2025-10-08,SPR-03,,Design/BA,8.0,True,Approved
+TS-000715,EMP-105,2025-10-09,SPR-03,,Design/BA,8.0,True,Approved
+TS-000716,EMP-105,2025-10-10,SPR-03,,Testing,8.0,True,Approved
+TS-000717,EMP-105,2025-10-13,SPR-03,,Development,8.0,True,Approved
+TS-000718,EMP-105,2025-10-14,SPR-04,,Development,8.0,True,Approved
+TS-000719,EMP-105,2025-10-15,SPR-04,,Design/BA,8.0,True,Approved
+TS-000720,EMP-105,2025-10-16,SPR-04,,Testing,9.6,True,Approved
+TS-000721,EMP-105,2025-10-17,SPR-04,,Support/Production fix,8.0,True,Approved
+TS-000722,EMP-105,2025-10-22,SPR-04,,Development,8.0,True,Approved
+TS-000723,EMP-105,2025-10-23,SPR-04,,Development,8.0,True,Approved
+TS-000724,EMP-105,2025-10-24,SPR-04,,Development,9.2,True,Approved
+TS-000725,EMP-105,2025-10-27,SPR-04,,Development,8.5,True,Approved
+TS-000726,EMP-105,2025-10-28,SPR-04,,Development,9.5,True,Approved
+TS-000727,EMP-105,2025-10-29,SPR-04,,Code Review,8.0,True,Approved
+TS-000728,EMP-105,2025-10-30,SPR-04,,Development,9.5,True,Approved
+TS-000729,EMP-105,2025-10-31,SPR-05,,Design/BA,10.1,True,Approved
+TS-000730,EMP-105,2025-11-03,SPR-05,,Meetings,8.0,True,Approved
+TS-000731,EMP-105,2025-11-04,SPR-05,,Testing,8.0,True,Approved
+TS-000732,EMP-105,2025-11-05,SPR-05,,Design/BA,8.0,True,Approved
+TS-000733,EMP-105,2025-11-06,SPR-05,,Development,8.9,True,Approved
+TS-000734,EMP-105,2025-11-07,SPR-05,,Development,8.0,True,Approved
+TS-000735,EMP-105,2025-11-10,SPR-05,,Code Review,11.0,True,Approved
+TS-000736,EMP-105,2025-11-11,SPR-05,,Support/Production fix,8.0,True,Approved
+TS-000737,EMP-105,2025-11-12,SPR-05,,Testing,8.0,True,Approved
+TS-000738,EMP-105,2025-11-13,SPR-05,,Testing,8.8,True,Approved
+TS-000739,EMP-105,2025-11-14,SPR-05,,Testing,8.0,True,Approved
+TS-000740,EMP-105,2025-11-17,SPR-05,,Testing,8.0,True,Approved
+TS-000741,EMP-105,2025-11-18,SPR-05,,Testing,8.5,True,Approved
+TS-000742,EMP-105,2025-11-19,SPR-05,,Testing,8.0,True,Approved
+TS-000743,EMP-105,2025-11-20,SPR-05,,Testing,8.0,True,Approved
+TS-000744,EMP-105,2025-11-21,SPR-05,,Meetings,8.0,True,Approved
+TS-000745,EMP-105,2025-11-24,SPR-06,,Testing,9.3,True,Approved
+TS-000746,EMP-105,2025-11-25,SPR-06,,Development,8.0,True,Approved
+TS-000747,EMP-105,2025-11-26,SPR-06,,Development,8.0,True,Approved
+TS-000748,EMP-105,2025-11-27,SPR-06,,Development,8.0,True,Approved
+TS-000749,EMP-105,2025-11-28,SPR-06,,Testing,8.0,True,Approved
+TS-000750,EMP-105,2025-12-01,SPR-06,,Design/BA,9.0,True,Approved
+TS-000751,EMP-105,2025-12-02,SPR-06,,Testing,9.2,True,Approved
+TS-000752,EMP-105,2025-12-03,SPR-06,,Development,9.6,True,Approved
+TS-000753,EMP-105,2025-12-04,SPR-06,,Code Review,10.0,True,Approved
+TS-000754,EMP-105,2025-12-05,SPR-06,,Development,8.0,True,Approved
+TS-000755,EMP-105,2025-12-08,SPR-06,,Development,9.2,True,Approved
+TS-000756,EMP-105,2025-12-09,SPR-06,,Development,8.0,True,Approved
+TS-000757,EMP-105,2025-12-10,SPR-06,,Code Review,8.0,True,Approved
+TS-000758,EMP-105,2025-12-11,SPR-06,,Development,10.2,True,Approved
+TS-000759,EMP-105,2025-12-12,SPR-06,,Design/BA,9.3,True,Approved
+TS-000760,EMP-105,2025-12-15,SPR-06,,Code Review,8.9,True,Approved
+TS-000761,EMP-105,2025-12-16,SPR-06,,Code Review,8.0,True,Approved
+TS-000762,EMP-105,2025-12-17,SPR-06,,Development,8.0,True,Approved
+TS-000763,EMP-105,2025-12-18,SPR-07,,Testing,10.1,True,Approved
+TS-000764,EMP-105,2025-12-19,SPR-07,,Development,8.0,True,Approved
+TS-000765,EMP-105,2025-12-22,SPR-07,,Design/BA,8.0,True,Approved
+TS-000766,EMP-105,2025-12-23,SPR-07,,Meetings,8.0,True,Approved
+TS-000767,EMP-105,2025-12-24,SPR-07,,Development,8.3,True,Approved
+TS-000768,EMP-105,2025-12-26,SPR-07,,Development,8.0,True,Approved
+TS-000769,EMP-105,2025-12-29,SPR-07,,Design/BA,8.0,True,Approved
+TS-000770,EMP-105,2025-12-30,SPR-07,,Development,10.1,True,Approved
+TS-000771,EMP-105,2025-12-31,SPR-07,,Testing,8.0,True,Approved
+TS-000772,EMP-105,2026-01-02,SPR-07,,Development,11.0,True,Approved
+TS-000773,EMP-105,2026-01-05,SPR-07,,Development,8.0,True,Approved
+TS-000774,EMP-105,2026-01-06,SPR-07,,Development,8.0,True,Approved
+TS-000775,EMP-105,2026-01-07,SPR-07,,Development,10.2,True,Approved
+TS-000776,EMP-105,2026-01-08,SPR-07,,Development,8.0,True,Approved
+TS-000777,EMP-105,2026-01-09,SPR-07,,Development,8.0,True,Approved
+TS-000778,EMP-105,2026-01-12,SPR-08,,Support/Production fix,8.0,True,Approved
+TS-000779,EMP-105,2026-01-13,SPR-08,,Development,8.0,True,Approved
+TS-000780,EMP-105,2026-01-15,SPR-08,,Development,11.4,True,Approved
+TS-000781,EMP-105,2026-01-16,SPR-08,,Testing,8.0,True,Approved
+TS-000782,EMP-105,2026-01-19,SPR-08,,Design/BA,8.6,True,Approved
+TS-000783,EMP-105,2026-01-20,SPR-08,,Testing,9.8,True,Approved
+TS-000784,EMP-105,2026-01-21,SPR-08,,Testing,8.0,True,Approved
+TS-000785,EMP-105,2026-01-22,SPR-08,,Development,8.0,True,Approved
+TS-000786,EMP-105,2026-01-23,SPR-08,,Design/BA,8.0,True,Approved
+TS-000787,EMP-105,2026-01-27,SPR-08,,Development,10.7,True,Approved
+TS-000788,EMP-105,2026-01-28,SPR-08,,Development,8.2,True,Approved
+TS-000789,EMP-105,2026-01-29,SPR-08,,Testing,8.0,True,Approved
+TS-000790,EMP-105,2026-01-30,SPR-08,,Testing,11.2,True,Approved
+TS-000791,EMP-105,2026-02-02,SPR-08,,Meetings,8.0,True,Approved
+TS-000792,EMP-105,2026-02-03,SPR-08,,Development,8.0,True,Approved
+TS-000793,EMP-105,2026-02-04,SPR-08,,Development,8.0,True,Approved
+TS-000794,EMP-105,2026-02-05,SPR-08,,Design/BA,8.0,True,Approved
+TS-000795,EMP-105,2026-02-06,SPR-09,,Testing,8.0,True,Approved
+TS-000796,EMP-105,2026-02-09,SPR-09,,Meetings,8.0,True,Approved
+TS-000797,EMP-105,2026-02-10,SPR-09,,Support/Production fix,8.0,True,Approved
+TS-000798,EMP-105,2026-02-11,SPR-09,,Design/BA,8.1,True,Approved
+TS-000799,EMP-105,2026-02-12,SPR-09,,Development,8.2,True,Approved
+TS-000800,EMP-105,2026-02-13,SPR-09,,Development,8.0,True,Approved
+TS-000801,EMP-105,2026-02-16,SPR-09,,Code Review,8.0,True,Approved
+TS-000802,EMP-105,2026-02-17,SPR-09,,Meetings,8.0,True,Approved
+TS-000803,EMP-105,2026-02-18,SPR-09,,Development,8.0,True,Approved
+TS-000804,EMP-105,2026-02-19,SPR-09,,Design/BA,8.0,True,Approved
+TS-000805,EMP-105,2026-02-20,SPR-09,,Development,8.0,True,Approved
+TS-000806,EMP-105,2026-02-23,SPR-09,,Meetings,8.0,True,Approved
+TS-000807,EMP-105,2026-02-24,SPR-09,,Design/BA,8.0,True,Approved
+TS-000808,EMP-105,2026-02-25,SPR-09,,Development,8.4,True,Approved
+TS-000809,EMP-105,2026-02-26,SPR-09,,Development,8.1,True,Approved
+TS-000810,EMP-105,2026-02-27,SPR-10,,Meetings,8.9,True,Approved
+TS-000811,EMP-105,2026-03-02,SPR-10,,Code Review,8.0,True,Approved
+TS-000812,EMP-105,2026-03-03,SPR-10,,Testing,8.0,True,Approved
+TS-000813,EMP-105,2026-03-04,SPR-10,,Development,8.1,True,Approved
+TS-000814,EMP-105,2026-03-05,SPR-10,,Development,8.0,True,Approved
+TS-000815,EMP-105,2026-03-06,SPR-10,,Design/BA,8.0,True,Approved
+TS-000816,EMP-105,2026-03-09,SPR-10,,Development,9.1,True,Approved
+TS-000817,EMP-105,2026-03-10,SPR-10,,Code Review,9.1,True,Approved
+TS-000818,EMP-105,2026-03-11,SPR-10,,Testing,8.0,True,Approved
+TS-000819,EMP-105,2026-03-12,SPR-10,,Development,8.0,True,Approved
+TS-000820,EMP-105,2026-03-13,SPR-10,,Development,8.1,True,Approved
+TS-000821,EMP-105,2026-03-16,SPR-10,,Code Review,8.0,True,Approved
+TS-000822,EMP-105,2026-03-17,SPR-10,,Code Review,8.9,True,Approved
+TS-000823,EMP-105,2026-03-18,SPR-11,,Development,8.0,True,Approved
+TS-000824,EMP-105,2026-03-19,SPR-11,,Development,8.0,True,Approved
+TS-000825,EMP-105,2026-03-23,SPR-11,,Development,9.0,True,Approved
+TS-000826,EMP-105,2026-03-24,SPR-11,,Support/Production fix,9.7,True,Approved
+TS-000827,EMP-105,2026-03-25,SPR-11,,Testing,10.1,True,Approved
+TS-000828,EMP-105,2026-03-26,SPR-11,,Development,8.0,True,Approved
+TS-000829,EMP-105,2026-03-27,SPR-11,,Support/Production fix,8.0,True,Approved
+TS-000830,EMP-105,2026-03-30,SPR-11,,Design/BA,8.0,True,Approved
+TS-000831,EMP-105,2026-04-01,SPR-11,,Development,8.0,True,Approved
+TS-000832,EMP-105,2026-04-02,SPR-11,,Development,8.6,True,Approved
+TS-000833,EMP-105,2026-04-03,SPR-11,,Testing,9.8,True,Approved
+TS-000834,EMP-105,2026-04-06,SPR-12,,Testing,8.3,True,Approved
+TS-000835,EMP-105,2026-04-07,SPR-12,,Support/Production fix,8.0,True,Approved
+TS-000836,EMP-105,2026-04-08,SPR-12,,Design/BA,8.0,True,Approved
+TS-000837,EMP-105,2026-04-09,SPR-12,,Code Review,8.0,True,Approved
+TS-000838,EMP-105,2026-04-10,SPR-12,,Meetings,8.1,True,Approved
+TS-000839,EMP-105,2026-04-13,SPR-12,,Development,8.2,True,Approved
+TS-000840,EMP-105,2026-04-15,SPR-12,,Design/BA,8.7,True,Approved
+TS-000841,EMP-105,2026-04-16,SPR-12,,Development,8.0,True,Approved
+TS-000842,EMP-105,2026-04-17,SPR-12,,Development,8.9,True,Approved
+TS-000843,EMP-105,2026-04-20,SPR-12,,Development,8.0,True,Approved
+TS-000844,EMP-105,2026-04-21,SPR-12,,Development,8.2,True,Approved
+TS-000845,EMP-105,2026-04-22,SPR-12,,Development,8.0,True,Approved
+TS-000846,EMP-105,2026-04-23,SPR-12,,Development,8.2,True,Approved
+TS-000847,EMP-106,2025-09-01,SPR-01,,Support/Production fix,8.0,True,Approved
+TS-000848,EMP-106,2025-09-02,SPR-01,,Code Review,8.0,True,Approved
+TS-000849,EMP-106,2025-09-03,SPR-01,,Development,8.4,True,Approved
+TS-000850,EMP-106,2025-09-04,SPR-01,,Support/Production fix,8.0,True,Approved
+TS-000851,EMP-106,2025-09-08,SPR-01,,Development,8.0,True,Approved
+TS-000852,EMP-106,2025-09-09,SPR-01,,Development,8.4,True,Approved
+TS-000853,EMP-106,2025-09-10,SPR-01,,Testing,8.0,True,Approved
+TS-000854,EMP-106,2025-09-11,SPR-01,,Development,8.0,True,Approved
+TS-000855,EMP-106,2025-09-12,SPR-01,,Design/BA,8.8,True,Approved
+TS-000856,EMP-106,2025-09-15,SPR-02,,Development,8.2,True,Approved
+TS-000857,EMP-106,2025-09-16,SPR-02,,Development,8.0,True,Approved
+TS-000858,EMP-106,2025-09-17,SPR-02,,Support/Production fix,8.2,True,Approved
+TS-000859,EMP-106,2025-09-18,SPR-02,,Development,8.0,True,Approved
+TS-000860,EMP-106,2025-09-19,SPR-02,,Testing,8.0,True,Approved
+TS-000861,EMP-106,2025-09-22,SPR-02,,Development,8.0,True,Approved
+TS-000862,EMP-106,2025-09-23,SPR-02,,Development,8.0,True,Approved
+TS-000863,EMP-106,2025-09-24,SPR-02,,Code Review,8.0,True,Approved
+TS-000864,EMP-106,2025-09-25,SPR-02,,Meetings,8.3,True,Approved
+TS-000865,EMP-106,2025-09-26,SPR-02,,Development,8.0,True,Approved
+TS-000866,EMP-106,2025-09-29,SPR-03,,Development,8.1,True,Approved
+TS-000867,EMP-106,2025-09-30,SPR-03,,Code Review,8.0,True,Approved
+TS-000868,EMP-106,2025-10-01,SPR-03,,Testing,8.0,True,Approved
+TS-000869,EMP-106,2025-10-03,SPR-03,,Code Review,8.0,True,Approved
+TS-000870,EMP-106,2025-10-06,SPR-03,,Development,8.0,True,Approved
+TS-000871,EMP-106,2025-10-07,SPR-03,,Design/BA,8.0,True,Approved
+TS-000872,EMP-106,2025-10-08,SPR-03,,Testing,8.0,True,Approved
+TS-000873,EMP-106,2025-10-09,SPR-03,,Support/Production fix,8.3,True,Approved
+TS-000874,EMP-106,2025-10-10,SPR-03,,Support/Production fix,8.0,True,Approved
+TS-000875,EMP-106,2025-10-13,SPR-03,,Testing,8.2,True,Approved
+TS-000876,EMP-106,2025-10-14,SPR-04,,Development,9.5,True,Approved
+TS-000877,EMP-106,2025-10-15,SPR-04,,Development,8.0,True,Approved
+TS-000878,EMP-106,2025-10-16,SPR-04,,Development,8.1,True,Approved
+TS-000879,EMP-106,2025-10-17,SPR-04,,Development,8.2,True,Approved
+TS-000880,EMP-106,2025-10-22,SPR-04,,Design/BA,8.8,True,Approved
+TS-000881,EMP-106,2025-10-23,SPR-04,,Development,8.0,True,Approved
+TS-000882,EMP-106,2025-10-24,SPR-04,,Testing,8.0,True,Approved
+TS-000883,EMP-106,2025-10-27,SPR-04,,Testing,8.0,True,Approved
+TS-000884,EMP-106,2025-10-28,SPR-04,,Support/Production fix,8.0,True,Approved
+TS-000885,EMP-106,2025-10-29,SPR-04,,Testing,8.0,True,Approved
+TS-000886,EMP-106,2025-10-30,SPR-04,,Development,8.3,True,Approved
+TS-000887,EMP-106,2025-10-31,SPR-05,,Design/BA,8.0,True,Approved
+TS-000888,EMP-106,2025-11-03,SPR-05,,Development,11.1,True,Approved
+TS-000889,EMP-106,2025-11-04,SPR-05,,Development,8.6,True,Approved
+TS-000890,EMP-106,2025-11-05,SPR-05,,Development,10.5,True,Approved
+TS-000891,EMP-106,2025-11-06,SPR-05,,Testing,8.0,True,Approved
+TS-000892,EMP-106,2025-11-07,SPR-05,,Meetings,10.7,True,Approved
+TS-000893,EMP-106,2025-11-10,SPR-05,,Development,8.7,True,Approved
+TS-000894,EMP-106,2025-11-11,SPR-05,,Development,8.0,True,Approved
+TS-000895,EMP-106,2025-11-12,SPR-05,,Design/BA,8.0,True,Approved
+TS-000896,EMP-106,2025-11-13,SPR-05,,Design/BA,8.0,True,Approved
+TS-000897,EMP-106,2025-11-14,SPR-05,,Testing,8.0,True,Approved
+TS-000898,EMP-106,2025-11-17,SPR-05,,Development,10.1,True,Approved
+TS-000899,EMP-106,2025-11-18,SPR-05,,Development,8.0,True,Approved
+TS-000900,EMP-106,2025-11-19,SPR-05,,Design/BA,10.1,True,Approved
+TS-000901,EMP-106,2025-11-20,SPR-05,,Meetings,9.8,True,Approved
+TS-000902,EMP-106,2025-11-21,SPR-05,,Design/BA,8.0,True,Approved
+TS-000903,EMP-106,2025-11-24,SPR-06,,Code Review,8.0,True,Approved
+TS-000904,EMP-106,2025-11-25,SPR-06,,Development,8.0,True,Approved
+TS-000905,EMP-106,2025-11-26,SPR-06,,Code Review,8.0,True,Approved
+TS-000906,EMP-106,2025-11-27,SPR-06,,Development,8.0,True,Approved
+TS-000907,EMP-106,2025-11-28,SPR-06,,Testing,8.0,True,Approved
+TS-000908,EMP-106,2025-12-01,SPR-06,,Meetings,8.0,True,Approved
+TS-000909,EMP-106,2025-12-02,SPR-06,,Testing,8.0,True,Approved
+TS-000910,EMP-106,2025-12-03,SPR-06,,Development,8.0,True,Approved
+TS-000911,EMP-106,2025-12-04,SPR-06,,Code Review,8.0,True,Approved
+TS-000912,EMP-106,2025-12-05,SPR-06,,Testing,8.0,True,Approved
+TS-000913,EMP-106,2025-12-08,SPR-06,,Code Review,8.8,True,Approved
+TS-000914,EMP-106,2025-12-09,SPR-06,,Testing,10.8,True,Approved
+TS-000915,EMP-106,2025-12-10,SPR-06,,Code Review,8.1,True,Approved
+TS-000916,EMP-106,2025-12-11,SPR-06,,Code Review,8.0,True,Approved
+TS-000917,EMP-106,2025-12-12,SPR-06,,Code Review,12.2,True,Approved
+TS-000918,EMP-106,2025-12-15,SPR-06,,Testing,8.0,True,Approved
+TS-000919,EMP-106,2025-12-16,SPR-06,,Meetings,8.0,True,Approved
+TS-000920,EMP-106,2025-12-17,SPR-06,,Testing,8.9,True,Approved
+TS-000921,EMP-106,2025-12-18,SPR-07,,Code Review,8.0,True,Approved
+TS-000922,EMP-106,2025-12-19,SPR-07,,Meetings,8.0,True,Approved
+TS-000923,EMP-106,2025-12-22,SPR-07,,Support/Production fix,8.0,True,Approved
+TS-000924,EMP-106,2025-12-23,SPR-07,,Development,8.0,True,Approved
+TS-000925,EMP-106,2025-12-24,SPR-07,,Support/Production fix,8.0,True,Approved
+TS-000926,EMP-106,2025-12-26,SPR-07,,Support/Production fix,8.0,True,Approved
+TS-000927,EMP-106,2025-12-29,SPR-07,,Meetings,8.0,True,Approved
+TS-000928,EMP-106,2025-12-30,SPR-07,,Development,8.0,True,Approved
+TS-000929,EMP-106,2025-12-31,SPR-07,,Testing,8.0,True,Approved
+TS-000930,EMP-106,2026-01-02,SPR-07,,Development,8.8,True,Approved
+TS-000931,EMP-106,2026-01-05,SPR-07,,Development,8.2,True,Approved
+TS-000932,EMP-106,2026-01-06,SPR-07,,Meetings,8.0,True,Approved
+TS-000933,EMP-106,2026-01-07,SPR-07,,Development,8.0,True,Approved
+TS-000934,EMP-106,2026-01-08,SPR-07,,Testing,8.0,True,Approved
+TS-000935,EMP-106,2026-01-09,SPR-07,,Development,8.0,True,Approved
+TS-000936,EMP-106,2026-01-12,SPR-08,,Meetings,8.0,True,Approved
+TS-000937,EMP-106,2026-01-13,SPR-08,,Development,8.0,True,Approved
+TS-000938,EMP-106,2026-01-15,SPR-08,,Design/BA,9.2,True,Approved
+TS-000939,EMP-106,2026-01-16,SPR-08,,Development,8.0,True,Approved
+TS-000940,EMP-106,2026-01-19,SPR-08,,Meetings,8.0,True,Approved
+TS-000941,EMP-106,2026-01-20,SPR-08,,Testing,8.0,True,Approved
+TS-000942,EMP-106,2026-01-21,SPR-08,,Design/BA,8.0,True,Approved
+TS-000943,EMP-106,2026-01-22,SPR-08,,Development,8.0,True,Approved
+TS-000944,EMP-106,2026-01-23,SPR-08,,Testing,8.4,True,Approved
+TS-000945,EMP-106,2026-01-27,SPR-08,,Development,10.4,True,Approved
+TS-000946,EMP-106,2026-01-28,SPR-08,,Development,8.0,True,Approved
+TS-000947,EMP-106,2026-01-29,SPR-08,,Code Review,8.0,True,Approved
+TS-000948,EMP-106,2026-01-30,SPR-08,,Testing,8.0,True,Approved
+TS-000949,EMP-106,2026-02-02,SPR-08,,Testing,11.9,True,Approved
+TS-000950,EMP-106,2026-02-03,SPR-08,,Meetings,9.3,True,Approved
+TS-000951,EMP-106,2026-02-04,SPR-08,,Development,8.0,True,Approved
+TS-000952,EMP-106,2026-02-05,SPR-08,,Development,8.2,True,Approved
+TS-000953,EMP-106,2026-02-06,SPR-09,,Development,8.0,True,Approved
+TS-000954,EMP-106,2026-02-09,SPR-09,,Development,8.0,True,Approved
+TS-000955,EMP-106,2026-02-10,SPR-09,,Development,8.6,True,Approved
+TS-000956,EMP-106,2026-02-11,SPR-09,,Support/Production fix,8.0,True,Approved
+TS-000957,EMP-106,2026-02-12,SPR-09,,Testing,8.0,True,Approved
+TS-000958,EMP-106,2026-02-13,SPR-09,,Development,8.0,True,Approved
+TS-000959,EMP-106,2026-02-16,SPR-09,,Testing,8.6,True,Approved
+TS-000960,EMP-106,2026-02-17,SPR-09,,Code Review,8.0,True,Approved
+TS-000961,EMP-106,2026-02-18,SPR-09,,Design/BA,8.0,True,Approved
+TS-000962,EMP-106,2026-02-19,SPR-09,,Testing,8.0,True,Approved
+TS-000963,EMP-106,2026-02-20,SPR-09,,Testing,8.1,True,Approved
+TS-000964,EMP-106,2026-02-23,SPR-09,,Code Review,8.0,True,Approved
+TS-000965,EMP-106,2026-02-24,SPR-09,,Development,8.3,True,Approved
+TS-000966,EMP-106,2026-02-25,SPR-09,,Testing,8.0,True,Approved
+TS-000967,EMP-106,2026-02-26,SPR-09,,Testing,8.0,True,Approved
+TS-000968,EMP-106,2026-02-27,SPR-10,,Meetings,8.5,True,Approved
+TS-000969,EMP-106,2026-03-02,SPR-10,,Testing,8.0,True,Approved
+TS-000970,EMP-106,2026-03-03,SPR-10,,Meetings,8.9,True,Approved
+TS-000971,EMP-106,2026-03-04,SPR-10,,Support/Production fix,8.0,True,Approved
+TS-000972,EMP-106,2026-03-05,SPR-10,,Development,8.0,True,Approved
+TS-000973,EMP-106,2026-03-06,SPR-10,,Development,8.0,True,Approved
+TS-000974,EMP-106,2026-03-09,SPR-10,,Development,8.0,True,Approved
+TS-000975,EMP-106,2026-03-10,SPR-10,,Code Review,8.2,True,Approved
+TS-000976,EMP-106,2026-03-11,SPR-10,,Code Review,8.9,True,Approved
+TS-000977,EMP-106,2026-03-12,SPR-10,,Meetings,8.0,True,Approved
+TS-000978,EMP-106,2026-03-13,SPR-10,,Development,8.7,True,Approved
+TS-000979,EMP-106,2026-03-16,SPR-10,,Development,8.4,True,Approved
+TS-000980,EMP-106,2026-03-17,SPR-10,,Testing,8.0,True,Approved
+TS-000981,EMP-106,2026-03-18,SPR-11,,Testing,9.8,True,Approved
+TS-000982,EMP-106,2026-03-19,SPR-11,,Development,8.0,True,Approved
+TS-000983,EMP-106,2026-03-23,SPR-11,,Testing,8.0,True,Approved
+TS-000984,EMP-106,2026-03-24,SPR-11,,Development,9.5,True,Approved
+TS-000985,EMP-106,2026-03-25,SPR-11,,Code Review,8.0,True,Approved
+TS-000986,EMP-106,2026-03-26,SPR-11,,Testing,8.0,True,Approved
+TS-000987,EMP-106,2026-03-27,SPR-11,,Development,8.0,True,Approved
+TS-000988,EMP-106,2026-03-30,SPR-11,,Meetings,8.0,True,Approved
+TS-000989,EMP-106,2026-04-01,SPR-11,,Development,8.0,True,Approved
+TS-000990,EMP-106,2026-04-02,SPR-11,,Code Review,9.7,True,Approved
+TS-000991,EMP-106,2026-04-03,SPR-11,,Development,8.0,True,Approved
+TS-000992,EMP-106,2026-04-06,SPR-12,,Development,8.1,True,Approved
+TS-000993,EMP-106,2026-04-07,SPR-12,,Testing,8.0,True,Approved
+TS-000994,EMP-106,2026-04-08,SPR-12,,Development,8.0,True,Approved
+TS-000995,EMP-106,2026-04-09,SPR-12,,Testing,8.0,True,Approved
+TS-000996,EMP-106,2026-04-10,SPR-12,,Testing,8.0,True,Approved
+TS-000997,EMP-106,2026-04-13,SPR-12,,Testing,8.6,True,Approved
+TS-000998,EMP-106,2026-04-15,SPR-12,,Development,8.3,True,Approved
+TS-000999,EMP-106,2026-04-16,SPR-12,,Testing,8.0,True,Approved
+TS-001000,EMP-106,2026-04-17,SPR-12,,Development,8.4,True,Approved
+TS-001001,EMP-106,2026-04-20,SPR-12,,Code Review,8.0,True,Approved
+TS-001002,EMP-106,2026-04-21,SPR-12,,Support/Production fix,8.2,True,Approved
+TS-001003,EMP-106,2026-04-22,SPR-12,,Testing,8.0,True,Approved
+TS-001004,EMP-106,2026-04-23,SPR-12,,Development,8.0,True,Approved
+TS-001005,EMP-107,2025-09-01,SPR-01,,Testing,8.0,True,Approved
+TS-001006,EMP-107,2025-09-02,SPR-01,,Testing,8.4,True,Approved
+TS-001007,EMP-107,2025-09-03,SPR-01,,Development,8.8,True,Approved
+TS-001008,EMP-107,2025-09-04,SPR-01,,Development,8.0,True,Approved
+TS-001009,EMP-107,2025-09-08,SPR-01,,Testing,8.4,True,Approved
+TS-001010,EMP-107,2025-09-09,SPR-01,,Development,8.0,True,Approved
+TS-001011,EMP-107,2025-09-10,SPR-01,,Testing,8.0,True,Approved
+TS-001012,EMP-107,2025-09-11,SPR-01,,Code Review,8.0,True,Approved
+TS-001013,EMP-107,2025-09-12,SPR-01,,Development,8.0,True,Approved
+TS-001014,EMP-107,2025-09-15,SPR-02,,Development,8.6,True,Approved
+TS-001015,EMP-107,2025-09-16,SPR-02,,Design/BA,8.0,True,Approved
+TS-001016,EMP-107,2025-09-17,SPR-02,,Development,8.5,True,Approved
+TS-001017,EMP-107,2025-09-18,SPR-02,,Testing,8.0,True,Approved
+TS-001018,EMP-107,2025-09-19,SPR-02,,Meetings,8.0,True,Approved
+TS-001019,EMP-107,2025-09-22,SPR-02,,Development,8.0,True,Approved
+TS-001020,EMP-107,2025-09-23,SPR-02,,Meetings,8.4,True,Approved
+TS-001021,EMP-107,2025-09-24,SPR-02,,Development,8.7,True,Approved
+TS-001022,EMP-107,2025-09-25,SPR-02,,Development,8.7,True,Approved
+TS-001023,EMP-107,2025-09-26,SPR-02,,Testing,8.0,True,Approved
+TS-001024,EMP-107,2025-09-29,SPR-03,,Development,8.0,True,Approved
+TS-001025,EMP-107,2025-09-30,SPR-03,,Development,8.0,True,Approved
+TS-001026,EMP-107,2025-10-01,SPR-03,,Development,8.0,True,Approved
+TS-001027,EMP-107,2025-10-03,SPR-03,,Development,8.6,True,Approved
+TS-001028,EMP-107,2025-10-06,SPR-03,,Development,8.1,True,Approved
+TS-001029,EMP-107,2025-10-07,SPR-03,,Development,8.0,True,Approved
+TS-001030,EMP-107,2025-10-08,SPR-03,,Testing,8.0,True,Approved
+TS-001031,EMP-107,2025-10-09,SPR-03,,Testing,8.3,True,Approved
+TS-001032,EMP-107,2025-10-10,SPR-03,,Development,8.0,True,Approved
+TS-001033,EMP-107,2025-10-13,SPR-03,,Development,8.0,True,Approved
+TS-001034,EMP-107,2025-10-14,SPR-04,,Development,8.5,True,Approved
+TS-001035,EMP-107,2025-10-15,SPR-04,,Testing,8.1,True,Approved
+TS-001036,EMP-107,2025-10-16,SPR-04,,Testing,8.8,True,Approved
+TS-001037,EMP-107,2025-10-17,SPR-04,,Development,8.0,True,Approved
+TS-001038,EMP-107,2025-10-22,SPR-04,,Support/Production fix,8.4,True,Approved
+TS-001039,EMP-107,2025-10-23,SPR-04,,Testing,8.0,True,Approved
+TS-001040,EMP-107,2025-10-24,SPR-04,,Development,8.0,True,Approved
+TS-001041,EMP-107,2025-10-27,SPR-04,,Development,8.0,True,Approved
+TS-001042,EMP-107,2025-10-28,SPR-04,,Testing,8.0,True,Approved
+TS-001043,EMP-107,2025-10-29,SPR-04,,Code Review,8.0,True,Approved
+TS-001044,EMP-107,2025-10-30,SPR-04,,Testing,9.4,True,Approved
+TS-001045,EMP-107,2025-10-31,SPR-05,,Design/BA,10.7,True,Approved
+TS-001046,EMP-107,2025-11-03,SPR-05,,Development,8.0,True,Approved
+TS-001047,EMP-107,2025-11-04,SPR-05,,Testing,8.0,True,Approved
+TS-001048,EMP-107,2025-11-05,SPR-05,,Development,9.4,True,Approved
+TS-001049,EMP-107,2025-11-06,SPR-05,,Testing,8.0,True,Approved
+TS-001050,EMP-107,2025-11-07,SPR-05,,Testing,8.0,True,Approved
+TS-001051,EMP-107,2025-11-10,SPR-05,,Meetings,8.0,True,Approved
+TS-001052,EMP-107,2025-11-11,SPR-05,,Support/Production fix,11.1,True,Approved
+TS-001053,EMP-107,2025-11-12,SPR-05,,Development,9.5,True,Approved
+TS-001054,EMP-107,2025-11-13,SPR-05,,Design/BA,8.0,True,Approved
+TS-001055,EMP-107,2025-11-14,SPR-05,,Development,8.0,True,Approved
+TS-001056,EMP-107,2025-11-17,SPR-05,,Development,8.0,True,Approved
+TS-001057,EMP-107,2025-11-18,SPR-05,,Development,10.7,True,Approved
+TS-001058,EMP-107,2025-11-19,SPR-05,,Support/Production fix,8.0,True,Approved
+TS-001059,EMP-107,2025-11-20,SPR-05,,Code Review,11.1,True,Approved
+TS-001060,EMP-107,2025-11-21,SPR-05,,Development,10.8,True,Approved
+TS-001061,EMP-107,2025-11-24,SPR-06,,Meetings,10.7,True,Approved
+TS-001062,EMP-107,2025-11-25,SPR-06,,Code Review,10.1,True,Approved
+TS-001063,EMP-107,2025-11-26,SPR-06,,Testing,8.0,True,Approved
+TS-001064,EMP-107,2025-11-27,SPR-06,,Design/BA,8.0,True,Approved
+TS-001065,EMP-107,2025-11-28,SPR-06,,Design/BA,10.8,True,Approved
+TS-001066,EMP-107,2025-12-01,SPR-06,,Support/Production fix,11.5,True,Approved
+TS-001067,EMP-107,2025-12-02,SPR-06,,Testing,8.0,True,Approved
+TS-001068,EMP-107,2025-12-03,SPR-06,,Development,8.0,True,Approved
+TS-001069,EMP-107,2025-12-04,SPR-06,,Development,8.0,True,Approved
+TS-001070,EMP-107,2025-12-05,SPR-06,,Testing,8.0,True,Approved
+TS-001071,EMP-107,2025-12-08,SPR-06,,Design/BA,8.0,True,Approved
+TS-001072,EMP-107,2025-12-09,SPR-06,,Design/BA,8.0,True,Approved
+TS-001073,EMP-107,2025-12-10,SPR-06,,Development,8.0,True,Approved
+TS-001074,EMP-107,2025-12-11,SPR-06,,Development,8.3,True,Approved
+TS-001075,EMP-107,2025-12-12,SPR-06,,Testing,8.0,True,Approved
+TS-001076,EMP-107,2025-12-15,SPR-06,,Testing,8.0,True,Approved
+TS-001077,EMP-107,2025-12-16,SPR-06,,Testing,8.0,True,Approved
+TS-001078,EMP-107,2025-12-17,SPR-06,,Support/Production fix,8.2,True,Approved
+TS-001079,EMP-107,2025-12-18,SPR-07,,Development,8.0,True,Approved
+TS-001080,EMP-107,2025-12-19,SPR-07,,Development,8.0,True,Approved
+TS-001081,EMP-107,2025-12-22,SPR-07,,Code Review,11.3,True,Approved
+TS-001082,EMP-107,2025-12-23,SPR-07,,Development,11.0,True,Approved
+TS-001083,EMP-107,2025-12-24,SPR-07,,Code Review,8.0,True,Approved
+TS-001084,EMP-107,2025-12-26,SPR-07,,Development,8.0,True,Approved
+TS-001085,EMP-107,2025-12-29,SPR-07,,Development,8.9,True,Approved
+TS-001086,EMP-107,2025-12-30,SPR-07,,Development,8.0,True,Approved
+TS-001087,EMP-107,2025-12-31,SPR-07,,Testing,8.0,True,Approved
+TS-001088,EMP-107,2026-01-02,SPR-07,,Testing,8.1,True,Approved
+TS-001089,EMP-107,2026-01-05,SPR-07,,Development,8.0,True,Approved
+TS-001090,EMP-107,2026-01-06,SPR-07,,Development,8.0,True,Approved
+TS-001091,EMP-107,2026-01-07,SPR-07,,Testing,8.4,True,Approved
+TS-001092,EMP-107,2026-01-08,SPR-07,,Code Review,8.2,True,Approved
+TS-001093,EMP-107,2026-01-09,SPR-07,,Development,9.0,True,Approved
+TS-001094,EMP-107,2026-01-12,SPR-08,,Development,10.3,True,Approved
+TS-001095,EMP-107,2026-01-13,SPR-08,,Development,8.0,True,Approved
+TS-001096,EMP-107,2026-01-15,SPR-08,,Development,12.1,True,Approved
+TS-001097,EMP-107,2026-01-16,SPR-08,,Development,8.0,True,Approved
+TS-001098,EMP-107,2026-01-19,SPR-08,,Design/BA,8.0,True,Approved
+TS-001099,EMP-107,2026-01-20,SPR-08,,Development,9.2,True,Approved
+TS-001100,EMP-107,2026-01-21,SPR-08,,Development,8.0,True,Approved
+TS-001101,EMP-107,2026-01-22,SPR-08,,Testing,8.0,True,Approved
+TS-001102,EMP-107,2026-01-23,SPR-08,,Development,9.4,True,Approved
+TS-001103,EMP-107,2026-01-27,SPR-08,,Testing,8.6,True,Approved
+TS-001104,EMP-107,2026-01-28,SPR-08,,Design/BA,10.3,True,Approved
+TS-001105,EMP-107,2026-01-29,SPR-08,,Testing,8.0,True,Approved
+TS-001106,EMP-107,2026-01-30,SPR-08,,Meetings,8.0,True,Approved
+TS-001107,EMP-107,2026-02-02,SPR-08,,Code Review,9.1,True,Approved
+TS-001108,EMP-107,2026-02-03,SPR-08,,Design/BA,8.2,True,Approved
+TS-001109,EMP-107,2026-02-04,SPR-08,,Testing,8.0,True,Approved
+TS-001110,EMP-107,2026-02-05,SPR-08,,Testing,10.8,True,Approved
+TS-001111,EMP-107,2026-02-06,SPR-09,,Testing,8.6,True,Approved
+TS-001112,EMP-107,2026-02-09,SPR-09,,Code Review,8.5,True,Approved
+TS-001113,EMP-107,2026-02-10,SPR-09,,Development,8.0,True,Approved
+TS-001114,EMP-107,2026-02-11,SPR-09,,Development,8.0,True,Approved
+TS-001115,EMP-107,2026-02-12,SPR-09,,Code Review,8.6,True,Approved
+TS-001116,EMP-107,2026-02-13,SPR-09,,Support/Production fix,8.3,True,Approved
+TS-001117,EMP-107,2026-02-16,SPR-09,,Code Review,8.0,True,Approved
+TS-001118,EMP-107,2026-02-17,SPR-09,,Design/BA,8.0,True,Approved
+TS-001119,EMP-107,2026-02-18,SPR-09,,Development,8.0,True,Approved
+TS-001120,EMP-107,2026-02-19,SPR-09,,Development,8.0,True,Approved
+TS-001121,EMP-107,2026-02-20,SPR-09,,Code Review,8.0,True,Approved
+TS-001122,EMP-107,2026-02-23,SPR-09,,Development,8.0,True,Approved
+TS-001123,EMP-107,2026-02-24,SPR-09,,Meetings,8.3,True,Approved
+TS-001124,EMP-107,2026-02-25,SPR-09,,Development,8.0,True,Approved
+TS-001125,EMP-107,2026-02-26,SPR-09,,Development,8.0,True,Approved
+TS-001126,EMP-107,2026-02-27,SPR-10,,Development,9.1,True,Approved
+TS-001127,EMP-107,2026-03-02,SPR-10,,Development,8.8,True,Approved
+TS-001128,EMP-107,2026-03-03,SPR-10,,Development,8.2,True,Approved
+TS-001129,EMP-107,2026-03-04,SPR-10,,Code Review,8.0,True,Approved
+TS-001130,EMP-107,2026-03-05,SPR-10,,Code Review,8.0,True,Approved
+TS-001131,EMP-107,2026-03-06,SPR-10,,Testing,8.0,True,Approved
+TS-001132,EMP-107,2026-03-09,SPR-10,,Development,8.0,True,Approved
+TS-001133,EMP-107,2026-03-10,SPR-10,,Meetings,8.0,True,Approved
+TS-001134,EMP-107,2026-03-11,SPR-10,,Support/Production fix,8.0,True,Approved
+TS-001135,EMP-107,2026-03-12,SPR-10,,Testing,8.0,True,Approved
+TS-001136,EMP-107,2026-03-13,SPR-10,,Development,8.3,True,Approved
+TS-001137,EMP-107,2026-03-16,SPR-10,,Meetings,8.0,True,Approved
+TS-001138,EMP-107,2026-03-17,SPR-10,,Testing,8.0,True,Approved
+TS-001139,EMP-107,2026-03-18,SPR-11,,Meetings,8.0,True,Approved
+TS-001140,EMP-107,2026-03-19,SPR-11,,Development,8.0,True,Approved
+TS-001141,EMP-107,2026-03-23,SPR-11,,Design/BA,8.0,True,Approved
+TS-001142,EMP-107,2026-03-24,SPR-11,,Meetings,8.0,True,Approved
+TS-001143,EMP-107,2026-03-25,SPR-11,,Support/Production fix,9.7,True,Approved
+TS-001144,EMP-107,2026-03-26,SPR-11,,Development,9.5,True,Approved
+TS-001145,EMP-107,2026-03-27,SPR-11,,Development,8.0,True,Approved
+TS-001146,EMP-107,2026-03-30,SPR-11,,Code Review,8.0,True,Approved
+TS-001147,EMP-107,2026-04-01,SPR-11,,Code Review,8.0,True,Approved
+TS-001148,EMP-107,2026-04-02,SPR-11,,Meetings,8.0,True,Approved
+TS-001149,EMP-107,2026-04-03,SPR-11,,Support/Production fix,8.0,True,Approved
+TS-001150,EMP-107,2026-04-06,SPR-12,,Development,8.0,True,Approved
+TS-001151,EMP-107,2026-04-07,SPR-12,,Testing,8.4,True,Approved
+TS-001152,EMP-107,2026-04-08,SPR-12,,Support/Production fix,8.0,True,Approved
+TS-001153,EMP-107,2026-04-09,SPR-12,,Testing,8.0,True,Approved
+TS-001154,EMP-107,2026-04-10,SPR-12,,Design/BA,8.0,True,Approved
+TS-001155,EMP-107,2026-04-13,SPR-12,,Development,8.1,True,Approved
+TS-001156,EMP-107,2026-04-15,SPR-12,,Development,8.0,True,Approved
+TS-001157,EMP-107,2026-04-16,SPR-12,,Meetings,8.0,True,Approved
+TS-001158,EMP-107,2026-04-17,SPR-12,,Code Review,8.0,True,Approved
+TS-001159,EMP-107,2026-04-20,SPR-12,,Development,8.3,True,Approved
+TS-001160,EMP-107,2026-04-21,SPR-12,,Development,8.4,True,Approved
+TS-001161,EMP-107,2026-04-22,SPR-12,,Testing,8.0,True,Approved
+TS-001162,EMP-107,2026-04-23,SPR-12,,Code Review,8.0,True,Approved
+TS-001163,EMP-108,2025-12-18,SPR-07,,Testing,8.0,True,Approved
+TS-001164,EMP-108,2025-12-19,SPR-07,,Testing,8.0,True,Approved
+TS-001165,EMP-108,2025-12-22,SPR-07,,Development,8.0,True,Approved
+TS-001166,EMP-108,2025-12-23,SPR-07,,Meetings,10.0,True,Approved
+TS-001167,EMP-108,2025-12-24,SPR-07,,Development,11.1,True,Approved
+TS-001168,EMP-108,2025-12-26,SPR-07,,Support/Production fix,8.0,True,Approved
+TS-001169,EMP-108,2025-12-29,SPR-07,,Testing,8.4,True,Approved
+TS-001170,EMP-108,2025-12-30,SPR-07,,Testing,8.0,True,Approved
+TS-001171,EMP-108,2025-12-31,SPR-07,,Testing,10.5,True,Approved
+TS-001172,EMP-108,2026-01-02,SPR-07,,Development,8.0,True,Approved
+TS-001173,EMP-108,2026-01-05,SPR-07,,Development,8.0,True,Approved
+TS-001174,EMP-108,2026-01-06,SPR-07,,Development,8.0,True,Approved
+TS-001175,EMP-108,2026-01-07,SPR-07,,Development,8.0,True,Approved
+TS-001176,EMP-108,2026-01-08,SPR-07,,Development,10.9,True,Approved
+TS-001177,EMP-108,2026-01-09,SPR-07,,Code Review,8.0,True,Approved
+TS-001178,EMP-108,2026-01-12,SPR-08,,Development,8.0,True,Approved
+TS-001179,EMP-108,2026-01-13,SPR-08,,Testing,10.3,True,Approved
+TS-001180,EMP-108,2026-01-15,SPR-08,,Meetings,8.0,True,Approved
+TS-001181,EMP-108,2026-01-16,SPR-08,,Development,8.0,True,Approved
+TS-001182,EMP-108,2026-01-19,SPR-08,,Meetings,8.0,True,Approved
+TS-001183,EMP-108,2026-01-20,SPR-08,,Development,8.0,True,Approved
+TS-001184,EMP-108,2026-01-21,SPR-08,,Code Review,11.7,True,Approved
+TS-001185,EMP-108,2026-01-22,SPR-08,,Meetings,8.0,True,Approved
+TS-001186,EMP-108,2026-01-23,SPR-08,,Code Review,8.0,True,Approved
+TS-001187,EMP-108,2026-01-27,SPR-08,,Testing,8.0,True,Approved
+TS-001188,EMP-108,2026-01-28,SPR-08,,Testing,9.0,True,Approved
+TS-001189,EMP-108,2026-01-29,SPR-08,,Development,8.0,True,Approved
+TS-001190,EMP-108,2026-01-30,SPR-08,,Meetings,8.0,True,Approved
+TS-001191,EMP-108,2026-02-02,SPR-08,,Development,8.0,True,Approved
+TS-001192,EMP-108,2026-02-03,SPR-08,,Development,8.0,True,Approved
+TS-001193,EMP-108,2026-02-04,SPR-08,,Development,8.4,True,Approved
+TS-001194,EMP-108,2026-02-05,SPR-08,,Meetings,8.0,True,Approved
+TS-001195,EMP-108,2026-02-06,SPR-09,,Development,8.0,True,Approved
+TS-001196,EMP-108,2026-02-09,SPR-09,,Development,8.6,True,Approved
+TS-001197,EMP-108,2026-02-10,SPR-09,,Development,8.0,True,Approved
+TS-001198,EMP-108,2026-02-11,SPR-09,,Development,8.0,True,Approved
+TS-001199,EMP-108,2026-02-12,SPR-09,,Development,8.6,True,Approved
+TS-001200,EMP-108,2026-02-13,SPR-09,,Testing,8.5,True,Approved
+TS-001201,EMP-108,2026-02-16,SPR-09,,Development,8.0,True,Approved
+TS-001202,EMP-108,2026-02-17,SPR-09,,Testing,8.2,True,Approved
+TS-001203,EMP-108,2026-02-18,SPR-09,,Code Review,8.0,True,Approved
+TS-001204,EMP-108,2026-02-19,SPR-09,,Development,8.0,True,Approved
+TS-001205,EMP-108,2026-02-20,SPR-09,,Testing,8.0,True,Approved
+TS-001206,EMP-108,2026-02-23,SPR-09,,Code Review,8.3,True,Approved
+TS-001207,EMP-108,2026-02-24,SPR-09,,Meetings,8.4,True,Approved
+TS-001208,EMP-108,2026-02-25,SPR-09,,Development,8.4,True,Approved
+TS-001209,EMP-108,2026-02-26,SPR-09,,Development,8.0,True,Approved
+TS-001210,EMP-108,2026-02-27,SPR-10,,Testing,8.0,True,Approved
+TS-001211,EMP-108,2026-03-02,SPR-10,,Testing,8.0,True,Approved
+TS-001212,EMP-108,2026-03-03,SPR-10,,Design/BA,8.0,True,Approved
+TS-001213,EMP-108,2026-03-04,SPR-10,,Code Review,8.0,True,Approved
+TS-001214,EMP-108,2026-03-05,SPR-10,,Testing,8.3,True,Approved
+TS-001215,EMP-108,2026-03-06,SPR-10,,Testing,8.0,True,Approved
+TS-001216,EMP-108,2026-03-09,SPR-10,,Testing,8.0,True,Approved
+TS-001217,EMP-108,2026-03-10,SPR-10,,Meetings,8.2,True,Approved
+TS-001218,EMP-108,2026-03-11,SPR-10,,Meetings,9.0,True,Approved
+TS-001219,EMP-108,2026-03-12,SPR-10,,Code Review,8.0,True,Approved
+TS-001220,EMP-108,2026-03-13,SPR-10,,Testing,8.0,True,Approved
+TS-001221,EMP-108,2026-03-16,SPR-10,,Support/Production fix,8.0,True,Approved
+TS-001222,EMP-108,2026-03-17,SPR-10,,Development,8.4,True,Approved
+TS-001223,EMP-108,2026-03-18,SPR-11,,Development,9.0,True,Approved
+TS-001224,EMP-108,2026-03-19,SPR-11,,Development,9.5,True,Approved
+TS-001225,EMP-108,2026-03-23,SPR-11,,Testing,8.0,True,Approved
+TS-001226,EMP-108,2026-03-24,SPR-11,,Meetings,8.0,True,Approved
+TS-001227,EMP-108,2026-03-25,SPR-11,,Code Review,8.2,True,Approved
+TS-001228,EMP-108,2026-03-26,SPR-11,,Development,8.4,True,Approved
+TS-001229,EMP-108,2026-03-27,SPR-11,,Meetings,8.0,True,Approved
+TS-001230,EMP-108,2026-03-30,SPR-11,,Development,8.0,True,Approved
+TS-001231,EMP-108,2026-04-01,SPR-11,,Design/BA,8.2,True,Approved
+TS-001232,EMP-108,2026-04-02,SPR-11,,Code Review,9.7,True,Approved
+TS-001233,EMP-108,2026-04-03,SPR-11,,Development,8.0,True,Approved
+TS-001234,EMP-108,2026-04-06,SPR-12,,Code Review,8.0,True,Approved
+TS-001235,EMP-108,2026-04-07,SPR-12,,Development,8.0,True,Approved
+TS-001236,EMP-108,2026-04-08,SPR-12,,Development,8.6,True,Approved
+TS-001237,EMP-108,2026-04-09,SPR-12,,Development,8.0,True,Approved
+TS-001238,EMP-108,2026-04-10,SPR-12,,Testing,8.0,True,Approved
+TS-001239,EMP-108,2026-04-13,SPR-12,,Development,8.7,True,Approved
+TS-001240,EMP-108,2026-04-15,SPR-12,,Design/BA,8.0,True,Approved
+TS-001241,EMP-108,2026-04-16,SPR-12,,Development,8.0,True,Approved
+TS-001242,EMP-108,2026-04-17,SPR-12,,Development,8.0,True,Approved
+TS-001243,EMP-108,2026-04-20,SPR-12,,Testing,8.0,True,Approved
+TS-001244,EMP-108,2026-04-21,SPR-12,,Design/BA,8.4,True,Approved
+TS-001245,EMP-108,2026-04-22,SPR-12,,Code Review,8.0,True,Approved
+TS-001246,EMP-108,2026-04-23,SPR-12,,Development,8.0,True,Approved
+TS-001247,EMP-109,2025-09-01,SPR-01,,Meetings,8.3,True,Approved
+TS-001248,EMP-109,2025-09-02,SPR-01,,Testing,8.4,True,Approved
+TS-001249,EMP-109,2025-09-03,SPR-01,,Testing,8.0,True,Approved
+TS-001250,EMP-109,2025-09-04,SPR-01,,Support/Production fix,8.0,True,Approved
+TS-001251,EMP-109,2025-09-08,SPR-01,,Development,8.0,True,Approved
+TS-001252,EMP-109,2025-09-09,SPR-01,,Development,8.0,True,Approved
+TS-001253,EMP-109,2025-09-10,SPR-01,,Development,8.0,True,Approved
+TS-001254,EMP-109,2025-09-11,SPR-01,,Development,8.0,True,Approved
+TS-001255,EMP-109,2025-09-12,SPR-01,,Design/BA,8.5,True,Approved
+TS-001256,EMP-109,2025-09-15,SPR-02,,Development,8.0,True,Approved
+TS-001257,EMP-109,2025-09-16,SPR-02,,Development,8.0,True,Approved
+TS-001258,EMP-109,2025-09-17,SPR-02,,Meetings,8.3,True,Approved
+TS-001259,EMP-109,2025-09-18,SPR-02,,Meetings,8.0,True,Approved
+TS-001260,EMP-109,2025-09-19,SPR-02,,Meetings,8.0,True,Approved
+TS-001261,EMP-109,2025-09-22,SPR-02,,Testing,8.0,True,Approved
+TS-001262,EMP-109,2025-09-23,SPR-02,,Support/Production fix,8.2,True,Approved
+TS-001263,EMP-109,2025-09-24,SPR-02,,Design/BA,8.0,True,Approved
+TS-001264,EMP-109,2025-09-25,SPR-02,,Code Review,8.6,True,Approved
+TS-001265,EMP-109,2025-09-26,SPR-02,,Testing,8.0,True,Approved
+TS-001266,EMP-109,2025-09-29,SPR-03,,Testing,8.0,True,Approved
+TS-001267,EMP-109,2025-09-30,SPR-03,,Development,8.4,True,Approved
+TS-001268,EMP-109,2025-10-01,SPR-03,,Development,8.2,True,Approved
+TS-001269,EMP-109,2025-10-03,SPR-03,,Development,8.0,True,Approved
+TS-001270,EMP-109,2025-10-06,SPR-03,,Development,8.0,True,Approved
+TS-001271,EMP-109,2025-10-07,SPR-03,,Development,8.7,True,Approved
+TS-001272,EMP-109,2025-10-08,SPR-03,,Code Review,8.0,True,Approved
+TS-001273,EMP-109,2025-10-09,SPR-03,,Development,8.4,True,Approved
+TS-001274,EMP-109,2025-10-10,SPR-03,,Development,8.0,True,Approved
+TS-001275,EMP-109,2025-10-13,SPR-03,,Testing,8.3,True,Approved
+TS-001276,EMP-109,2025-10-14,SPR-04,,Development,9.0,True,Approved
+TS-001277,EMP-109,2025-10-15,SPR-04,,Development,8.5,True,Approved
+TS-001278,EMP-109,2025-10-16,SPR-04,,Development,8.0,True,Approved
+TS-001279,EMP-109,2025-10-17,SPR-04,,Development,9.3,True,Approved
+TS-001280,EMP-109,2025-10-22,SPR-04,,Development,8.2,True,Approved
+TS-001281,EMP-109,2025-10-23,SPR-04,,Development,8.0,True,Approved
+TS-001282,EMP-109,2025-10-24,SPR-04,,Design/BA,8.0,True,Approved
+TS-001283,EMP-109,2025-10-27,SPR-04,,Development,8.8,True,Approved
+TS-001284,EMP-109,2025-10-28,SPR-04,,Development,8.0,True,Approved
+TS-001285,EMP-109,2025-10-29,SPR-04,,Development,8.0,True,Approved
+TS-001286,EMP-109,2025-10-30,SPR-04,,Testing,8.5,True,Approved
+TS-001287,EMP-109,2025-10-31,SPR-05,,Development,8.0,True,Approved
+TS-001288,EMP-109,2025-11-03,SPR-05,,Development,8.3,True,Approved
+TS-001289,EMP-109,2025-11-04,SPR-05,,Meetings,9.7,True,Approved
+TS-001290,EMP-109,2025-11-05,SPR-05,,Development,8.0,True,Approved
+TS-001291,EMP-109,2025-11-06,SPR-05,,Support/Production fix,8.0,True,Approved
+TS-001292,EMP-109,2025-11-07,SPR-05,,Development,9.5,True,Approved
+TS-001293,EMP-109,2025-11-10,SPR-05,,Development,8.0,True,Approved
+TS-001294,EMP-109,2025-11-11,SPR-05,,Development,10.1,True,Approved
+TS-001295,EMP-109,2025-11-12,SPR-05,,Development,8.0,True,Approved
+TS-001296,EMP-109,2025-11-13,SPR-05,,Development,8.0,True,Approved
+TS-001297,EMP-109,2025-11-14,SPR-05,,Development,11.0,True,Approved
+TS-001298,EMP-109,2025-11-17,SPR-05,,Meetings,8.0,True,Approved
+TS-001299,EMP-109,2025-11-18,SPR-05,,Development,8.4,True,Approved
+TS-001300,EMP-109,2025-11-19,SPR-05,,Development,8.4,True,Approved
+TS-001301,EMP-109,2025-11-20,SPR-05,,Code Review,8.0,True,Approved
+TS-001302,EMP-109,2025-11-21,SPR-05,,Design/BA,11.0,True,Approved
+TS-001303,EMP-109,2025-11-24,SPR-06,,Development,8.0,True,Approved
+TS-001304,EMP-109,2025-11-25,SPR-06,,Testing,8.0,True,Approved
+TS-001305,EMP-109,2025-11-26,SPR-06,,Development,11.2,True,Approved
+TS-001306,EMP-109,2025-11-27,SPR-06,,Development,9.8,True,Approved
+TS-001307,EMP-109,2025-11-28,SPR-06,,Meetings,8.0,True,Approved
+TS-001308,EMP-109,2025-12-01,SPR-06,,Testing,8.0,True,Approved
+TS-001309,EMP-109,2025-12-02,SPR-06,,Development,8.0,True,Approved
+TS-001310,EMP-109,2025-12-03,SPR-06,,Testing,9.5,True,Approved
+TS-001311,EMP-109,2025-12-04,SPR-06,,Support/Production fix,8.0,True,Approved
+TS-001312,EMP-109,2025-12-05,SPR-06,,Code Review,8.0,True,Approved
+TS-001313,EMP-109,2025-12-08,SPR-06,,Development,8.1,True,Approved
+TS-001314,EMP-109,2025-12-09,SPR-06,,Meetings,8.0,True,Approved
+TS-001315,EMP-109,2025-12-10,SPR-06,,Testing,8.0,True,Approved
+TS-001316,EMP-109,2025-12-11,SPR-06,,Development,12.1,True,Approved
+TS-001317,EMP-109,2025-12-12,SPR-06,,Development,8.0,True,Approved
+TS-001318,EMP-109,2025-12-15,SPR-06,,Development,8.0,True,Approved
+TS-001319,EMP-109,2025-12-16,SPR-06,,Development,10.9,True,Approved
+TS-001320,EMP-109,2025-12-17,SPR-06,,Development,11.7,True,Approved
+TS-001321,EMP-109,2025-12-18,SPR-07,,Development,9.6,True,Approved
+TS-001322,EMP-109,2025-12-19,SPR-07,,Development,9.8,True,Approved
+TS-001323,EMP-109,2025-12-22,SPR-07,,Testing,8.3,True,Approved
+TS-001324,EMP-109,2025-12-23,SPR-07,,Testing,8.0,True,Approved
+TS-001325,EMP-109,2025-12-24,SPR-07,,Code Review,8.0,True,Approved
+TS-001326,EMP-109,2025-12-26,SPR-07,,Design/BA,8.0,True,Approved
+TS-001327,EMP-109,2025-12-29,SPR-07,,Development,8.2,True,Approved
+TS-001328,EMP-109,2025-12-30,SPR-07,,Development,8.0,True,Approved
+TS-001329,EMP-109,2025-12-31,SPR-07,,Testing,8.0,True,Approved
+TS-001330,EMP-109,2026-01-02,SPR-07,,Development,11.3,True,Approved
+TS-001331,EMP-109,2026-01-05,SPR-07,,Development,8.0,True,Approved
+TS-001332,EMP-109,2026-01-06,SPR-07,,Development,8.0,True,Approved
+TS-001333,EMP-109,2026-01-07,SPR-07,,Development,8.6,True,Approved
+TS-001334,EMP-109,2026-01-08,SPR-07,,Meetings,8.0,True,Approved
+TS-001335,EMP-109,2026-01-09,SPR-07,,Development,8.0,True,Approved
+TS-001336,EMP-109,2026-01-12,SPR-08,,Support/Production fix,11.5,True,Approved
+TS-001337,EMP-109,2026-01-13,SPR-08,,Testing,8.0,True,Approved
+TS-001338,EMP-109,2026-01-15,SPR-08,,Testing,8.0,True,Approved
+TS-001339,EMP-109,2026-01-16,SPR-08,,Support/Production fix,8.0,True,Approved
+TS-001340,EMP-109,2026-01-19,SPR-08,,Meetings,8.0,True,Approved
+TS-001341,EMP-109,2026-01-20,SPR-08,,Development,12.1,True,Approved
+TS-001342,EMP-109,2026-01-21,SPR-08,,Development,8.0,True,Approved
+TS-001343,EMP-109,2026-01-22,SPR-08,,Testing,9.9,True,Approved
+TS-001344,EMP-109,2026-01-23,SPR-08,,Development,8.0,True,Approved
+TS-001345,EMP-109,2026-01-27,SPR-08,,Development,8.0,True,Approved
+TS-001346,EMP-109,2026-01-28,SPR-08,,Code Review,10.6,True,Approved
+TS-001347,EMP-109,2026-01-29,SPR-08,,Design/BA,9.8,True,Approved
+TS-001348,EMP-109,2026-01-30,SPR-08,,Code Review,8.4,True,Approved
+TS-001349,EMP-109,2026-02-02,SPR-08,,Design/BA,8.0,True,Approved
+TS-001350,EMP-109,2026-02-03,SPR-08,,Development,8.0,True,Approved
+TS-001351,EMP-109,2026-02-04,SPR-08,,Testing,11.4,True,Approved
+TS-001352,EMP-109,2026-02-05,SPR-08,,Development,11.5,True,Approved
+TS-001353,EMP-109,2026-02-06,SPR-09,,Development,8.2,True,Approved
+TS-001354,EMP-109,2026-02-09,SPR-09,,Development,8.4,True,Approved
+TS-001355,EMP-109,2026-02-10,SPR-09,,Development,8.0,True,Approved
+TS-001356,EMP-109,2026-02-11,SPR-09,,Development,8.0,True,Approved
+TS-001357,EMP-109,2026-02-12,SPR-09,,Development,8.0,True,Approved
+TS-001358,EMP-109,2026-02-13,SPR-09,,Testing,8.0,True,Approved
+TS-001359,EMP-109,2026-02-16,SPR-09,,Code Review,8.0,True,Approved
+TS-001360,EMP-109,2026-02-17,SPR-09,,Development,8.1,True,Approved
+TS-001361,EMP-109,2026-02-18,SPR-09,,Support/Production fix,8.4,True,Approved
+TS-001362,EMP-109,2026-02-19,SPR-09,,Development,8.3,True,Approved
+TS-001363,EMP-109,2026-02-20,SPR-09,,Testing,8.0,True,Approved
+TS-001364,EMP-109,2026-02-23,SPR-09,,Testing,8.1,True,Approved
+TS-001365,EMP-109,2026-02-24,SPR-09,,Meetings,8.0,True,Approved
+TS-001366,EMP-109,2026-02-25,SPR-09,,Development,8.5,True,Approved
+TS-001367,EMP-109,2026-02-26,SPR-09,,Testing,8.1,True,Approved
+TS-001368,EMP-109,2026-02-27,SPR-10,,Design/BA,8.0,True,Approved
+TS-001369,EMP-109,2026-03-02,SPR-10,,Support/Production fix,8.3,True,Approved
+TS-001370,EMP-109,2026-03-03,SPR-10,,Support/Production fix,8.0,True,Approved
+TS-001371,EMP-109,2026-03-04,SPR-10,,Design/BA,8.0,True,Approved
+TS-001372,EMP-109,2026-03-05,SPR-10,,Development,8.0,True,Approved
+TS-001373,EMP-109,2026-03-06,SPR-10,,Design/BA,8.0,True,Approved
+TS-001374,EMP-109,2026-03-09,SPR-10,,Development,8.0,True,Approved
+TS-001375,EMP-109,2026-03-10,SPR-10,,Design/BA,9.0,True,Approved
+TS-001376,EMP-109,2026-03-11,SPR-10,,Code Review,8.0,True,Approved
+TS-001377,EMP-109,2026-03-12,SPR-10,,Code Review,8.0,True,Approved
+TS-001378,EMP-109,2026-03-13,SPR-10,,Meetings,8.0,True,Approved
+TS-001379,EMP-109,2026-03-16,SPR-10,,Development,8.0,True,Approved
+TS-001380,EMP-109,2026-03-17,SPR-10,,Meetings,8.0,True,Approved
+TS-001381,EMP-109,2026-03-18,SPR-11,,Testing,8.0,True,Approved
+TS-001382,EMP-109,2026-03-19,SPR-11,,Development,8.0,True,Approved
+TS-001383,EMP-109,2026-03-23,SPR-11,,Testing,8.0,True,Approved
+TS-001384,EMP-109,2026-03-24,SPR-11,,Code Review,9.1,True,Approved
+TS-001385,EMP-109,2026-03-25,SPR-11,,Development,8.0,True,Approved
+TS-001386,EMP-109,2026-03-26,SPR-11,,Testing,8.8,True,Approved
+TS-001387,EMP-109,2026-03-27,SPR-11,,Meetings,8.0,True,Approved
+TS-001388,EMP-109,2026-03-30,SPR-11,,Design/BA,8.0,True,Approved
+TS-001389,EMP-109,2026-04-01,SPR-11,,Development,10.1,True,Approved
+TS-001390,EMP-109,2026-04-02,SPR-11,,Development,8.0,True,Approved
+TS-001391,EMP-109,2026-04-03,SPR-11,,Code Review,8.0,True,Approved
+TS-001392,EMP-109,2026-04-06,SPR-12,,Meetings,8.0,True,Approved
+TS-001393,EMP-109,2026-04-07,SPR-12,,Meetings,8.0,True,Approved
+TS-001394,EMP-109,2026-04-08,SPR-12,,Meetings,8.0,True,Approved
+TS-001395,EMP-109,2026-04-09,SPR-12,,Development,8.0,True,Approved
+TS-001396,EMP-109,2026-04-10,SPR-12,,Meetings,8.0,True,Approved
+TS-001397,EMP-109,2026-04-13,SPR-12,,Code Review,8.0,True,Approved
+TS-001398,EMP-109,2026-04-15,SPR-12,,Testing,8.0,True,Approved
+TS-001399,EMP-109,2026-04-16,SPR-12,,Testing,8.0,True,Approved
+TS-001400,EMP-109,2026-04-17,SPR-12,,Code Review,8.2,True,Approved
+TS-001401,EMP-109,2026-04-20,SPR-12,,Meetings,8.3,True,Approved
+TS-001402,EMP-109,2026-04-21,SPR-12,,Code Review,8.0,True,Approved
+TS-001403,EMP-109,2026-04-22,SPR-12,,Meetings,8.0,True,Approved
+TS-001404,EMP-109,2026-04-23,SPR-12,,Meetings,8.0,True,Approved
+TS-001405,EMP-110,2025-09-01,SPR-01,,Testing,8.8,True,Approved
+TS-001406,EMP-110,2025-09-02,SPR-01,,Design/BA,8.0,True,Approved
+TS-001407,EMP-110,2025-09-03,SPR-01,,Testing,8.0,True,Approved
+TS-001408,EMP-110,2025-09-04,SPR-01,,Development,8.0,True,Approved
+TS-001409,EMP-110,2025-09-08,SPR-01,,Meetings,8.7,True,Approved
+TS-001410,EMP-110,2025-09-09,SPR-01,,Development,8.0,True,Approved
+TS-001411,EMP-110,2025-09-10,SPR-01,,Development,8.0,True,Approved
+TS-001412,EMP-110,2025-09-11,SPR-01,,Code Review,8.0,True,Approved
+TS-001413,EMP-110,2025-09-12,SPR-01,,Meetings,8.4,True,Approved
+TS-001414,EMP-110,2025-09-15,SPR-02,,Development,8.6,True,Approved
+TS-001415,EMP-110,2025-09-16,SPR-02,,Testing,8.0,True,Approved
+TS-001416,EMP-110,2025-09-17,SPR-02,,Design/BA,8.2,True,Approved
+TS-001417,EMP-110,2025-09-18,SPR-02,,Meetings,8.0,True,Approved
+TS-001418,EMP-110,2025-09-19,SPR-02,,Development,8.0,True,Approved
+TS-001419,EMP-110,2025-09-22,SPR-02,,Testing,8.0,True,Approved
+TS-001420,EMP-110,2025-09-23,SPR-02,,Testing,8.0,True,Approved
+TS-001421,EMP-110,2025-09-24,SPR-02,,Design/BA,8.0,True,Approved
+TS-001422,EMP-110,2025-09-25,SPR-02,,Testing,8.0,True,Approved
+TS-001423,EMP-110,2025-09-26,SPR-02,,Code Review,8.0,True,Approved
+TS-001424,EMP-110,2025-09-29,SPR-03,,Development,8.1,True,Approved
+TS-001425,EMP-110,2025-09-30,SPR-03,,Support/Production fix,8.5,True,Approved
+TS-001426,EMP-110,2025-10-01,SPR-03,,Development,8.0,True,Approved
+TS-001427,EMP-110,2025-10-03,SPR-03,,Meetings,8.4,True,Approved
+TS-001428,EMP-110,2025-10-06,SPR-03,,Development,8.1,True,Approved
+TS-001429,EMP-110,2025-10-07,SPR-03,,Testing,8.2,True,Approved
+TS-001430,EMP-110,2025-10-08,SPR-03,,Testing,8.0,True,Approved
+TS-001431,EMP-110,2025-10-09,SPR-03,,Development,8.4,True,Approved
+TS-001432,EMP-110,2025-10-10,SPR-03,,Testing,8.0,True,Approved
+TS-001433,EMP-110,2025-10-13,SPR-03,,Testing,8.0,True,Approved
+TS-001434,EMP-110,2025-10-14,SPR-04,,Development,9.1,True,Approved
+TS-001435,EMP-110,2025-10-15,SPR-04,,Development,8.8,True,Approved
+TS-001436,EMP-110,2025-10-16,SPR-04,,Development,8.0,True,Approved
+TS-001437,EMP-110,2025-10-17,SPR-04,,Development,8.1,True,Approved
+TS-001438,EMP-110,2025-10-22,SPR-04,,Testing,8.0,True,Approved
+TS-001439,EMP-110,2025-10-23,SPR-04,,Design/BA,9.0,True,Approved
+TS-001440,EMP-110,2025-10-24,SPR-04,,Design/BA,8.0,True,Approved
+TS-001441,EMP-110,2025-10-27,SPR-04,,Design/BA,8.1,True,Approved
+TS-001442,EMP-110,2025-10-28,SPR-04,,Support/Production fix,8.0,True,Approved
+TS-001443,EMP-110,2025-10-29,SPR-04,,Development,8.7,True,Approved
+TS-001444,EMP-110,2025-10-30,SPR-04,,Support/Production fix,8.0,True,Approved
+TS-001445,EMP-110,2025-10-31,SPR-05,,Development,8.0,True,Approved
+TS-001446,EMP-110,2025-11-03,SPR-05,,Support/Production fix,8.0,True,Approved
+TS-001447,EMP-110,2025-11-04,SPR-05,,Code Review,8.0,True,Approved
+TS-001448,EMP-110,2025-11-05,SPR-05,,Development,10.5,True,Approved
+TS-001449,EMP-110,2025-11-06,SPR-05,,Code Review,8.0,True,Approved
+TS-001450,EMP-110,2025-11-07,SPR-05,,Testing,8.0,True,Approved
+TS-001451,EMP-110,2025-11-10,SPR-05,,Code Review,9.5,True,Approved
+TS-001452,EMP-110,2025-11-11,SPR-05,,Testing,8.0,True,Approved
+TS-001453,EMP-110,2025-11-12,SPR-05,,Design/BA,8.0,True,Approved
+TS-001454,EMP-110,2025-11-13,SPR-05,,Testing,8.0,True,Approved
+TS-001455,EMP-110,2025-11-14,SPR-05,,Development,8.9,True,Approved
+TS-001456,EMP-110,2025-11-17,SPR-05,,Development,9.1,True,Approved
+TS-001457,EMP-110,2025-11-18,SPR-05,,Code Review,10.3,True,Approved
+TS-001458,EMP-110,2025-11-19,SPR-05,,Meetings,10.1,True,Approved
+TS-001459,EMP-110,2025-11-20,SPR-05,,Testing,11.2,True,Approved
+TS-001460,EMP-110,2025-11-21,SPR-05,,Development,8.0,True,Approved
+TS-001461,EMP-110,2025-11-24,SPR-06,,Development,8.9,True,Approved
+TS-001462,EMP-110,2025-11-25,SPR-06,,Development,8.0,True,Approved
+TS-001463,EMP-110,2025-11-26,SPR-06,,Meetings,11.2,True,Approved
+TS-001464,EMP-110,2025-11-27,SPR-06,,Development,10.2,True,Approved
+TS-001465,EMP-110,2025-11-28,SPR-06,,Development,8.0,True,Approved
+TS-001466,EMP-110,2025-12-01,SPR-06,,Development,8.0,True,Approved
+TS-001467,EMP-110,2025-12-02,SPR-06,,Development,9.2,True,Approved
+TS-001468,EMP-110,2025-12-03,SPR-06,,Development,8.0,True,Approved
+TS-001469,EMP-110,2025-12-04,SPR-06,,Testing,8.0,True,Approved
+TS-001470,EMP-110,2025-12-05,SPR-06,,Development,8.0,True,Approved
+TS-001471,EMP-110,2025-12-08,SPR-06,,Testing,8.0,True,Approved
+TS-001472,EMP-110,2025-12-09,SPR-06,,Development,8.0,True,Approved
+TS-001473,EMP-110,2025-12-10,SPR-06,,Development,9.3,True,Approved
+TS-001474,EMP-110,2025-12-11,SPR-06,,Development,8.0,True,Approved
+TS-001475,EMP-110,2025-12-12,SPR-06,,Testing,8.0,True,Approved
+TS-001476,EMP-110,2025-12-15,SPR-06,,Development,8.0,True,Approved
+TS-001477,EMP-110,2025-12-16,SPR-06,,Design/BA,9.6,True,Approved
+TS-001478,EMP-110,2025-12-17,SPR-06,,Code Review,8.0,True,Approved
+TS-001479,EMP-110,2025-12-18,SPR-07,,Design/BA,8.0,True,Approved
+TS-001480,EMP-110,2025-12-19,SPR-07,,Testing,8.0,True,Approved
+TS-001481,EMP-110,2025-12-22,SPR-07,,Development,9.0,True,Approved
+TS-001482,EMP-110,2025-12-23,SPR-07,,Testing,8.0,True,Approved
+TS-001483,EMP-110,2025-12-24,SPR-07,,Testing,10.8,True,Approved
+TS-001484,EMP-110,2025-12-26,SPR-07,,Development,10.7,True,Approved
+TS-001485,EMP-110,2025-12-29,SPR-07,,Development,8.3,True,Approved
+TS-001486,EMP-110,2025-12-30,SPR-07,,Development,8.1,True,Approved
+TS-001487,EMP-110,2025-12-31,SPR-07,,Development,8.0,True,Approved
+TS-001488,EMP-110,2026-01-02,SPR-07,,Design/BA,10.9,True,Approved
+TS-001489,EMP-110,2026-01-05,SPR-07,,Code Review,11.4,True,Approved
+TS-001490,EMP-110,2026-01-06,SPR-07,,Testing,8.0,True,Approved
+TS-001491,EMP-110,2026-01-07,SPR-07,,Meetings,10.6,True,Approved
+TS-001492,EMP-110,2026-01-08,SPR-07,,Testing,8.0,True,Approved
+TS-001493,EMP-110,2026-01-09,SPR-07,,Meetings,8.0,True,Approved
+TS-001494,EMP-110,2026-01-12,SPR-08,,Design/BA,8.0,True,Approved
+TS-001495,EMP-110,2026-01-13,SPR-08,,Testing,8.0,True,Approved
+TS-001496,EMP-110,2026-01-15,SPR-08,,Development,9.7,True,Approved
+TS-001497,EMP-110,2026-01-16,SPR-08,,Meetings,8.0,True,Approved
+TS-001498,EMP-110,2026-01-19,SPR-08,,Meetings,8.6,True,Approved
+TS-001499,EMP-110,2026-01-20,SPR-08,,Development,8.0,True,Approved
+TS-001500,EMP-110,2026-01-21,SPR-08,,Design/BA,8.0,True,Approved
+TS-001501,EMP-110,2026-01-22,SPR-08,,Testing,9.4,True,Approved
+TS-001502,EMP-110,2026-01-23,SPR-08,,Design/BA,9.2,True,Approved
+TS-001503,EMP-110,2026-01-27,SPR-08,,Development,8.0,True,Approved
+TS-001504,EMP-110,2026-01-28,SPR-08,,Development,8.0,True,Approved
+TS-001505,EMP-110,2026-01-29,SPR-08,,Testing,8.0,True,Approved
+TS-001506,EMP-110,2026-01-30,SPR-08,,Design/BA,9.9,True,Approved
+TS-001507,EMP-110,2026-02-02,SPR-08,,Development,9.0,True,Approved
+TS-001508,EMP-110,2026-02-03,SPR-08,,Development,8.0,True,Approved
+TS-001509,EMP-110,2026-02-04,SPR-08,,Testing,11.3,True,Approved
+TS-001510,EMP-110,2026-02-05,SPR-08,,Code Review,8.0,True,Approved
+TS-001511,EMP-110,2026-02-06,SPR-09,,Development,8.1,True,Approved
+TS-001512,EMP-110,2026-02-09,SPR-09,,Development,8.0,True,Approved
+TS-001513,EMP-110,2026-02-10,SPR-09,,Development,8.0,True,Approved
+TS-001514,EMP-110,2026-02-11,SPR-09,,Design/BA,8.0,True,Approved
+TS-001515,EMP-110,2026-02-12,SPR-09,,Development,8.0,True,Approved
+TS-001516,EMP-110,2026-02-13,SPR-09,,Meetings,8.0,True,Approved
+TS-001517,EMP-110,2026-02-16,SPR-09,,Development,8.2,True,Approved
+TS-001518,EMP-110,2026-02-17,SPR-09,,Development,8.0,True,Approved
+TS-001519,EMP-110,2026-02-18,SPR-09,,Development,8.0,True,Approved
+TS-001520,EMP-110,2026-02-19,SPR-09,,Design/BA,8.0,True,Approved
+TS-001521,EMP-110,2026-02-20,SPR-09,,Development,8.6,True,Approved
+TS-001522,EMP-110,2026-02-23,SPR-09,,Development,8.0,True,Approved
+TS-001523,EMP-110,2026-02-24,SPR-09,,Testing,8.0,True,Approved
+TS-001524,EMP-110,2026-02-25,SPR-09,,Development,8.0,True,Approved
+TS-001525,EMP-110,2026-02-26,SPR-09,,Development,8.6,True,Approved
+TS-001526,EMP-111,2025-09-01,SPR-01,,Development,8.0,True,Approved
+TS-001527,EMP-111,2025-09-02,SPR-01,,Code Review,8.0,True,Approved
+TS-001528,EMP-111,2025-09-03,SPR-01,,Development,8.0,True,Approved
+TS-001529,EMP-111,2025-09-04,SPR-01,,Development,8.0,True,Approved
+TS-001530,EMP-111,2025-09-08,SPR-01,,Support/Production fix,8.1,True,Approved
+TS-001531,EMP-111,2025-09-09,SPR-01,,Design/BA,8.0,True,Approved
+TS-001532,EMP-111,2025-09-10,SPR-01,,Testing,8.0,True,Approved
+TS-001533,EMP-111,2025-09-11,SPR-01,,Development,8.0,True,Approved
+TS-001534,EMP-111,2025-09-12,SPR-01,,Development,8.0,True,Approved
+TS-001535,EMP-111,2025-09-15,SPR-02,,Development,8.5,True,Approved
+TS-001536,EMP-111,2025-09-16,SPR-02,,Development,8.5,True,Approved
+TS-001537,EMP-111,2025-09-17,SPR-02,,Development,8.0,True,Approved
+TS-001538,EMP-111,2025-09-18,SPR-02,,Development,8.5,True,Approved
+TS-001539,EMP-111,2025-09-19,SPR-02,,Development,8.4,True,Approved
+TS-001540,EMP-111,2025-09-22,SPR-02,,Testing,8.0,True,Approved
+TS-001541,EMP-111,2025-09-23,SPR-02,,Design/BA,8.5,True,Approved
+TS-001542,EMP-111,2025-09-24,SPR-02,,Testing,8.0,True,Approved
+TS-001543,EMP-111,2025-09-25,SPR-02,,Development,8.0,True,Approved
+TS-001544,EMP-111,2025-09-26,SPR-02,,Meetings,8.5,True,Approved
+TS-001545,EMP-111,2025-09-29,SPR-03,,Testing,8.2,True,Approved
+TS-001546,EMP-111,2025-09-30,SPR-03,,Development,8.0,True,Approved
+TS-001547,EMP-111,2025-10-01,SPR-03,,Development,8.0,True,Approved
+TS-001548,EMP-111,2025-10-03,SPR-03,,Development,8.0,True,Approved
+TS-001549,EMP-111,2025-10-06,SPR-03,,Development,8.0,True,Approved
+TS-001550,EMP-111,2025-10-07,SPR-03,,Testing,8.1,True,Approved
+TS-001551,EMP-111,2025-10-08,SPR-03,,Support/Production fix,8.0,True,Approved
+TS-001552,EMP-111,2025-10-09,SPR-03,,Development,8.0,True,Approved
+TS-001553,EMP-111,2025-10-10,SPR-03,,Testing,8.0,True,Approved
+TS-001554,EMP-111,2025-10-13,SPR-03,,Design/BA,8.5,True,Approved
+TS-001555,EMP-111,2025-10-14,SPR-04,,Meetings,8.0,True,Approved
+TS-001556,EMP-111,2025-10-15,SPR-04,,Development,8.0,True,Approved
+TS-001557,EMP-111,2025-10-16,SPR-04,,Testing,8.0,True,Approved
+TS-001558,EMP-111,2025-10-17,SPR-04,,Meetings,8.7,True,Approved
+TS-001559,EMP-111,2025-10-22,SPR-04,,Code Review,8.0,True,Approved
+TS-001560,EMP-111,2025-10-23,SPR-04,,Development,8.0,True,Approved
+TS-001561,EMP-111,2025-10-24,SPR-04,,Development,8.0,True,Approved
+TS-001562,EMP-111,2025-10-27,SPR-04,,Design/BA,8.0,True,Approved
+TS-001563,EMP-111,2025-10-28,SPR-04,,Development,8.0,True,Approved
+TS-001564,EMP-111,2025-10-29,SPR-04,,Development,8.0,True,Approved
+TS-001565,EMP-111,2025-10-30,SPR-04,,Development,8.0,True,Approved
+TS-001566,EMP-111,2025-10-31,SPR-05,,Meetings,8.0,True,Approved
+TS-001567,EMP-111,2025-11-03,SPR-05,,Meetings,8.0,True,Approved
+TS-001568,EMP-111,2025-11-04,SPR-05,,Code Review,8.0,True,Approved
+TS-001569,EMP-111,2025-11-05,SPR-05,,Development,11.1,True,Approved
+TS-001570,EMP-111,2025-11-06,SPR-05,,Code Review,8.2,True,Approved
+TS-001571,EMP-111,2025-11-07,SPR-05,,Development,8.0,True,Approved
+TS-001572,EMP-111,2025-11-10,SPR-05,,Development,8.0,True,Approved
+TS-001573,EMP-111,2025-11-11,SPR-05,,Development,8.0,True,Approved
+TS-001574,EMP-111,2025-11-12,SPR-05,,Code Review,8.0,True,Approved
+TS-001575,EMP-111,2025-11-13,SPR-05,,Design/BA,8.0,True,Approved
+TS-001576,EMP-111,2025-11-14,SPR-05,,Development,8.7,True,Approved
+TS-001577,EMP-111,2025-11-17,SPR-05,,Meetings,11.0,True,Approved
+TS-001578,EMP-111,2025-11-18,SPR-05,,Meetings,9.9,True,Approved
+TS-001579,EMP-111,2025-11-19,SPR-05,,Meetings,8.0,True,Approved
+TS-001580,EMP-111,2025-11-20,SPR-05,,Development,10.5,True,Approved
+TS-001581,EMP-111,2025-11-21,SPR-05,,Development,8.0,True,Approved
+TS-001582,EMP-111,2025-11-24,SPR-06,,Code Review,12.1,True,Approved
+TS-001583,EMP-111,2025-11-25,SPR-06,,Development,11.3,True,Approved
+TS-001584,EMP-111,2025-11-26,SPR-06,,Code Review,8.0,True,Approved
+TS-001585,EMP-111,2025-11-27,SPR-06,,Development,8.0,True,Approved
+TS-001586,EMP-111,2025-11-28,SPR-06,,Testing,12.1,True,Approved
+TS-001587,EMP-111,2025-12-01,SPR-06,,Code Review,8.0,True,Approved
+TS-001588,EMP-111,2025-12-02,SPR-06,,Testing,10.5,True,Approved
+TS-001589,EMP-111,2025-12-03,SPR-06,,Development,9.4,True,Approved
+TS-001590,EMP-111,2025-12-04,SPR-06,,Design/BA,8.0,True,Approved
+TS-001591,EMP-111,2025-12-05,SPR-06,,Development,8.0,True,Approved
+TS-001592,EMP-111,2025-12-08,SPR-06,,Development,8.0,True,Approved
+TS-001593,EMP-111,2025-12-09,SPR-06,,Support/Production fix,11.5,True,Approved
+TS-001594,EMP-111,2025-12-10,SPR-06,,Testing,8.5,True,Approved
+TS-001595,EMP-111,2025-12-11,SPR-06,,Design/BA,11.2,True,Approved
+TS-001596,EMP-111,2025-12-12,SPR-06,,Development,8.6,True,Approved
+TS-001597,EMP-111,2025-12-15,SPR-06,,Support/Production fix,8.0,True,Approved
+TS-001598,EMP-111,2025-12-16,SPR-06,,Development,11.9,True,Approved
+TS-001599,EMP-111,2025-12-17,SPR-06,,Development,8.0,True,Approved
+TS-001600,EMP-111,2025-12-18,SPR-07,,Code Review,8.0,True,Approved
+TS-001601,EMP-111,2025-12-19,SPR-07,,Code Review,11.5,True,Approved
+TS-001602,EMP-111,2025-12-22,SPR-07,,Development,8.4,True,Approved
+TS-001603,EMP-111,2025-12-23,SPR-07,,Code Review,10.3,True,Approved
+TS-001604,EMP-111,2025-12-24,SPR-07,,Testing,9.2,True,Approved
+TS-001605,EMP-111,2025-12-26,SPR-07,,Development,11.2,True,Approved
+TS-001606,EMP-111,2025-12-29,SPR-07,,Development,8.0,True,Approved
+TS-001607,EMP-111,2025-12-30,SPR-07,,Design/BA,8.0,True,Approved
+TS-001608,EMP-111,2025-12-31,SPR-07,,Development,8.0,True,Approved
+TS-001609,EMP-111,2026-01-02,SPR-07,,Testing,8.0,True,Approved
+TS-001610,EMP-111,2026-01-05,SPR-07,,Testing,8.0,True,Approved
+TS-001611,EMP-111,2026-01-06,SPR-07,,Testing,8.0,True,Approved
+TS-001612,EMP-111,2026-01-07,SPR-07,,Code Review,8.0,True,Approved
+TS-001613,EMP-111,2026-01-08,SPR-07,,Meetings,8.2,True,Approved
+TS-001614,EMP-111,2026-01-09,SPR-07,,Support/Production fix,8.0,True,Approved
+TS-001615,EMP-111,2026-01-12,SPR-08,,Testing,9.2,True,Approved
+TS-001616,EMP-111,2026-01-13,SPR-08,,Design/BA,8.0,True,Approved
+TS-001617,EMP-111,2026-01-15,SPR-08,,Development,8.0,True,Approved
+TS-001618,EMP-111,2026-01-16,SPR-08,,Development,8.0,True,Approved
+TS-001619,EMP-111,2026-01-19,SPR-08,,Development,8.3,True,Approved
+TS-001620,EMP-111,2026-01-20,SPR-08,,Meetings,11.6,True,Approved
+TS-001621,EMP-111,2026-01-21,SPR-08,,Meetings,8.1,True,Approved
+TS-001622,EMP-111,2026-01-22,SPR-08,,Development,8.0,True,Approved
+TS-001623,EMP-111,2026-01-23,SPR-08,,Development,8.4,True,Approved
+TS-001624,EMP-111,2026-01-27,SPR-08,,Development,10.2,True,Approved
+TS-001625,EMP-111,2026-01-28,SPR-08,,Testing,9.0,True,Approved
+TS-001626,EMP-111,2026-01-29,SPR-08,,Design/BA,8.0,True,Approved
+TS-001627,EMP-111,2026-01-30,SPR-08,,Development,8.0,True,Approved
+TS-001628,EMP-111,2026-02-02,SPR-08,,Design/BA,10.8,True,Approved
+TS-001629,EMP-111,2026-02-03,SPR-08,,Meetings,8.0,True,Approved
+TS-001630,EMP-111,2026-02-04,SPR-08,,Development,9.7,True,Approved
+TS-001631,EMP-111,2026-02-05,SPR-08,,Development,8.0,True,Approved
+TS-001632,EMP-111,2026-02-06,SPR-09,,Testing,8.0,True,Approved
+TS-001633,EMP-111,2026-02-09,SPR-09,,Development,8.0,True,Approved
+TS-001634,EMP-111,2026-02-10,SPR-09,,Development,8.0,True,Approved
+TS-001635,EMP-111,2026-02-11,SPR-09,,Design/BA,8.0,True,Approved
+TS-001636,EMP-111,2026-02-12,SPR-09,,Development,8.0,True,Approved
+TS-001637,EMP-111,2026-02-13,SPR-09,,Meetings,8.0,True,Approved
+TS-001638,EMP-111,2026-02-16,SPR-09,,Code Review,8.0,True,Approved
+TS-001639,EMP-111,2026-02-17,SPR-09,,Testing,8.0,True,Approved
+TS-001640,EMP-111,2026-02-18,SPR-09,,Support/Production fix,8.0,True,Approved
+TS-001641,EMP-111,2026-02-19,SPR-09,,Development,8.0,True,Approved
+TS-001642,EMP-111,2026-02-20,SPR-09,,Code Review,8.0,True,Approved
+TS-001643,EMP-111,2026-02-23,SPR-09,,Meetings,8.3,True,Approved
+TS-001644,EMP-111,2026-02-24,SPR-09,,Testing,8.0,True,Approved
+TS-001645,EMP-111,2026-02-25,SPR-09,,Development,8.0,True,Approved
+TS-001646,EMP-111,2026-02-26,SPR-09,,Development,8.0,True,Approved
+TS-001647,EMP-111,2026-02-27,SPR-10,,Testing,8.0,True,Approved
+TS-001648,EMP-111,2026-03-02,SPR-10,,Support/Production fix,8.0,True,Approved
+TS-001649,EMP-111,2026-03-03,SPR-10,,Development,8.0,True,Approved
+TS-001650,EMP-111,2026-03-04,SPR-10,,Development,8.0,True,Approved
+TS-001651,EMP-111,2026-03-05,SPR-10,,Development,8.0,True,Approved
+TS-001652,EMP-111,2026-03-06,SPR-10,,Testing,8.0,True,Approved
+TS-001653,EMP-111,2026-03-09,SPR-10,,Code Review,8.8,True,Approved
+TS-001654,EMP-111,2026-03-10,SPR-10,,Meetings,8.0,True,Approved
+TS-001655,EMP-111,2026-03-11,SPR-10,,Development,8.2,True,Approved
+TS-001656,EMP-111,2026-03-12,SPR-10,,Code Review,8.0,True,Approved
+TS-001657,EMP-111,2026-03-13,SPR-10,,Code Review,8.0,True,Approved
+TS-001658,EMP-111,2026-03-16,SPR-10,,Design/BA,8.7,True,Approved
+TS-001659,EMP-111,2026-03-17,SPR-10,,Development,8.3,True,Approved
+TS-001660,EMP-111,2026-03-18,SPR-11,,Development,8.0,True,Approved
+TS-001661,EMP-111,2026-03-19,SPR-11,,Testing,8.0,True,Approved
+TS-001662,EMP-111,2026-03-23,SPR-11,,Development,10.0,True,Approved
+TS-001663,EMP-111,2026-03-24,SPR-11,,Development,8.9,True,Approved
+TS-001664,EMP-111,2026-03-25,SPR-11,,Design/BA,9.0,True,Approved
+TS-001665,EMP-111,2026-03-26,SPR-11,,Meetings,8.0,True,Approved
+TS-001666,EMP-111,2026-03-27,SPR-11,,Support/Production fix,8.0,True,Approved
+TS-001667,EMP-111,2026-03-30,SPR-11,,Development,8.0,True,Approved
+TS-001668,EMP-111,2026-04-01,SPR-11,,Testing,9.2,True,Approved
+TS-001669,EMP-111,2026-04-02,SPR-11,,Code Review,8.0,True,Approved
+TS-001670,EMP-111,2026-04-03,SPR-11,,Meetings,8.8,True,Approved
+TS-001671,EMP-111,2026-04-06,SPR-12,,Testing,8.0,True,Approved
+TS-001672,EMP-111,2026-04-07,SPR-12,,Development,8.0,True,Approved
+TS-001673,EMP-111,2026-04-08,SPR-12,,Code Review,8.0,True,Approved
+TS-001674,EMP-111,2026-04-09,SPR-12,,Code Review,8.0,True,Approved
+TS-001675,EMP-111,2026-04-10,SPR-12,,Code Review,8.0,True,Approved
+TS-001676,EMP-111,2026-04-13,SPR-12,,Development,8.0,True,Approved
+TS-001677,EMP-111,2026-04-15,SPR-12,,Code Review,8.0,True,Approved
+TS-001678,EMP-111,2026-04-16,SPR-12,,Testing,8.0,True,Approved
+TS-001679,EMP-111,2026-04-17,SPR-12,,Development,8.7,True,Approved
+TS-001680,EMP-111,2026-04-20,SPR-12,,Development,8.0,True,Approved
+TS-001681,EMP-111,2026-04-21,SPR-12,,Development,8.8,True,Approved
+TS-001682,EMP-111,2026-04-22,SPR-12,,Development,8.5,True,Approved
+TS-001683,EMP-111,2026-04-23,SPR-12,,Development,8.9,True,Approved
+TS-001684,EMP-112,2025-09-01,SPR-01,,Development,8.2,True,Approved
+TS-001685,EMP-112,2025-09-02,SPR-01,,Development,8.6,True,Approved
+TS-001686,EMP-112,2025-09-03,SPR-01,,Support/Production fix,8.0,True,Approved
+TS-001687,EMP-112,2025-09-04,SPR-01,,Design/BA,8.0,True,Approved
+TS-001688,EMP-112,2025-09-08,SPR-01,,Testing,8.7,True,Approved
+TS-001689,EMP-112,2025-09-09,SPR-01,,Design/BA,8.3,True,Approved
+TS-001690,EMP-112,2025-09-10,SPR-01,,Code Review,8.0,True,Approved
+TS-001691,EMP-112,2025-09-11,SPR-01,,Development,8.2,True,Approved
+TS-001692,EMP-112,2025-09-12,SPR-01,,Development,8.6,True,Approved
+TS-001693,EMP-112,2025-09-15,SPR-02,,Design/BA,8.1,True,Approved
+TS-001694,EMP-112,2025-09-16,SPR-02,,Meetings,8.0,True,Approved
+TS-001695,EMP-112,2025-09-17,SPR-02,,Design/BA,8.0,True,Approved
+TS-001696,EMP-112,2025-09-18,SPR-02,,Support/Production fix,8.2,True,Approved
+TS-001697,EMP-112,2025-09-19,SPR-02,,Development,8.0,True,Approved
+TS-001698,EMP-112,2025-09-22,SPR-02,,Development,8.0,True,Approved
+TS-001699,EMP-112,2025-09-23,SPR-02,,Development,8.0,True,Approved
+TS-001700,EMP-112,2025-09-24,SPR-02,,Development,8.0,True,Approved
+TS-001701,EMP-112,2025-09-25,SPR-02,,Meetings,8.0,True,Approved
+TS-001702,EMP-112,2025-09-26,SPR-02,,Testing,8.6,True,Approved
+TS-001703,EMP-112,2025-09-29,SPR-03,,Design/BA,8.5,True,Approved
+TS-001704,EMP-112,2025-09-30,SPR-03,,Development,8.0,True,Approved
+TS-001705,EMP-112,2025-10-01,SPR-03,,Development,8.0,True,Approved
+TS-001706,EMP-112,2025-10-03,SPR-03,,Development,8.1,True,Approved
+TS-001707,EMP-112,2025-10-06,SPR-03,,Development,8.0,True,Approved
+TS-001708,EMP-112,2025-10-07,SPR-03,,Meetings,8.1,True,Approved
+TS-001709,EMP-112,2025-10-08,SPR-03,,Development,8.0,True,Approved
+TS-001710,EMP-112,2025-10-09,SPR-03,,Support/Production fix,8.0,True,Approved
+TS-001711,EMP-112,2025-10-10,SPR-03,,Development,8.7,True,Approved
+TS-001712,EMP-112,2025-10-13,SPR-03,,Development,8.4,True,Approved
+TS-001713,EMP-112,2025-10-14,SPR-04,,Development,8.0,True,Approved
+TS-001714,EMP-112,2025-10-15,SPR-04,,Support/Production fix,8.0,True,Approved
+TS-001715,EMP-112,2025-10-16,SPR-04,,Development,8.0,True,Approved
+TS-001716,EMP-112,2025-10-17,SPR-04,,Code Review,8.4,True,Approved
+TS-001717,EMP-112,2025-10-22,SPR-04,,Development,8.0,True,Approved
+TS-001718,EMP-112,2025-10-23,SPR-04,,Testing,9.0,True,Approved
+TS-001719,EMP-112,2025-10-24,SPR-04,,Code Review,8.0,True,Approved
+TS-001720,EMP-112,2025-10-27,SPR-04,,Development,8.8,True,Approved
+TS-001721,EMP-112,2025-10-28,SPR-04,,Development,9.6,True,Approved
+TS-001722,EMP-112,2025-10-29,SPR-04,,Testing,8.0,True,Approved
+TS-001723,EMP-112,2025-10-30,SPR-04,,Testing,8.0,True,Approved
+TS-001724,EMP-112,2025-10-31,SPR-05,,Code Review,8.0,True,Approved
+TS-001725,EMP-112,2025-11-03,SPR-05,,Testing,8.0,True,Approved
+TS-001726,EMP-112,2025-11-04,SPR-05,,Development,10.1,True,Approved
+TS-001727,EMP-112,2025-11-05,SPR-05,,Testing,8.0,True,Approved
+TS-001728,EMP-112,2025-11-06,SPR-05,,Development,8.0,True,Approved
+TS-001729,EMP-112,2025-11-07,SPR-05,,Development,9.6,True,Approved
+TS-001730,EMP-112,2025-11-10,SPR-05,,Development,8.0,True,Approved
+TS-001731,EMP-112,2025-11-11,SPR-05,,Development,8.0,True,Approved
+TS-001732,EMP-112,2025-11-12,SPR-05,,Code Review,8.0,True,Approved
+TS-001733,EMP-112,2025-11-13,SPR-05,,Meetings,8.0,True,Approved
+TS-001734,EMP-112,2025-11-14,SPR-05,,Development,9.1,True,Approved
+TS-001735,EMP-112,2025-11-17,SPR-05,,Meetings,9.5,True,Approved
+TS-001736,EMP-112,2025-11-18,SPR-05,,Testing,10.4,True,Approved
+TS-001737,EMP-112,2025-11-19,SPR-05,,Design/BA,8.0,True,Approved
+TS-001738,EMP-112,2025-11-20,SPR-05,,Development,8.1,True,Approved
+TS-001739,EMP-112,2025-11-21,SPR-05,,Development,9.1,True,Approved
+TS-001740,EMP-112,2025-11-24,SPR-06,,Development,8.0,True,Approved
+TS-001741,EMP-112,2025-11-25,SPR-06,,Meetings,8.0,True,Approved
+TS-001742,EMP-112,2025-11-26,SPR-06,,Design/BA,9.9,True,Approved
+TS-001743,EMP-112,2025-11-27,SPR-06,,Development,10.7,True,Approved
+TS-001744,EMP-112,2025-11-28,SPR-06,,Development,12.1,True,Approved
+TS-001745,EMP-112,2025-12-01,SPR-06,,Design/BA,9.2,True,Approved
+TS-001746,EMP-112,2025-12-02,SPR-06,,Code Review,9.8,True,Approved
+TS-001747,EMP-112,2025-12-03,SPR-06,,Meetings,8.0,True,Approved
+TS-001748,EMP-112,2025-12-04,SPR-06,,Testing,8.0,True,Approved
+TS-001749,EMP-112,2025-12-05,SPR-06,,Development,8.0,True,Approved
+TS-001750,EMP-112,2025-12-08,SPR-06,,Meetings,8.3,True,Approved
+TS-001751,EMP-112,2025-12-09,SPR-06,,Testing,8.0,True,Approved
+TS-001752,EMP-112,2025-12-10,SPR-06,,Testing,8.0,True,Approved
+TS-001753,EMP-112,2025-12-11,SPR-06,,Testing,8.0,True,Approved
+TS-001754,EMP-112,2025-12-12,SPR-06,,Development,8.0,True,Approved
+TS-001755,EMP-112,2025-12-15,SPR-06,,Testing,8.5,True,Approved
+TS-001756,EMP-112,2025-12-16,SPR-06,,Testing,12.1,True,Approved
+TS-001757,EMP-112,2025-12-17,SPR-06,,Design/BA,8.0,True,Approved
+TS-001758,EMP-112,2025-12-18,SPR-07,,Design/BA,8.0,True,Approved
+TS-001759,EMP-112,2025-12-19,SPR-07,,Development,8.0,True,Approved
+TS-001760,EMP-112,2025-12-22,SPR-07,,Meetings,8.0,True,Approved
+TS-001761,EMP-112,2025-12-23,SPR-07,,Development,8.0,True,Approved
+TS-001762,EMP-112,2025-12-24,SPR-07,,Development,8.0,True,Approved
+TS-001763,EMP-112,2025-12-26,SPR-07,,Testing,8.0,True,Approved
+TS-001764,EMP-112,2025-12-29,SPR-07,,Development,9.7,True,Approved
+TS-001765,EMP-112,2025-12-30,SPR-07,,Code Review,8.8,True,Approved
+TS-001766,EMP-112,2025-12-31,SPR-07,,Code Review,8.0,True,Approved
+TS-001767,EMP-112,2026-01-02,SPR-07,,Development,9.8,True,Approved
+TS-001768,EMP-112,2026-01-05,SPR-07,,Code Review,8.1,True,Approved
+TS-001769,EMP-112,2026-01-06,SPR-07,,Design/BA,8.0,True,Approved
+TS-001770,EMP-112,2026-01-07,SPR-07,,Development,11.2,True,Approved
+TS-001771,EMP-112,2026-01-08,SPR-07,,Meetings,8.0,True,Approved
+TS-001772,EMP-112,2026-01-09,SPR-07,,Design/BA,8.0,True,Approved
+TS-001773,EMP-112,2026-01-12,SPR-08,,Code Review,8.0,True,Approved
+TS-001774,EMP-112,2026-01-13,SPR-08,,Support/Production fix,8.0,True,Approved
+TS-001775,EMP-112,2026-01-15,SPR-08,,Development,8.0,True,Approved
+TS-001776,EMP-112,2026-01-16,SPR-08,,Support/Production fix,8.0,True,Approved
+TS-001777,EMP-112,2026-01-19,SPR-08,,Design/BA,8.0,True,Approved
+TS-001778,EMP-112,2026-01-20,SPR-08,,Testing,8.0,True,Approved
+TS-001779,EMP-112,2026-01-21,SPR-08,,Development,8.0,True,Approved
+TS-001780,EMP-112,2026-01-22,SPR-08,,Development,8.0,True,Approved
+TS-001781,EMP-112,2026-01-23,SPR-08,,Development,8.0,True,Approved
+TS-001782,EMP-112,2026-01-27,SPR-08,,Design/BA,8.0,True,Approved
+TS-001783,EMP-112,2026-01-28,SPR-08,,Development,8.0,True,Approved
+TS-001784,EMP-112,2026-01-29,SPR-08,,Testing,10.1,True,Approved
+TS-001785,EMP-112,2026-01-30,SPR-08,,Testing,8.0,True,Approved
+TS-001786,EMP-112,2026-02-02,SPR-08,,Meetings,8.0,True,Approved
+TS-001787,EMP-112,2026-02-03,SPR-08,,Design/BA,8.0,True,Approved
+TS-001788,EMP-112,2026-02-04,SPR-08,,Testing,8.0,True,Approved
+TS-001789,EMP-112,2026-02-05,SPR-08,,Code Review,8.0,True,Approved
+TS-001790,EMP-112,2026-02-06,SPR-09,,Code Review,8.0,True,Approved
+TS-001791,EMP-112,2026-02-09,SPR-09,,Code Review,8.3,True,Approved
+TS-001792,EMP-112,2026-02-10,SPR-09,,Code Review,8.1,True,Approved
+TS-001793,EMP-112,2026-02-11,SPR-09,,Development,8.0,True,Approved
+TS-001794,EMP-112,2026-02-12,SPR-09,,Design/BA,8.0,True,Approved
+TS-001795,EMP-112,2026-02-13,SPR-09,,Code Review,8.0,True,Approved
+TS-001796,EMP-112,2026-02-16,SPR-09,,Meetings,8.3,True,Approved
+TS-001797,EMP-112,2026-02-17,SPR-09,,Development,8.0,True,Approved
+TS-001798,EMP-112,2026-02-18,SPR-09,,Design/BA,8.0,True,Approved
+TS-001799,EMP-112,2026-02-19,SPR-09,,Development,8.0,True,Approved
+TS-001800,EMP-112,2026-02-20,SPR-09,,Development,8.0,True,Approved
+TS-001801,EMP-112,2026-02-23,SPR-09,,Development,8.0,True,Approved
+TS-001802,EMP-112,2026-02-24,SPR-09,,Testing,8.0,True,Approved
+TS-001803,EMP-112,2026-02-25,SPR-09,,Meetings,8.0,True,Approved
+TS-001804,EMP-112,2026-02-26,SPR-09,,Design/BA,8.3,True,Approved
+TS-001805,EMP-112,2026-02-27,SPR-10,,Testing,8.3,True,Approved
+TS-001806,EMP-112,2026-03-02,SPR-10,,Development,8.0,True,Approved
+TS-001807,EMP-112,2026-03-03,SPR-10,,Development,8.0,True,Approved
+TS-001808,EMP-112,2026-03-04,SPR-10,,Support/Production fix,8.0,True,Approved
+TS-001809,EMP-112,2026-03-05,SPR-10,,Code Review,8.0,True,Approved
+TS-001810,EMP-112,2026-03-06,SPR-10,,Testing,9.0,True,Approved
+TS-001811,EMP-112,2026-03-09,SPR-10,,Meetings,8.0,True,Approved
+TS-001812,EMP-112,2026-03-10,SPR-10,,Development,8.0,True,Approved
+TS-001813,EMP-112,2026-03-11,SPR-10,,Development,8.0,True,Approved
+TS-001814,EMP-112,2026-03-12,SPR-10,,Development,8.0,True,Approved
+TS-001815,EMP-112,2026-03-13,SPR-10,,Testing,9.0,True,Approved
+TS-001816,EMP-112,2026-03-16,SPR-10,,Testing,8.0,True,Approved
+TS-001817,EMP-112,2026-03-17,SPR-10,,Testing,8.0,True,Approved
+TS-001818,EMP-112,2026-03-18,SPR-11,,Development,9.4,True,Approved
+TS-001819,EMP-112,2026-03-19,SPR-11,,Development,8.1,True,Approved
+TS-001820,EMP-112,2026-03-23,SPR-11,,Development,8.0,True,Approved
+TS-001821,EMP-112,2026-03-24,SPR-11,,Design/BA,8.0,True,Approved
+TS-001822,EMP-112,2026-03-25,SPR-11,,Development,8.0,True,Approved
+TS-001823,EMP-112,2026-03-26,SPR-11,,Development,8.0,True,Approved
+TS-001824,EMP-112,2026-03-27,SPR-11,,Testing,8.0,True,Approved
+TS-001825,EMP-112,2026-03-30,SPR-11,,Development,8.0,True,Approved
+TS-001826,EMP-112,2026-04-01,SPR-11,,Development,8.1,True,Approved
+TS-001827,EMP-112,2026-04-02,SPR-11,,Development,8.0,True,Approved
+TS-001828,EMP-112,2026-04-03,SPR-11,,Development,8.0,True,Approved
+TS-001829,EMP-112,2026-04-06,SPR-12,,Development,8.1,True,Approved
+TS-001830,EMP-112,2026-04-07,SPR-12,,Development,8.0,True,Approved
+TS-001831,EMP-112,2026-04-08,SPR-12,,Development,8.0,True,Approved
+TS-001832,EMP-112,2026-04-09,SPR-12,,Support/Production fix,8.0,True,Approved
+TS-001833,EMP-112,2026-04-10,SPR-12,,Design/BA,8.0,True,Approved
+TS-001834,EMP-112,2026-04-13,SPR-12,,Testing,8.0,True,Approved
+TS-001835,EMP-112,2026-04-15,SPR-12,,Development,8.9,True,Approved
+TS-001836,EMP-112,2026-04-16,SPR-12,,Development,8.9,True,Approved
+TS-001837,EMP-112,2026-04-17,SPR-12,,Development,8.0,True,Approved
+TS-001838,EMP-112,2026-04-20,SPR-12,,Development,8.0,True,Approved
+TS-001839,EMP-112,2026-04-21,SPR-12,,Development,8.0,True,Approved
+TS-001840,EMP-112,2026-04-22,SPR-12,,Development,8.5,True,Approved
+TS-001841,EMP-112,2026-04-23,SPR-12,,Testing,8.8,True,Approved
+TS-001842,EMP-113,2025-09-01,SPR-01,,Testing,8.0,True,Approved
+TS-001843,EMP-113,2025-09-02,SPR-01,,Design/BA,8.0,True,Approved
+TS-001844,EMP-113,2025-09-03,SPR-01,,Development,8.0,True,Approved
+TS-001845,EMP-113,2025-09-04,SPR-01,,Development,8.1,True,Approved
+TS-001846,EMP-113,2025-09-08,SPR-01,,Code Review,8.0,True,Approved
+TS-001847,EMP-113,2025-09-09,SPR-01,,Meetings,8.6,True,Approved
+TS-001848,EMP-113,2025-09-10,SPR-01,,Code Review,8.0,True,Approved
+TS-001849,EMP-113,2025-09-11,SPR-01,,Code Review,8.0,True,Approved
+TS-001850,EMP-113,2025-09-12,SPR-01,,Development,8.0,True,Approved
+TS-001851,EMP-113,2025-09-15,SPR-02,,Development,8.0,True,Approved
+TS-001852,EMP-113,2025-09-16,SPR-02,,Testing,8.3,True,Approved
+TS-001853,EMP-113,2025-09-17,SPR-02,,Code Review,8.4,True,Approved
+TS-001854,EMP-113,2025-09-18,SPR-02,,Development,8.0,True,Approved
+TS-001855,EMP-113,2025-09-19,SPR-02,,Support/Production fix,8.0,True,Approved
+TS-001856,EMP-113,2025-09-22,SPR-02,,Development,8.6,True,Approved
+TS-001857,EMP-113,2025-09-23,SPR-02,,Testing,8.2,True,Approved
+TS-001858,EMP-113,2025-09-24,SPR-02,,Support/Production fix,8.1,True,Approved
+TS-001859,EMP-113,2025-09-25,SPR-02,,Code Review,8.0,True,Approved
+TS-001860,EMP-113,2025-09-26,SPR-02,,Development,8.0,True,Approved
+TS-001861,EMP-113,2025-09-29,SPR-03,,Testing,8.4,True,Approved
+TS-001862,EMP-113,2025-09-30,SPR-03,,Testing,8.0,True,Approved
+TS-001863,EMP-113,2025-10-01,SPR-03,,Development,8.0,True,Approved
+TS-001864,EMP-113,2025-10-03,SPR-03,,Testing,8.2,True,Approved
+TS-001865,EMP-113,2025-10-06,SPR-03,,Testing,8.0,True,Approved
+TS-001866,EMP-113,2025-10-07,SPR-03,,Development,8.0,True,Approved
+TS-001867,EMP-113,2025-10-08,SPR-03,,Testing,8.0,True,Approved
+TS-001868,EMP-113,2025-10-09,SPR-03,,Testing,8.0,True,Approved
+TS-001869,EMP-113,2025-10-10,SPR-03,,Design/BA,8.0,True,Approved
+TS-001870,EMP-113,2025-10-13,SPR-03,,Development,8.2,True,Approved
+TS-001871,EMP-113,2025-10-14,SPR-04,,Development,8.0,True,Approved
+TS-001872,EMP-113,2025-10-15,SPR-04,,Meetings,8.3,True,Approved
+TS-001873,EMP-113,2025-10-16,SPR-04,,Testing,8.0,True,Approved
+TS-001874,EMP-113,2025-10-17,SPR-04,,Code Review,8.0,True,Approved
+TS-001875,EMP-113,2025-10-22,SPR-04,,Development,8.0,True,Approved
+TS-001876,EMP-113,2025-10-23,SPR-04,,Development,8.0,True,Approved
+TS-001877,EMP-113,2025-10-24,SPR-04,,Testing,8.0,True,Approved
+TS-001878,EMP-113,2025-10-27,SPR-04,,Development,8.0,True,Approved
+TS-001879,EMP-113,2025-10-28,SPR-04,,Development,8.0,True,Approved
+TS-001880,EMP-113,2025-10-29,SPR-04,,Development,8.0,True,Approved
+TS-001881,EMP-113,2025-10-30,SPR-04,,Testing,8.0,True,Approved
+TS-001882,EMP-113,2025-10-31,SPR-05,,Testing,9.4,True,Approved
+TS-001883,EMP-113,2025-11-03,SPR-05,,Development,8.0,True,Approved
+TS-001884,EMP-113,2025-11-04,SPR-05,,Development,8.0,True,Approved
+TS-001885,EMP-113,2025-11-05,SPR-05,,Design/BA,8.0,True,Approved
+TS-001886,EMP-113,2025-11-06,SPR-05,,Development,8.0,True,Approved
+TS-001887,EMP-113,2025-11-07,SPR-05,,Development,8.0,True,Approved
+TS-001888,EMP-113,2025-11-10,SPR-05,,Testing,8.0,True,Approved
+TS-001889,EMP-113,2025-11-11,SPR-05,,Development,11.2,True,Approved
+TS-001890,EMP-113,2025-11-12,SPR-05,,Development,8.0,True,Approved
+TS-001891,EMP-113,2025-11-13,SPR-05,,Meetings,9.6,True,Approved
+TS-001892,EMP-113,2025-11-14,SPR-05,,Testing,8.0,True,Approved
+TS-001893,EMP-113,2025-11-17,SPR-05,,Testing,8.0,True,Approved
+TS-001894,EMP-113,2025-11-18,SPR-05,,Testing,8.0,True,Approved
+TS-001895,EMP-113,2025-11-19,SPR-05,,Testing,8.0,True,Approved
+TS-001896,EMP-113,2025-11-20,SPR-05,,Development,8.0,True,Approved
+TS-001897,EMP-113,2025-11-21,SPR-05,,Development,8.0,True,Approved
+TS-001898,EMP-113,2025-11-24,SPR-06,,Testing,8.0,True,Approved
+TS-001899,EMP-113,2025-11-25,SPR-06,,Development,8.0,True,Approved
+TS-001900,EMP-113,2025-11-26,SPR-06,,Code Review,8.0,True,Approved
+TS-001901,EMP-113,2025-11-27,SPR-06,,Development,8.0,True,Approved
+TS-001902,EMP-113,2025-11-28,SPR-06,,Meetings,8.0,True,Approved
+TS-001903,EMP-113,2025-12-01,SPR-06,,Development,8.0,True,Approved
+TS-001904,EMP-113,2025-12-02,SPR-06,,Development,11.3,True,Approved
+TS-001905,EMP-113,2025-12-03,SPR-06,,Testing,8.0,True,Approved
+TS-001906,EMP-113,2025-12-04,SPR-06,,Development,8.0,True,Approved
+TS-001907,EMP-113,2025-12-05,SPR-06,,Development,8.0,True,Approved
+TS-001908,EMP-113,2025-12-08,SPR-06,,Testing,12.1,True,Approved
+TS-001909,EMP-113,2025-12-09,SPR-06,,Development,11.0,True,Approved
+TS-001910,EMP-113,2025-12-10,SPR-06,,Development,8.0,True,Approved
+TS-001911,EMP-113,2025-12-11,SPR-06,,Development,8.0,True,Approved
+TS-001912,EMP-113,2025-12-12,SPR-06,,Design/BA,9.3,True,Approved
+TS-001913,EMP-113,2025-12-15,SPR-06,,Development,8.3,True,Approved
+TS-001914,EMP-113,2025-12-16,SPR-06,,Development,8.0,True,Approved
+TS-001915,EMP-113,2025-12-17,SPR-06,,Meetings,9.8,True,Approved
+TS-001916,EMP-113,2025-12-18,SPR-07,,Development,8.0,True,Approved
+TS-001917,EMP-113,2025-12-19,SPR-07,,Development,8.0,True,Approved
+TS-001918,EMP-113,2025-12-22,SPR-07,,Development,9.7,True,Approved
+TS-001919,EMP-113,2025-12-23,SPR-07,,Design/BA,9.9,True,Approved
+TS-001920,EMP-113,2025-12-24,SPR-07,,Testing,8.0,True,Approved
+TS-001921,EMP-113,2025-12-26,SPR-07,,Development,8.0,True,Approved
+TS-001922,EMP-113,2025-12-29,SPR-07,,Development,9.6,True,Approved
+TS-001923,EMP-113,2025-12-30,SPR-07,,Testing,8.4,True,Approved
+TS-001924,EMP-113,2025-12-31,SPR-07,,Meetings,8.0,True,Approved
+TS-001925,EMP-113,2026-01-02,SPR-07,,Testing,8.0,True,Approved
+TS-001926,EMP-113,2026-01-05,SPR-07,,Development,8.0,True,Approved
+TS-001927,EMP-113,2026-01-06,SPR-07,,Code Review,8.0,True,Approved
+TS-001928,EMP-113,2026-01-07,SPR-07,,Design/BA,8.0,True,Approved
+TS-001929,EMP-113,2026-01-08,SPR-07,,Development,8.0,True,Approved
+TS-001930,EMP-113,2026-01-09,SPR-07,,Development,8.0,True,Approved
+TS-001931,EMP-113,2026-01-12,SPR-08,,Testing,8.2,True,Approved
+TS-001932,EMP-113,2026-01-13,SPR-08,,Development,8.0,True,Approved
+TS-001933,EMP-113,2026-01-15,SPR-08,,Development,8.7,True,Approved
+TS-001934,EMP-113,2026-01-16,SPR-08,,Development,11.5,True,Approved
+TS-001935,EMP-113,2026-01-19,SPR-08,,Development,8.0,True,Approved
+TS-001936,EMP-113,2026-01-20,SPR-08,,Development,8.0,True,Approved
+TS-001937,EMP-113,2026-01-21,SPR-08,,Testing,8.9,True,Approved
+TS-001938,EMP-113,2026-01-22,SPR-08,,Code Review,8.0,True,Approved
+TS-001939,EMP-113,2026-01-23,SPR-08,,Development,8.0,True,Approved
+TS-001940,EMP-113,2026-01-27,SPR-08,,Testing,10.3,True,Approved
+TS-001941,EMP-113,2026-01-28,SPR-08,,Testing,10.6,True,Approved
+TS-001942,EMP-113,2026-01-29,SPR-08,,Development,10.9,True,Approved
+TS-001943,EMP-113,2026-01-30,SPR-08,,Testing,8.7,True,Approved
+TS-001944,EMP-113,2026-02-02,SPR-08,,Development,11.6,True,Approved
+TS-001945,EMP-113,2026-02-03,SPR-08,,Testing,8.0,True,Approved
+TS-001946,EMP-113,2026-02-04,SPR-08,,Meetings,8.0,True,Approved
+TS-001947,EMP-113,2026-02-05,SPR-08,,Development,8.0,True,Approved
+TS-001948,EMP-113,2026-02-06,SPR-09,,Development,8.0,True,Approved
+TS-001949,EMP-113,2026-02-09,SPR-09,,Testing,8.3,True,Approved
+TS-001950,EMP-113,2026-02-10,SPR-09,,Testing,8.4,True,Approved
+TS-001951,EMP-113,2026-02-11,SPR-09,,Testing,8.4,True,Approved
+TS-001952,EMP-113,2026-02-12,SPR-09,,Code Review,8.5,True,Approved
+TS-001953,EMP-113,2026-02-13,SPR-09,,Development,8.0,True,Approved
+TS-001954,EMP-113,2026-02-16,SPR-09,,Development,8.5,True,Approved
+TS-001955,EMP-113,2026-02-17,SPR-09,,Development,8.0,True,Approved
+TS-001956,EMP-113,2026-02-18,SPR-09,,Development,8.3,True,Approved
+TS-001957,EMP-113,2026-02-19,SPR-09,,Meetings,8.0,True,Approved
+TS-001958,EMP-113,2026-02-20,SPR-09,,Development,8.6,True,Approved
+TS-001959,EMP-113,2026-02-23,SPR-09,,Design/BA,8.4,True,Approved
+TS-001960,EMP-113,2026-02-24,SPR-09,,Testing,8.6,True,Approved
+TS-001961,EMP-113,2026-02-25,SPR-09,,Code Review,8.0,True,Approved
+TS-001962,EMP-113,2026-02-26,SPR-09,,Testing,8.1,True,Approved
+TS-001963,EMP-113,2026-02-27,SPR-10,,Development,8.0,True,Approved
+TS-001964,EMP-113,2026-03-02,SPR-10,,Development,8.0,True,Approved
+TS-001965,EMP-113,2026-03-03,SPR-10,,Code Review,8.0,True,Approved
+TS-001966,EMP-113,2026-03-04,SPR-10,,Development,8.0,True,Approved
+TS-001967,EMP-113,2026-03-05,SPR-10,,Development,8.0,True,Approved
+TS-001968,EMP-113,2026-03-06,SPR-10,,Testing,8.0,True,Approved
+TS-001969,EMP-113,2026-03-09,SPR-10,,Testing,9.2,True,Approved
+TS-001970,EMP-113,2026-03-10,SPR-10,,Development,8.0,True,Approved
+TS-001971,EMP-113,2026-03-11,SPR-10,,Testing,8.0,True,Approved
+TS-001972,EMP-113,2026-03-12,SPR-10,,Development,8.5,True,Approved
+TS-001973,EMP-113,2026-03-13,SPR-10,,Development,8.0,True,Approved
+TS-001974,EMP-113,2026-03-16,SPR-10,,Meetings,8.0,True,Approved
+TS-001975,EMP-113,2026-03-17,SPR-10,,Development,8.0,True,Approved
+TS-001976,EMP-113,2026-03-18,SPR-11,,Design/BA,9.1,True,Approved
+TS-001977,EMP-113,2026-03-19,SPR-11,,Development,9.1,True,Approved
+TS-001978,EMP-113,2026-03-23,SPR-11,,Support/Production fix,8.2,True,Approved
+TS-001979,EMP-113,2026-03-24,SPR-11,,Code Review,10.1,True,Approved
+TS-001980,EMP-113,2026-03-25,SPR-11,,Testing,8.7,True,Approved
+TS-001981,EMP-113,2026-03-26,SPR-11,,Development,8.0,True,Approved
+TS-001982,EMP-113,2026-03-27,SPR-11,,Design/BA,8.0,True,Approved
+TS-001983,EMP-113,2026-03-30,SPR-11,,Development,8.0,True,Approved
+TS-001984,EMP-113,2026-04-01,SPR-11,,Code Review,8.0,True,Approved
+TS-001985,EMP-113,2026-04-02,SPR-11,,Development,8.0,True,Approved
+TS-001986,EMP-113,2026-04-03,SPR-11,,Development,8.0,True,Approved
+TS-001987,EMP-113,2026-04-06,SPR-12,,Development,8.3,True,Approved
+TS-001988,EMP-113,2026-04-07,SPR-12,,Support/Production fix,8.8,True,Approved
+TS-001989,EMP-113,2026-04-08,SPR-12,,Code Review,8.0,True,Approved
+TS-001990,EMP-113,2026-04-09,SPR-12,,Development,8.6,True,Approved
+TS-001991,EMP-113,2026-04-10,SPR-12,,Testing,8.0,True,Approved
+TS-001992,EMP-113,2026-04-13,SPR-12,,Testing,8.0,True,Approved
+TS-001993,EMP-113,2026-04-15,SPR-12,,Design/BA,8.3,True,Approved
+TS-001994,EMP-113,2026-04-16,SPR-12,,Meetings,8.0,True,Approved
+TS-001995,EMP-113,2026-04-17,SPR-12,,Code Review,8.3,True,Approved
+TS-001996,EMP-113,2026-04-20,SPR-12,,Testing,8.0,True,Approved
+TS-001997,EMP-113,2026-04-21,SPR-12,,Testing,8.0,True,Approved
+TS-001998,EMP-113,2026-04-22,SPR-12,,Meetings,8.6,True,Approved
+TS-001999,EMP-113,2026-04-23,SPR-12,,Design/BA,8.1,True,Approved
+TS-002000,EMP-114,2026-03-18,SPR-11,,Design/BA,8.0,True,Approved
+TS-002001,EMP-114,2026-03-19,SPR-11,,Code Review,8.0,True,Approved
+TS-002002,EMP-114,2026-03-23,SPR-11,,Meetings,8.6,True,Approved
+TS-002003,EMP-114,2026-03-24,SPR-11,,Development,8.0,True,Approved
+TS-002004,EMP-114,2026-03-25,SPR-11,,Development,9.8,True,Approved
+TS-002005,EMP-114,2026-03-26,SPR-11,,Development,8.0,True,Approved
+TS-002006,EMP-114,2026-03-27,SPR-11,,Development,9.7,True,Approved
+TS-002007,EMP-114,2026-03-30,SPR-11,,Development,9.6,True,Approved
+TS-002008,EMP-114,2026-04-01,SPR-11,,Testing,8.0,True,Approved
+TS-002009,EMP-114,2026-04-02,SPR-11,,Testing,8.0,True,Approved
+TS-002010,EMP-114,2026-04-03,SPR-11,,Support/Production fix,8.0,True,Approved
+TS-002011,EMP-114,2026-04-06,SPR-12,,Testing,8.0,True,Approved
+TS-002012,EMP-114,2026-04-07,SPR-12,,Code Review,8.0,True,Approved
+TS-002013,EMP-114,2026-04-08,SPR-12,,Code Review,8.0,True,Approved
+TS-002014,EMP-114,2026-04-09,SPR-12,,Development,8.0,True,Approved
+TS-002015,EMP-114,2026-04-10,SPR-12,,Development,8.0,True,Approved
+TS-002016,EMP-114,2026-04-13,SPR-12,,Design/BA,8.2,True,Approved
+TS-002017,EMP-114,2026-04-15,SPR-12,,Code Review,8.0,True,Approved
+TS-002018,EMP-114,2026-04-16,SPR-12,,Development,8.0,True,Approved
+TS-002019,EMP-114,2026-04-17,SPR-12,,Testing,8.0,True,Approved
+TS-002020,EMP-114,2026-04-20,SPR-12,,Development,8.6,True,Approved
+TS-002021,EMP-114,2026-04-21,SPR-12,,Design/BA,8.6,True,Approved
+TS-002022,EMP-114,2026-04-22,SPR-12,,Development,8.0,True,Approved
+TS-002023,EMP-114,2026-04-23,SPR-12,,Meetings,8.1,True,Approved
