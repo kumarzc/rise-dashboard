@@ -15,6 +15,7 @@ Early-warning system for software projects (IIM Calcutta APAL capstone). Reads p
 ## Commands
 - `python -m rise.pipeline` rebuilds the store and all scores (about 15 s). `streamlit run app.py` starts the dashboard.
 - After editing `config/make_catalog.py` run `python config/make_catalog.py`, then the pipeline.
+- `python -m rise.weekly_report` writes the weekly email to `outbox/weekly/<date>.html`; it sends only if all `RISE_SMTP_*` env vars are set (recipients in `config/recipients.yaml`).
 
 ## Rules
 - Never fabricate data. A metric a project cannot supply stays NaN and gets a line in `Bundle.notes`; proxies are named in `Bundle.sources`.
@@ -28,4 +29,5 @@ Early-warning system for software projects (IIM Calcutta APAL capstone). Reads p
 - Pipeline: Validator Agent -> Data Processor Agent -> Execution agents (Project, Development, Quality, Resource, Communication) -> Recommendation Engine -> Streamlit output on Render. Full context: `rise-skill/SKILL.md` (copy to `.claude/skills/rise-skill/`).
 - RAG bands: Green >= 90, Amber 70-90, Red < 70. Drill-down: portfolio meter -> project dimensions -> dimension issues with reasons, fix type, Short/Long term.
 
+- Weekly history: `rise/weekly.py`, table `weekly_snapshots` (one row per project per ISO week; a rerun replaces only that week; `ingest.persist` never drops it). Week-on-week change is blank when the previous ISO week is missing. No action log exists, so never attribute a score change to an action.
 - Refresh: `rise/refresh.py` (button in the UI, top right) re-runs the analysis for every folder in `Project_Data`, auto-discovering new blueprint-layout folders. UI rules: `riseui/SKILL.md` (copy to `.claude/skills/riseui/`).

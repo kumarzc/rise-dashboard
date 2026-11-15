@@ -13,11 +13,13 @@ import numpy as np
 import pandas as pd
 
 from .schema import DIMENSIONS, load_dimension_weights, rag_from_score, AMBER_MIN
-from .ingest import load_bundles, persist, connect, DB_PATH
+from .ingest import load_bundles, persist, connect, DB_PATH, DEPLOY_DB
 from .model import train_and_validate, dimension_risk, band, FLAG_AT
 from .knowledge import KnowledgeBase
 from .agents import ValidatorAgent, DataProcessorAgent, orchestrate, RecommendationEngine, AgentResult
 from .agents.base import Timer
+from . import weekly
+from datetime import datetime
 
 warnings.filterwarnings("ignore")
 
@@ -35,12 +37,34 @@ def narrative(pid_name: str, sprint_id: str, row, risk: float, orch: dict, recs:
     return " ".join(parts)
 
 
-def run(only: list[str] | None = None, db_path=None, verbose: bool = True) -> dict:
+def latest_snapshot_rows(card: pd.DataFrame, mstate: pd.DataFrame) -> pd.DataFrame:
+    """One row per project at its latest sprint: health, next-sprint Red risk, milestone risk (from schedule variance) and coverage
+    (share of the 20 metrics with a measured value at that sprint)."""
+    if card.empty:
+        return pd.DataFrame(columns=weekly.COLS)
+    rows = []
+    for _, r in card.sort_values("sprint_no").groupby("project_id").tail(1).iterrows():
+        m = mstate[(mstate.project_id == r.project_id) & (mstate.sprint_no == r.sprint_no)]
+        sv = m[m.metric_id == "schedule_variance_days"]
+        slip = float(sv.value.iloc[0]) if len(sv) and bool(sv.measured.iloc[0]) else np.nan
+        mband = weekly.milestone_band(slip, float(sv.target.iloc[0]), float(sv.critical.iloc[0])) if len(sv) else "n/a"
+        rows.append(dict(project_id=r.project_id, health_score=r.health_score, health_rag=r.health_rag, risk_pct=r.risk_pct, milestone_risk=mband,
+                         milestone_slip_days=slip, coverage=float(m.measured.mean()) if len(m) else np.nan, sprint_no=int(r.sprint_no), sprint_id=r.sprint_id))
+    return pd.DataFrame(rows)
+
+
+def run(only: list[str] | None = None, db_path=None, verbose: bool = True, now: datetime | None = None, history_from=None) -> dict:
+    """now: run time (decides the ISO week of the weekly snapshot). history_from: database to seed the weekly history from when the
+    target store has none yet; defaults to the committed deploy copy for the default store."""
     log = print if verbose else (lambda *a, **k: None)
+    now = now or datetime.now()
     runs: list[dict] = []
     log("Ingest")
     bundles = load_bundles(only)
     con = connect(db_path)
+    seeded = weekly.seed_history(con, history_from if history_from is not None else (DEPLOY_DB if db_path is None else None))
+    if seeded:
+        log(f"   weekly history: {seeded} earlier snapshot row(s) restored")
     persist(bundles, con)
     wts = load_dimension_weights()
 
@@ -125,7 +149,12 @@ def run(only: list[str] | None = None, db_path=None, verbose: bool = True) -> di
     log("Agent 4/4  Recommendation Engine, then persist")
     cdf = pd.DataFrame(card)
     cdf.to_sql("scorecard", con, index=False, if_exists="replace")
-    pd.DataFrame(mstate).to_sql("metric_state", con, index=False, if_exists="replace")
+    msdf = pd.DataFrame(mstate)
+    msdf.to_sql("metric_state", con, index=False, if_exists="replace")
+    snap = latest_snapshot_rows(cdf, msdf)
+    if len(snap):
+        y, w = weekly.write_snapshot(con, snap, now)
+        log(f"   weekly snapshot: {len(snap)} project(s) for ISO week {y}-W{w:02d}")
     pd.DataFrame(drivers).to_sql("model_drivers", con, index=False, if_exists="replace")
     rdf = pd.DataFrame(recs_all)
     for c in ("reasons", "actions", "evidence_rows", "documents"):

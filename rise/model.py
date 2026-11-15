@@ -1,6 +1,7 @@
 """Predictive layer: next-sprint Red probability.
 
 Features per sprint (25): 20 metric shortfalls (0 = on target, 1 = worst) + 5 dimension trends over 3 sprints.
+Trend-term gate: the 5 trend terms are kept only if they raise the out-of-fold AUC by more than TREND_GATE over the shortfalls alone.
 Model: L2 logistic regression. Displayed history uses leave-one-project-out (LOPO) out-of-fold predictions, so a project is
 never scored by a model that saw it. Contribution_i = coef_i * standardised_x_i, so contributions + intercept == logit exactly."""
 from __future__ import annotations
@@ -15,6 +16,7 @@ C_REG = 0.1             # inverse L2 strength; chosen by leave-one-project-out A
 TREND_WINDOW = 3
 FLAG_AT = 0.25          # probability at which RISE raises an early warning
 HIGH_AT, MED_AT = 0.35, 0.15
+TREND_GATE = 0.01       # minimum out-of-fold AUC gain for the trend terms to stay in the shipped model
 
 
 def metric_cols() -> list[str]:
@@ -86,12 +88,24 @@ def train_and_validate(proj: dict[str, pd.DataFrame]):
         y = pd.concat([targets[p].dropna() for p in pids])
         return X, y
 
-    oof, contrib, folds = {}, {}, {}
-    for held in proj:
-        Xtr, ytr = stack([p for p in proj if p != held])
-        mdl = _fit(Xtr, ytr)
-        p, c = _predict(mdl, feats[held][0])
-        oof[held], contrib[held], folds[held] = p, c, mdl
+    def lopo(cols):
+        oof, contrib, folds = {}, {}, {}
+        for held in proj:
+            Xtr, ytr = stack([p for p in proj if p != held])
+            mdl = _fit(Xtr[cols], ytr)
+            p, c = _predict(mdl, feats[held][0][cols])
+            oof[held], contrib[held], folds[held] = p, c, mdl
+        ys = pd.concat([targets[p] for p in proj]); rs = pd.concat([oof[p] for p in proj])
+        return oof, contrib, folds, float(roc_auc_score(ys[ys.notna()], rs[ys.notna()]))
+
+    # trend-term gate: ship the trend terms only if they add more than TREND_GATE out-of-fold AUC
+    all_cols = feature_names()
+    short_cols = [c for c in all_cols if c.startswith("short__")]
+    with_trend, without_trend = lopo(all_cols), lopo(short_cols)
+    keep_trend = with_trend[3] - without_trend[3] > TREND_GATE
+    cols = all_cols if keep_trend else short_cols
+    oof, contrib, folds, _ = with_trend if keep_trend else without_trend
+    feats = {pid: (X[cols], imp[cols]) for pid, (X, imp) in feats.items()}
     Xall, yall = stack(list(proj))
     final = _fit(Xall, yall)
 
@@ -104,6 +118,9 @@ def train_and_validate(proj: dict[str, pd.DataFrame]):
     lab = ev.dropna(subset=["y"])
     m = {"n_rows": int(len(lab)), "n_red_next": int(lab.y.sum()), "base_rate": float(lab.y.mean())}
     m["auc_model"] = float(roc_auc_score(lab.y, lab.risk))
+    m["auc_with_trend"], m["auc_without_trend"] = with_trend[3], without_trend[3]
+    m["trend_gate"] = TREND_GATE
+    m["trend_terms_kept"] = bool(keep_trend)
     m["auc_health_score_only"] = float(roc_auc_score(lab.y, -lab.health))
     per = {}
     for pid, g in lab.groupby("project_id"):

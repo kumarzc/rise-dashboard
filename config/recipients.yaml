@@ -1,0 +1,4 @@
+# Weekly RISE email (python -m rise.weekly_report). SMTP settings come from environment variables, never from this file.
+dashboard_url: https://rise-dashboard-0h6f.onrender.com/
+recipients:
+  - kumarswamy.c@gmail.com

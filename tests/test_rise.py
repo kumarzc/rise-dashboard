@@ -82,6 +82,7 @@ def test_contributions_reproduce_the_logit_exactly(out):
     coef = out["con"].execute("select feature, coefficient, mean, std from model_coefs").fetchall()
     cf = pd.DataFrame(coef, columns=["f", "c", "mu", "sd"]).set_index("f")
     intercept = json.loads(out["con"].execute("select value from model_metrics where key='intercept'").fetchone()[0])
+    X = X[cf.index]                      # the trend-term gate decides which features the shipped model uses
     z = (X - cf.mu) / cf.sd
     contrib = z * cf.c
     logit = contrib.sum(axis=1) + intercept

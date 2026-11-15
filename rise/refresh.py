@@ -25,7 +25,9 @@ def refresh(before_replace=None) -> dict:
     try:
         from .pipeline import run                      # imported here so the dashboard starts fast
         tmp_db = tmp_dir / "rise.db"
-        res = run(db_path=tmp_db, verbose=False)
+        from .ingest import DEPLOY_DB
+        live = live_db_path()
+        res = run(db_path=tmp_db, verbose=False, history_from=live if live.exists() else DEPLOY_DB)   # keep the weekly history
         warnings = list(LOAD_ERRORS)
         if before_replace:
             before_replace()

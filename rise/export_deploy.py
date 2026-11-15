@@ -16,6 +16,8 @@ def main():
     src = sqlite3.connect(DB_PATH)
     dst = sqlite3.connect(DEPLOY_DB)
     keep = [r[0] for r in src.execute("select name from sqlite_master where type='table'") if not r[0].startswith("raw__")]
+    if "weekly_snapshots" not in keep:      # the weekly history must reach the hosted app
+        raise SystemExit("The store has no weekly_snapshots table. Run `python -m rise.pipeline` first.")
     for t in keep:
         sql = src.execute("select sql from sqlite_master where name=?", (t,)).fetchone()[0]
         dst.execute(sql)
@@ -23,7 +25,8 @@ def main():
         rows = src.execute(f'select * from "{t}"').fetchall()
         dst.executemany(f'insert into "{t}" values ({",".join("?" * len(cols))})', rows)
     dst.commit(); dst.execute("vacuum"); dst.close(); src.close()
-    print(f"Wrote {DEPLOY_DB} ({DEPLOY_DB.stat().st_size / 1e6:.1f} MB, {len(keep)} tables, raw tables excluded)")
+    weeks = sqlite3.connect(DEPLOY_DB).execute("select count(*), count(distinct iso_year * 100 + iso_week) from weekly_snapshots").fetchone()
+    print(f"Wrote {DEPLOY_DB} ({DEPLOY_DB.stat().st_size / 1e6:.1f} MB, {len(keep)} tables, raw tables excluded; weekly history {weeks[0]} row(s) over {weeks[1]} week(s))")
 
 
 if __name__ == "__main__":

@@ -58,10 +58,12 @@ def load_bundles(only: list[str] | None = None):
 
 
 def persist(bundles, con: sqlite3.Connection) -> None:
-    """Write raw tables, file catalog, standardised sprint metrics, evidence and narrative docs."""
+    """Write raw tables, file catalog, standardised sprint metrics, evidence and narrative docs.
+    Every table is rebuilt except the weekly history (rise.weekly), which accumulates across runs."""
     cur = con.cursor()
     for (t,) in cur.execute("select name from sqlite_master where type='table'").fetchall():
-        cur.execute(f'drop table "{t}"')
+        if t != "weekly_snapshots":
+            cur.execute(f'drop table "{t}"')
     cat = []
     projects, sprints, ev, docs, srcs, notes = [], [], [], [], [], []
     for b in bundles:

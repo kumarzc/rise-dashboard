@@ -1,5 +1,7 @@
 # Mitigation playbook: indicative fixes RISE proposes when a metric is an issue.
 # Each action has a fix_type and a term (Short = this/next sprint, Long = structural, 2+ sprints).
+# Horizon shown on the dashboard: Short -> "Before release", Long -> "After release". To mark an action "This week",
+# add  horizon: "This week"  to it (allowed values: This week | Before release | After release).
 # Drawn from common agile / PMO practice (Scrum Guide, PMBOK risk responses, DORA/DevOps, ISTQB testing practice, standard RAG project-health dashboards).
 # They are INDICATIVE starting points to discuss with the project team, not verified root-cause fixes. Edit freely.
 # fix_type values: Coding & engineering | Resource change | QA cycle & testing | Process & planning | Scope & change control |

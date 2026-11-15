@@ -2,7 +2,7 @@
 
 Drill-down: Portfolio matrix -> Project (dimensions and every metric) -> Dimension (issues, reasons, fixes) -> Metric (why it is Green, Amber or Red, with evidence)."""
 from __future__ import annotations
-import json, os, sqlite3
+import html, json, os, sqlite3
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -12,6 +12,9 @@ import streamlit as st
 from rise.schema import DIMENSIONS, GREEN_MIN, AMBER_MIN, rag_from_score
 from rise.ingest import DB_PATH, DEPLOY_DB
 from rise.knowledge import KnowledgeBase
+from rise import weekly
+from rise.agents.recommender import TERM_TO_HORIZON
+from rise.agents.processor import coverage_grid
 
 st.set_page_config(page_title="RISE | Risk Intelligence Signal Engine", page_icon="◈", layout="wide", initial_sidebar_state="expanded")
 
@@ -118,6 +121,12 @@ def rag_chip(rag):
     return chip(rag, RAGC.get(rag, "#888"))
 
 
+def horizon_chip(a):
+    """Action horizon chip: explicit playbook horizon, else Short term -> Before release, Long term -> After release."""
+    h = a.get("horizon") or TERM_TO_HORIZON[a["term"]]
+    return chip(h, "#33415c", bg="#eef1f6")
+
+
 def health_gauge(value, height=200, title=None, number_size=38):
     rag = rag_from_score(value) if pd.notna(value) else "n/a"
     f = go.Figure(go.Indicator(mode="gauge+number", value=None if pd.isna(value) else float(value), number={"valueformat": ".0f", "font": {"size": number_size, "color": "#14213d"}},
@@ -185,16 +194,20 @@ def validator_banner(pid):
 
 # ------------------------------------------------------------------ sidebar navigation
 if "page" not in st.session_state:
-    st.session_state.update(page="Portfolio", pid=PR.project_id.iloc[0], dim=None, mid=None)
+    st.session_state.update(page="Executive", pid=PR.project_id.iloc[0], dim=None, mid=None)
+    _qp = st.query_params            # deep links from the weekly email: ?page=Project&pid=P4
+    if _qp.get("pid") in set(PR.project_id):
+        st.session_state["pid"] = _qp["pid"]
+        st.session_state["page"] = _qp.get("page") if _qp.get("page") in ("Project", "Trends", "Data") else "Project"
 with st.sidebar:
     st.markdown('<div class="brand"><div class="mark">R</div><div><div class="t1">RISE</div><div class="t2">Risk Intelligence Signal Engine</div></div></div>', unsafe_allow_html=True)
     cur = st.session_state["page"]
-    for label, page in (("Portfolio", "Portfolio"), ("Project drill-down", "Project"), ("Action plan", "Actions"), ("Trends", "Trends"),
+    for label, page in (("Executive summary", "Executive"), ("Portfolio", "Portfolio"), ("Project drill-down", "Project"), ("Action plan", "Actions"), ("Trends", "Trends"),
                         ("Agent pipeline", "Agents"), ("Model & validation", "Model"), ("Data & coverage", "Data")):
         active = cur == page or (page == "Project" and cur in ("Dimension", "Metric"))
         st.button(label, key=f"nav_{page}", on_click=go_to, args=(page,), type="primary" if active else "secondary", use_container_width=True)
     st.markdown("---")
-    if cur not in ("Portfolio", "Actions", "Model"):
+    if cur not in ("Executive", "Portfolio", "Actions", "Model"):
         st.selectbox("Project", PR.project_id, key="pid", format_func=lambda p: f"{names[p]} ({p})")
     try:
         _p = Path(os.environ["RISE_DB"]) if os.environ.get("RISE_DB") else (DB_PATH if DB_PATH.exists() else DEPLOY_DB)
@@ -269,6 +282,80 @@ def metric_rows(ms, pid, ctx):
         cols[5].markdown(f'<span class="muted">{trend}</span>', unsafe_allow_html=True)
 
 
+# ================================================================== PAGE 0: EXECUTIVE SUMMARY (weekly snapshot, week-on-week movement)
+ECOLS = [2.4, 0.8, 0.9, 1.3, 1.45, 1.7, 0.9, 0.9]
+MILEC = {"Low": RAGC["Green"], "Medium": RAGC["Amber"], "High": RAGC["Red"]}
+SERIES = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#008300"]     # fixed categorical order (validated); text stays in ink
+
+
+def change_html(v):
+    if pd.isna(v):
+        return ""
+    word = weekly.change_word(v)
+    col = RAGC["Green"] if word == "up" else RAGC["Red"] if word == "down" else "#5b6b7f"
+    return f'<b style="color:{col}">{weekly.fmt_change(v)}</b> <span class="muted">{word}</span>'
+
+
+def page_executive():
+    st.markdown('<div class="page-title">Executive summary</div><div class="page-sub">Each project\'s latest score, its movement since the previous ISO week (Monday to Sunday) and its two risk signals.</div>', unsafe_allow_html=True)
+    have = set(q("select name from sqlite_master where type='table'").name)
+    if "weekly_snapshots" not in have:
+        st.info("No weekly snapshot is stored yet. Run:  python -m rise.pipeline"); return
+    et = weekly.executive_table(con())
+    if et.empty:
+        st.info("No weekly snapshot is stored yet. Run:  python -m rise.pipeline"); return
+    legend()
+    st.markdown(f'<span class="muted">Week of record: ISO {int(et.iso_year.iloc[0])}-W{int(et.iso_week.iloc[0]):02d} · snapshot taken {et.run_timestamp.max()[:16].replace("T", " ")}</span>', unsafe_allow_html=True)
+    with st.container(border=True):
+        hdr = st.columns(ECOLS)
+        for col, t in zip(hdr, ("Project", "Health", "RAG", "Week-on-week change", "Next-sprint Red", "Milestone risk", "Coverage", "")):
+            col.markdown(f'<span class="muted" style="font-weight:600;text-transform:uppercase;font-size:.72rem">{t}</span>', unsafe_allow_html=True)
+        for _, r in et.iterrows():
+            pid = r.project_id
+            st.markdown('<hr style="margin:.35rem 0;border:0;border-top:1px solid #e9edf3">', unsafe_allow_html=True)
+            cols = st.columns(ECOLS)
+            thin = f'<div class="small" style="color:#8a5a00;margin-top:.2rem">{r.thin_note}</div>' if r.thin_note else ""
+            cols[0].markdown(f'<span class="pname">{r["name"]}</span> <span class="muted">{pid} · as of {r.sprint_id}</span>{thin}', unsafe_allow_html=True)
+            cols[1].markdown("n/a" if pd.isna(r.health_score) else f"**{r.health_score:.0f}**")
+            cols[2].markdown(rag_chip(r.health_rag) if r.health_rag in RAGC and r.health_rag != "n/a" else chip("No data", RAGC["n/a"]), unsafe_allow_html=True)
+            cols[3].markdown(change_html(r.wow_change), unsafe_allow_html=True)
+            cols[4].markdown("n/a" if pd.isna(r.risk_pct) else f'<b>{r.risk_pct:.0f}%</b> {chip(weekly.risk_word(r.risk_pct), RAGC[RISKRAG(r.risk_pct)], fg="#3b2a00" if RISKRAG(r.risk_pct) == "Amber" else "#fff")}', unsafe_allow_html=True)
+            cols[5].markdown(r.milestone_text if r.milestone_risk not in MILEC else f'{chip(r.milestone_risk, MILEC[r.milestone_risk])} <span class="small">{r.milestone_slip_days:.0f} days slip</span>', unsafe_allow_html=True)
+            cols[6].markdown("n/a" if pd.isna(r.coverage) else f"{r.coverage * 100:.0f}%")
+            with cols[7]:
+                st.button("Open  ›", key=f"ex_{pid}", on_click=go_to, args=("Project", pid), use_container_width=True)
+    st.caption("Week-on-week change is this week's health minus the previous ISO week's; it is blank when there is no snapshot for the previous week. "
+               "It shows how the score moved, not why: RISE keeps no record of actions taken, so a change is not evidence that an action worked. "
+               "Milestone risk comes from the latest schedule variance against the project's own thresholds (Low at or inside target, High beyond critical). "
+               "Coverage is the share of the 20 metrics the project's data supplies at its latest sprint.")
+    hist = weekly.load_history(con()).merge(PR[["project_id", "name"]], on="project_id", how="left")
+    with st.container(border=True):
+        st.markdown("**Health score, week by week**")
+        hist["week"] = hist.iso_year.astype(int).astype(str) + "-W" + hist.iso_week.astype(int).map("{:02d}".format)
+        weeks = sorted(hist.week.unique())
+        f = go.Figure()
+        f.add_hrect(y0=0, y1=AMBER_MIN, fillcolor=RAGC["Red"], opacity=.05, line_width=0); f.add_hrect(y0=AMBER_MIN, y1=GREEN_MIN, fillcolor=RAGC["Amber"], opacity=.06, line_width=0)
+        f.add_hrect(y0=GREEN_MIN, y1=100, fillcolor=RAGC["Green"], opacity=.05, line_width=0)
+        ends = []
+        for i, pid in enumerate(PR.project_id):
+            h = hist[hist.project_id == pid].sort_values("week")
+            if h.empty:
+                continue
+            c = SERIES[i % len(SERIES)]
+            ends.append((h.health_score.iloc[-1], h.week.iloc[-1], names[pid]))
+            f.add_trace(go.Scatter(x=h.week, y=h.health_score, name=names[pid], mode="lines+markers", line=dict(width=2, color=c), marker=dict(size=9, color=c, line=dict(width=2, color="#fff")),
+                                   hovertemplate=f"<b>{names[pid]}</b><br>%{{x}}<br>Health %{{y:.1f}}<extra></extra>"))
+        last_y = -1e9
+        for y, wk, label in sorted(ends):          # end labels stacked at least 5 points apart so they never overlap
+            last_y = max(y, last_y + 5)
+            f.add_annotation(x=wk, y=last_y, text=label, showarrow=False, xanchor="left", xshift=10, font=dict(size=11, color="#14213d"))
+        f.update_layout(height=360, yaxis=dict(title="Health score", range=[0, 100], gridcolor="#eef1f5"), xaxis=dict(type="category", categoryorder="array", categoryarray=weeks, title="ISO week"),
+                        margin=dict(t=10, r=110), plot_bgcolor="white", legend=dict(orientation="h", y=1.12), hovermode="closest")
+        plot(f, key="ex_hist")
+        if len(weeks) < 2:
+            st.caption("Only one week is stored so far; lines appear as weekly runs add snapshots.")
+
+
 # ================================================================== PAGE 1: PORTFOLIO (matrix; every cell drills down)
 PCOLS = [2.3, 1.0, 1, 1, 1, 1, 1.15, 0.9, 0.7]
 
@@ -341,6 +428,10 @@ def page_project():
     with h3:
         cur = sprint_picker(pid)
     validator_banner(pid)
+    ms_cur = MS[(MS.project_id == pid) & (MS.sprint_no == cur.sprint_no)]
+    note = weekly.thin_data_note(ms_cur.measured.mean() if len(ms_cur) else np.nan)
+    if note:
+        st.markdown(f'<div class="banner" style="border-color:{RAGC["Amber"]}; background:#f2a90014"><b>{note}</b></div>', unsafe_allow_html=True)
     a, b, c = st.columns([1.1, 1.1, 2])
     with a, st.container(border=True):
         plot(health_gauge(cur.health_score, 215, f"Health score ({cur.sprint_id})"), key="pj_h")
@@ -350,6 +441,12 @@ def page_project():
         st.markdown(f'{chip(cur.risk_band + " risk", RAGC[RISKRAG(cur.risk_pct)])}', unsafe_allow_html=True)
     with c, st.container(border=True):
         st.markdown(f"**Summary**  \n{cur.narrative}")
+        sv = ms_cur[ms_cur.metric_id == "schedule_variance_days"]
+        if len(sv) and bool(sv.measured.iloc[0]):
+            mb = weekly.milestone_band(sv.value.iloc[0], sv.target.iloc[0], sv.critical.iloc[0])
+            st.markdown(f'<span class="muted">Milestone risk (separate from next-sprint Red): {chip(mb, MILEC[mb])} {sv.value.iloc[0]:.0f} days schedule slip at {cur.sprint_id}.</span>', unsafe_allow_html=True)
+        else:
+            st.markdown('<span class="muted">Milestone risk: n/a (no schedule variance in this project\'s data).</span>', unsafe_allow_html=True)
         if cur.label_rag:
             st.markdown(f'<span class="muted">The project team\'s own assessment for this sprint: <b>{cur.label_rag}</b>. Early warning: <b>{"yes" if cur.early_warning else "no"}</b>.</span>', unsafe_allow_html=True)
     st.markdown("### Score by dimension")
@@ -442,7 +539,7 @@ def page_dimension():
                 st.markdown("**Recommended fixes**")
                 for a in json.loads(x.actions):
                     term_col = "#0f8f8f" if a["term"] == "Short" else "#6b4fbb"
-                    st.markdown(f'{chip(a["fix_type"], FIXC.get(a["fix_type"], "#4a6280"))}{chip(a["term"] + " term", term_col)}<div style="margin:.25rem 0 .1rem 0">{a["action"]}</div>'
+                    st.markdown(f'{chip(a["fix_type"], FIXC.get(a["fix_type"], "#4a6280"))}{chip(a["term"] + " term", term_col)}{horizon_chip(a)}<div style="margin:.25rem 0 .1rem 0">{a["action"]}</div>'
                                 f'<div class="muted small" style="margin-bottom:.7rem">Owner: {a["owner"]} · Effort: {a["effort"]}</div>', unsafe_allow_html=True)
             st.button(f"Open {x.metric_name} detail  ›", key=f"open_{x.metric_id}", on_click=go_to, args=("Metric", pid, dim, x.metric_id))
             ev, docs = json.loads(x.evidence_rows), json.loads(x.documents)
@@ -539,7 +636,7 @@ def page_metric():
             st.markdown("**Recommended fixes** " + '<span class="muted">(indicative; validate with the team)</span>', unsafe_allow_html=True)
             for a_ in json.loads(x.actions):
                 term_col = "#0f8f8f" if a_["term"] == "Short" else "#6b4fbb"
-                st.markdown(f'{chip(a_["fix_type"], FIXC.get(a_["fix_type"], "#4a6280"))}{chip(a_["term"] + " term", term_col)}<div style="margin:.25rem 0 .1rem 0">{a_["action"]}</div>'
+                st.markdown(f'{chip(a_["fix_type"], FIXC.get(a_["fix_type"], "#4a6280"))}{chip(a_["term"] + " term", term_col)}{horizon_chip(a_)}<div style="margin:.25rem 0 .1rem 0">{a_["action"]}</div>'
                             f'<div class="muted small" style="margin-bottom:.7rem">Owner: {a_["owner"]} · Effort: {a_["effort"]}</div>', unsafe_allow_html=True)
             st.markdown(f'<span class="small">Expected health gain if fixed: <b style="color:#1e9e5a">+{x.expected_health_gain:.1f} pts</b></span>', unsafe_allow_html=True)
     else:
@@ -579,19 +676,20 @@ def page_actions():
         x = RC[(RC.project_id == p) & (RC.sprint_no == r.sprint_no)]
         for _, i in x.iterrows():
             for a in json.loads(i.actions):
-                rows.append(dict(Project=names[p], Sprint=i.sprint_id, Dimension=i.dimension, Issue=i.metric_name, Severity=i.severity, **{"Fix type": a["fix_type"], "Term": a["term"] + " term"},
+                rows.append(dict(Project=names[p], Sprint=i.sprint_id, Dimension=i.dimension, Issue=i.metric_name, Severity=i.severity, **{"Fix type": a["fix_type"], "Term": a["term"] + " term", "Horizon": a.get("horizon") or TERM_TO_HORIZON[a["term"]]},
                                  Recommendation=a["action"], Owner=a["owner"], Effort=a["effort"], **{"Health gain (pts)": i.expected_health_gain}))
     df = pd.DataFrame(rows)
     if df.empty:
         st.info("No open issues."); return
-    c = st.columns(5)
+    c = st.columns(6)
     pf = c[0].multiselect("Project", sorted(df.Project.unique()))
     df_ = df
     sf = c[1].multiselect("Severity", ["Critical", "High", "Medium"])
     ff = c[2].multiselect("Fix type", sorted(df["Fix type"].unique()))
     tf = c[3].multiselect("Term", ["Short term", "Long term"])
     dfm = c[4].multiselect("Dimension", DIMENSIONS)
-    for col, vals in (("Project", pf), ("Severity", sf), ("Fix type", ff), ("Term", tf), ("Dimension", dfm)):
+    hf = c[5].multiselect("Horizon", ["This week", "Before release", "After release"])
+    for col, vals in (("Project", pf), ("Severity", sf), ("Fix type", ff), ("Term", tf), ("Dimension", dfm), ("Horizon", hf)):
         if vals:
             df_ = df_[df_[col].isin(vals)]
     st.caption(f"{len(df_)} recommended action(s) across {df_.Issue.nunique()} issue(s).")
@@ -677,6 +775,15 @@ def page_model():
     st.info("Validation is leave-one-project-out: every score shown was produced by a model that never saw that project. "
             f"{mm['n_rows']} labelled sprint transitions, {mm['n_red_next']} followed by a Red sprint. Two of five projects (P3, P5) have no Red sprint, so AUC is pooled. "
             "Treat the probabilities as directional: five projects is a small training set.")
+    if "trend_terms_kept" in mm:
+        kept = bool(mm["trend_terms_kept"])
+        gain = mm["auc_with_trend"] - mm["auc_without_trend"]
+        with st.container(border=True):
+            st.markdown("**Trend-term gate**")
+            st.markdown(f"The 5 dimension-trend terms stay in the model only if they add more than {mm['trend_gate']:.2f} out-of-fold AUC to the 20 metric shortfalls.  \n"
+                        f"- Metric shortfalls only: AUC **{mm['auc_without_trend']:.3f}**\n- Metric shortfalls plus trend: AUC **{mm['auc_with_trend']:.3f}** (gain {gain:+.3f})\n"
+                        f"- Shipped: **{'shortfalls plus trend (trend terms kept)' if kept else 'shortfalls only (trend terms dropped)'}**  \n"
+                        f"For reference, ranking sprints by the health score alone gives AUC {mm['auc_health_score_only']:.3f}, higher than either model on this data.")
     st.write("**Per-project AUC:** " + ", ".join(f"{k}: {'n/a (no Red)' if v is None else f'{v:.2f}'}" for k, v in mm["auc_by_project"].items()))
     co = q("select * from model_coefs").sort_values("coefficient")
     co = co[co.coefficient > 1e-6]
@@ -695,17 +802,32 @@ def get_kb():
     return KnowledgeBase(q("select * from docs"))
 
 
+COVC = {"Measured": ("#1e9e5a", "#fff"), "Proxy": ("#f2a900", "#3b2a00"), "Absent": ("#e03e3e", "#fff"), "Not checked": ("#9aa5b1", "#fff")}
+
+
+def cov_chip(w):
+    bg, fg = COVC[w]
+    return f'<span class="chip" style="background:{bg};color:{fg}">{w}</span>'
+
+
 def page_data():
     pid = st.session_state["pid"]
     st.markdown('<div class="page-title">Data & coverage</div><div class="page-sub">What each project actually provides. Missing metrics stay blank and proxies are labelled; RISE never fabricates data.</div>', unsafe_allow_html=True)
     mp = q("select * from metric_mapping")
-    code = {"Measured": 1.0, "Proxy / partial": 0.5, "Not available": 0.0}
-    piv = mp.assign(v=mp.status.map(code)).pivot(index="metric", columns="project_id", values="v")
+    cg = coverage_grid(mp, q("select * from data_notes"))
+    grid = {(r.project_id, r.metric_id): (r.coverage, r.reason) for r in cg.itertuples()}
     with st.container(border=True):
-        f = go.Figure(go.Heatmap(z=piv.values, x=piv.columns, y=piv.index, colorscale=[[0, "#fce4e4"], [0.5, "#fdf3d8"], [1, "#1e9e5a"]], zmin=0, zmax=1, showscale=False, xgap=3, ygap=3))
-        f.update_layout(height=620, margin=dict(t=10), yaxis=dict(autorange="reversed"))
-        plot(f, key="dc1")
-        st.markdown('<span class="muted">Green: measured · Amber: proxy or single snapshot · Pink: not available</span>', unsafe_allow_html=True)
+        st.markdown("**Coverage grid: Measured, Proxy or Absent, per project and metric**")
+        heads = "".join(f"<th>{names.get(p, p)}<br><span style='font-weight:400'>{p}</span></th>" for p in PR.project_id)
+        body = []
+        for d in DIMENSIONS:
+            body.append(f'<tr class="dimrow"><td colspan="{len(PR) + 1}">{d}</td></tr>')
+            for mid, row in CAT[CAT.dimension == d].iterrows():
+                cells = "".join(f"<td title=\"{html.escape(grid.get((p, mid), ('', ''))[1])}\">{cov_chip(grid.get((p, mid), ('Not checked', ''))[0])}</td>" for p in PR.project_id)
+                body.append(f"<tr><td>{row['name']}</td>{cells}</tr>")
+        st.markdown(f'<table class="t"><tr><th>Metric</th>{heads}</tr>{"".join(body)}</table>', unsafe_allow_html=True)
+        st.markdown('<span class="muted">Measured: a value from the project\'s own records in more than one sprint. Proxy: derived indirectly, forecast, or a single snapshot (the derivation or a data note names the proxy). '
+                    'Absent: the data cannot supply it, so it stays blank and is not filled in. Hover a cell for how it is derived. Not checked: the project failed validation.</span>', unsafe_allow_html=True)
     st.markdown(f"#### {names[pid]}: notes and source files")
     for n in q(f"select note from data_notes where project_id='{pid}'").note:
         st.markdown(f"- {n}")
@@ -744,7 +866,7 @@ if flash:
     for w in flash["warnings"]:
         st.warning(w)
 
-PAGES = {"Portfolio": page_portfolio, "Project": page_project, "Dimension": page_dimension, "Metric": page_metric, "Actions": page_actions, "Trends": page_trends,
+PAGES = {"Executive": page_executive, "Portfolio": page_portfolio, "Project": page_project, "Dimension": page_dimension, "Metric": page_metric, "Actions": page_actions, "Trends": page_trends,
          "Agents": page_agents, "Model": page_model, "Data": page_data}
 PAGES[st.session_state["page"]]()
 flush_css()

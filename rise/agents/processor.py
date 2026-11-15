@@ -86,3 +86,38 @@ class DataProcessorAgent:
             log.append(f"Scored {len(s)} sprints: 20 metrics, 5 dimensions, overall health.")
         res = AgentResult(self.name, bundle.project_id, "Completed", " ".join(log), dict(log=log, mapping=mapping.status.value_counts().to_dict()), tm.seconds)
         return ProcessedProject(bundle.project_id, bundle, scored, cat, mapping, log), res
+
+
+COVERAGE_WORDS = {"Measured": "Measured", "Proxy / partial": "Proxy", "Not available": "Absent"}
+
+
+def coverage_word(status: str) -> str:
+    """Coverage-grid word for a metric_mapping status. Anything unrecognised counts as Absent (never upgraded to Measured)."""
+    return COVERAGE_WORDS.get(status, "Absent")
+# words in a data note that mark a metric as a proxy, and the terms a note uses to refer to each metric
+NOTE_PROXY_WORDS = ("proxy", "derived", "forecast", "indicative", "text-mined", "personnel-only", "first review", "earned-vs-planned")
+NOTE_METRIC_TERMS = {"velocity_vs_runrate_pct": ["velocity"], "story_completion_pct": ["story completion"], "scope_change_pct": ["scope change"],
+                     "schedule_variance_days": ["schedule variance"], "budget_variance_pct": ["budget"], "commit_activity_pct": ["commit"],
+                     "pr_cycle_time_hrs": ["pr_cycle", "pull request", "pull-request"], "code_issue_density": ["code issue", "issue density"],
+                     "tech_debt_ratio_pct": ["tech debt", "tech-debt", "technical debt"], "defect_density_per_100sp": ["defect density"],
+                     "defect_leakage_pct": ["leakage"], "test_coverage_pct": ["test coverage"], "automation_coverage_pct": ["automation"],
+                     "team_utilization_pct": ["utilization", "utilisation"], "attrition_rate_pct": ["attrition"], "skill_gap_index": ["skill-gap", "skill gap"],
+                     "resource_availability_pct": ["availability"], "escalation_score": ["escalation"], "complaint_score": ["complaint"],
+                     "collaboration_index": ["collaboration"]}
+
+
+def coverage_grid(mapping: pd.DataFrame, notes: pd.DataFrame) -> pd.DataFrame:
+    """Measured / Proxy / Absent per project and metric. Starts from metric_mapping; a Measured metric becomes Proxy when one of the
+    project's data notes names it together with a proxy word (e.g. 'Schedule variance is derived from ...'). Never upgrades a metric."""
+    rows = []
+    for r in mapping.itertuples():
+        word, why = coverage_word(r.status), r.derivation
+        if word == "Measured":
+            terms = [r.metric_id] + NOTE_METRIC_TERMS.get(r.metric_id, [])
+            for n in notes.loc[notes.project_id == r.project_id, "note"]:
+                low = n.lower()
+                if any(t in low for t in terms) and any(w in low for w in NOTE_PROXY_WORDS):
+                    word, why = "Proxy", f"{r.derivation} | Data note: {n}"
+                    break
+        rows.append(dict(project_id=r.project_id, metric_id=r.metric_id, coverage=word, reason=why))
+    return pd.DataFrame(rows, columns=["project_id", "metric_id", "coverage", "reason"])
