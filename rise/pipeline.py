@@ -9,6 +9,7 @@
 """
 from __future__ import annotations
 import argparse, json, pickle, warnings
+from pathlib import Path
 import numpy as np
 import pandas as pd
 
@@ -171,7 +172,9 @@ def run(only: list[str] | None = None, db_path=None, verbose: bool = True, now: 
     pd.DataFrame([{"key": k, "value": json.dumps(v)} for k, v in res["metrics"].items()] + [{"key": "intercept", "value": json.dumps(final["intercept"])}]).to_sql("model_metrics", con, index=False, if_exists="replace")
     res["onsets"].to_sql("model_onsets", con, index=False, if_exists="replace") if len(res["onsets"]) else None
     res["eval"].reset_index(drop=True).to_sql("model_oof", con, index=False, if_exists="replace")
-    with open(DB_PATH.parent / "model.pkl", "wb") as fh:
+    model_path = Path(db_path or DB_PATH).parent / "model.pkl"      # next to the store being written (a refresh uses a temp dir)
+    model_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(model_path, "wb") as fh:
         pickle.dump(final, fh)
     con.commit(); con.close()
     log(f"Done. {len(cdf)} project-sprints scored, {len(rdf)} issue recommendations, {len(findings)} validation findings -> {db_path or DB_PATH}")

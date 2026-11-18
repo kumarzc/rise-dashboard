@@ -97,6 +97,17 @@ def test_refresh_keeps_the_weekly_history(tmp_path, monkeypatch):
     assert len(h) == 6
 
 
+def test_refresh_works_without_a_local_store_folder(tmp_path, monkeypatch):
+    """On Render data/store/ does not exist (gitignored); a refresh must not write anything there."""
+    from rise import refresh as R, pipeline as P
+    missing = tmp_path / "no_store" / "rise.db"
+    monkeypatch.setattr(P, "DB_PATH", missing)
+    monkeypatch.setenv("RISE_DB", str(tmp_path / "live.db"))
+    r = R.refresh()
+    assert r["ok"], r["message"]
+    assert not missing.parent.exists()
+
+
 # ---- Part 2 / Part 4: executive table, milestone risk, thin-data flag
 def test_executive_table_has_one_row_per_project_and_no_zero_for_missing(runs):
     et = weekly.executive_table(sqlite3.connect(runs["path"]))
