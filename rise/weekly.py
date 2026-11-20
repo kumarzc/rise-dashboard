@@ -127,14 +127,50 @@ def fmt_milestone(band: str, slip_days: float) -> str:
     return f"{band} · {slip_days:.0f} days slip"
 
 
+def status_label(status: str | None) -> str:
+    """Short status for the executive table, read from the project master's status text.
+    'Closed: ...' -> Closed, 'Completed ...' -> Completed, 'In flight ...' / 'In progress ...' -> In progress; anything else is shown as given."""
+    if status is None or pd.isna(status) or not str(status).strip():
+        return "Unknown"
+    t = str(status).strip()
+    low = t.lower()
+    if low.startswith("closed"):
+        return "Closed"
+    if low.startswith("completed"):
+        return "Completed"
+    if low.startswith("in flight") or low.startswith("in progress"):
+        return "In progress"
+    return t.split(":")[0].split("(")[0].strip() or "Unknown"
+
+
+def is_closed_status(label: str) -> bool:
+    """A closed or completed project has no next sprint, so a next-sprint Red forecast does not apply."""
+    return label in ("Closed", "Completed")
+
+
+def milestone_floor(risk_band: str, milestone_risk: str) -> tuple[str, bool]:
+    """Display-only floor: a High milestone slip is never shown as Low next-sprint risk.
+    Returns (band to display, whether the floor was applied). The model's own number is not changed."""
+    if milestone_risk == "High" and risk_band == "Low":
+        return "Medium", True
+    return risk_band, False
+
+
 def executive_table(con: sqlite3.Connection) -> pd.DataFrame:
     """One row per project for the latest ISO week in the history: the executive summary (dashboard page and weekly email)."""
     cur = latest_week(load_history(con))
     if cur.empty:
         return cur
-    pr = pd.read_sql("select project_id, name from projects", con) if has_table(con, "projects") else pd.DataFrame(columns=["project_id", "name"])
+    pr = pd.read_sql("select project_id, name, status, planned_sprints from projects", con) if has_table(con, "projects") \
+        else pd.DataFrame(columns=["project_id", "name", "status", "planned_sprints"])
     cur = cur.merge(pr, on="project_id", how="left")
     cur["name"] = cur["name"].fillna(cur.project_id)
+    cur["status_label"] = cur.status.map(status_label)
+    cur["is_closed"] = cur.status_label.map(is_closed_status)
+    cur["risk_band_display"] = [milestone_floor(risk_word(r), m)[0] if not c else "n/a"
+                                for r, m, c in zip(cur.risk_pct, cur.milestone_risk, cur.is_closed)]
+    cur["risk_floor_applied"] = [milestone_floor(risk_word(r), m)[1] and not c
+                                 for r, m, c in zip(cur.risk_pct, cur.milestone_risk, cur.is_closed)]
     cur["change_text"] = cur.wow_change.map(fmt_change)
     cur["change_word"] = cur.wow_change.map(change_word)
     cur["milestone_text"] = [fmt_milestone(b, d) for b, d in zip(cur.milestone_risk, cur.milestone_slip_days)]

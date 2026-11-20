@@ -283,7 +283,7 @@ def metric_rows(ms, pid, ctx):
 
 
 # ================================================================== PAGE 0: EXECUTIVE SUMMARY (weekly snapshot, week-on-week movement)
-ECOLS = [2.4, 0.8, 0.9, 1.3, 1.45, 1.7, 0.9, 0.9]
+ECOLS = [2.2, 1.0, 0.8, 0.9, 1.3, 1.5, 1.7, 0.9, 0.9]
 MILEC = {"Low": RAGC["Green"], "Medium": RAGC["Amber"], "High": RAGC["Red"]}
 SERIES = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#008300"]     # fixed categorical order (validated); text stays in ink
 
@@ -308,23 +308,34 @@ def page_executive():
     st.markdown(f'<span class="muted">Week of record: ISO {int(et.iso_year.iloc[0])}-W{int(et.iso_week.iloc[0]):02d} · snapshot taken {et.run_timestamp.max()[:16].replace("T", " ")}</span>', unsafe_allow_html=True)
     with st.container(border=True):
         hdr = st.columns(ECOLS)
-        for col, t in zip(hdr, ("Project", "Health", "RAG", "Week-on-week change", "Next-sprint Red", "Milestone risk", "Coverage", "")):
+        for col, t in zip(hdr, ("Project", "Status", "Health", "RAG", "Week-on-week change", "Next-sprint Red", "Milestone risk", "Coverage", "")):
             col.markdown(f'<span class="muted" style="font-weight:600;text-transform:uppercase;font-size:.72rem">{t}</span>', unsafe_allow_html=True)
         for _, r in et.iterrows():
             pid = r.project_id
             st.markdown('<hr style="margin:.35rem 0;border:0;border-top:1px solid #e9edf3">', unsafe_allow_html=True)
             cols = st.columns(ECOLS)
             thin = f'<div class="small" style="color:#8a5a00;margin-top:.2rem">{r.thin_note}</div>' if r.thin_note else ""
-            cols[0].markdown(f'<span class="pname">{r["name"]}</span> <span class="muted">{pid} · as of {r.sprint_id}</span>{thin}', unsafe_allow_html=True)
-            cols[1].markdown("n/a" if pd.isna(r.health_score) else f"**{r.health_score:.0f}**")
-            cols[2].markdown(rag_chip(r.health_rag) if r.health_rag in RAGC and r.health_rag != "n/a" else chip("No data", RAGC["n/a"]), unsafe_allow_html=True)
-            cols[3].markdown(change_html(r.wow_change), unsafe_allow_html=True)
-            cols[4].markdown("n/a" if pd.isna(r.risk_pct) else f'<b>{r.risk_pct:.0f}%</b> {chip(weekly.risk_word(r.risk_pct), RAGC[RISKRAG(r.risk_pct)], fg="#3b2a00" if RISKRAG(r.risk_pct) == "Amber" else "#fff")}', unsafe_allow_html=True)
-            cols[5].markdown(r.milestone_text if r.milestone_risk not in MILEC else f'{chip(r.milestone_risk, MILEC[r.milestone_risk])} <span class="small">{r.milestone_slip_days:.0f} days slip</span>', unsafe_allow_html=True)
-            cols[6].markdown("n/a" if pd.isna(r.coverage) else f"{r.coverage * 100:.0f}%")
-            with cols[7]:
+            cols[0].markdown(f'<span class="pname">{r["name"]}</span> <span class="muted">{pid} · latest sprint {r.sprint_id}</span>{thin}', unsafe_allow_html=True)
+            cols[1].markdown(f'<span class="small">{r.status_label}</span>', unsafe_allow_html=True)
+            cols[2].markdown("n/a" if pd.isna(r.health_score) else f"**{r.health_score:.0f}**")
+            cols[3].markdown(rag_chip(r.health_rag) if r.health_rag in RAGC and r.health_rag != "n/a" else chip("No data", RAGC["n/a"]), unsafe_allow_html=True)
+            cols[4].markdown(change_html(r.wow_change), unsafe_allow_html=True)
+            if r.is_closed:
+                cols[5].markdown('<span class="muted">n/a</span><br><span class="small">project closed, no next sprint</span>', unsafe_allow_html=True)
+            elif pd.isna(r.risk_pct):
+                cols[5].markdown("n/a")
+            else:
+                band = r.risk_band_display
+                flag = '<br><span class="small">raised by milestone slip</span>' if r.risk_floor_applied else ""
+                cols[5].markdown(f'<b>{r.risk_pct:.0f}%</b> {chip(band, RAGC[{"Low": "Green", "Medium": "Amber", "High": "Red"}[band]], fg="#3b2a00" if band == "Medium" else "#fff")}{flag}', unsafe_allow_html=True)
+            cols[6].markdown(r.milestone_text if r.milestone_risk not in MILEC else f'{chip(r.milestone_risk, MILEC[r.milestone_risk])} <span class="small">{r.milestone_slip_days:.0f} days slip</span>', unsafe_allow_html=True)
+            cols[7].markdown("n/a" if pd.isna(r.coverage) else f"{r.coverage * 100:.0f}%")
+            with cols[8]:
                 st.button("Open  ›", key=f"ex_{pid}", on_click=go_to, args=("Project", pid), use_container_width=True)
-    st.caption("Week-on-week change is this week's health minus the previous ISO week's; it is blank when there is no snapshot for the previous week. "
+    st.caption("Status is read from the project master. Next-sprint Red is blank for closed or completed projects, which have no next sprint. "
+               "Where a milestone slip is High, next-sprint risk is shown at least Medium; the model's percentage itself is unchanged. "
+               "Latest sprint is the last sprint in the project's data, not the snapshot date. "
+               "Week-on-week change is this week's health minus the previous ISO week's; it is blank when there is no snapshot for the previous week. "
                "It shows how the score moved, not why: RISE keeps no record of actions taken, so a change is not evidence that an action worked. "
                "Milestone risk comes from the latest schedule variance against the project's own thresholds (Low at or inside target, High beyond critical). "
                "Coverage is the share of the 20 metrics the project's data supplies at its latest sprint.")
