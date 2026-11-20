@@ -53,6 +53,14 @@ h1, h2, h3 {color:#14213d; letter-spacing:-.01em;}
 .muted {color:#5b6b7f; font-size:.85rem;}
 .small {font-size:.82rem;}
 .pname {font-weight:700; font-size:1.05rem; color:#14213d;}
+.xh {font-weight:600; color:#5b6b7f; font-size:.72rem; text-transform:uppercase; letter-spacing:.04em;}
+.num {font-weight:600; color:#14213d; font-variant-numeric:tabular-nums; margin-left:2px;}
+.st-key-extable [data-testid="stHorizontalBlock"] {padding:.55rem .4rem; border-bottom:1px solid #eef1f5; gap:.6rem;}
+.st-key-extable [data-testid="stHorizontalBlock"]:first-of-type {background:#fafbfc; border-bottom:2px solid #e3e8ef; border-radius:8px 8px 0 0;}
+.st-key-extable [data-testid="stHorizontalBlock"]:hover {background:#f7f9fc;}
+.st-key-extable [data-testid="stMarkdownContainer"] p {margin:0;}
+.st-key-extable .stButton button {padding:.2rem .6rem; min-height:0;}
+[data-testid="stDataFrame"] {border:1px solid #e3e8ef; border-radius:8px;}
 table.t {width:100%; border-collapse:collapse; font-size:.9rem;}
 table.t th {text-align:left; font-weight:600; color:#5b6b7f; font-size:.74rem; text-transform:uppercase; letter-spacing:.04em; padding:8px 10px; border-bottom:2px solid #e3e8ef; background:#fafbfc;}
 table.t td {padding:9px 10px; border-bottom:1px solid #eef1f5; vertical-align:middle;}
@@ -162,6 +170,43 @@ def bar(score):
     rag = rag_from_score(score) if pd.notna(score) else "n/a"
     w = 0 if pd.isna(score) else max(2, min(100, score))
     return f'<div class="bar"><div style="width:{w}%; background:{RAGC[rag]}"></div></div>'
+
+
+COLWORDS = {"id": "ID", "pct": "%", "inr": "(INR)", "kloc": "KLOC", "min": "(min)", "rag": "RAG", "qa": "QA", "uat": "UAT", "sla": "SLA", "kpi": "KPI"}
+
+
+def nice_col(c):
+    """snake_case record keys -> plain column labels (sprint_id -> Sprint, coverage_pct -> Coverage %)."""
+    c = str(c)
+    if c == "sprint_id":
+        return "Sprint"
+    if c == "kb":
+        return "Size (KB)"
+    txt = " ".join(COLWORDS.get(w.lower(), w) for w in c.replace("-", "_").split("_") if w)
+    return txt[:1].upper() + txt[1:]
+
+
+def show_table(df, height=None, max_height=480, drop=("project_id",), labels=None):
+    """One look for every data table: plain headers, dates without midnight times, numbers rounded, no index, height fitted to the rows."""
+    if df is None or len(df) == 0:
+        st.caption("No rows to show."); return
+    d = df.drop(columns=[c for c in drop if c in df.columns]).copy()
+    cfg = {}
+    for c in d.columns:
+        if d[c].dtype == object:
+            num = pd.to_numeric(d[c], errors="coerce")
+            if num.notna().sum() and num.notna().sum() == d[c].notna().sum():
+                d[c] = num
+            else:
+                d[c] = d[c].map(lambda v: v[:-9] if isinstance(v, str) and v.endswith(" 00:00:00") else v)
+        if pd.api.types.is_float_dtype(d[c]):
+            vals = d[c].dropna()
+            whole = len(vals) > 0 and bool((vals == vals.round()).all())
+            cfg[c] = st.column_config.NumberColumn(format="%d" if whole else "%.1f")
+    names_ = {c: (labels or {}).get(c, nice_col(c)) for c in d.columns}
+    cfg = {names_[c]: v for c, v in cfg.items()}
+    d = d.rename(columns=names_)
+    st.dataframe(d, hide_index=True, use_container_width=True, height=height or min(max_height, 38 + 35 * len(d)), column_config=cfg)
 
 
 def go_to(page, pid=None, dim=None, mid=None):
@@ -283,7 +328,7 @@ def metric_rows(ms, pid, ctx):
 
 
 # ================================================================== PAGE 0: EXECUTIVE SUMMARY (weekly snapshot, week-on-week movement)
-ECOLS = [2.2, 1.0, 0.8, 0.9, 1.3, 1.5, 1.7, 0.9, 0.9]
+ECOLS = [1.7, 1.15, 0.8, 1.1, 1.1, 1.35, 1.65, 0.85, 0.85]
 MILEC = {"Low": RAGC["Green"], "Medium": RAGC["Amber"], "High": RAGC["Red"]}
 SERIES = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#008300"]     # fixed categorical order (validated); text stays in ink
 
@@ -306,36 +351,43 @@ def page_executive():
         st.info("No weekly snapshot is stored yet. Run:  python -m rise.pipeline"); return
     legend()
     st.markdown(f'<span class="muted">Week of record: ISO {int(et.iso_year.iloc[0])}-W{int(et.iso_week.iloc[0]):02d} · snapshot taken {et.run_timestamp.max()[:16].replace("T", " ")}</span>', unsafe_allow_html=True)
-    with st.container(border=True):
-        hdr = st.columns(ECOLS)
-        for col, t in zip(hdr, ("Project", "Status", "Health", "RAG", "Week-on-week change", "Next-sprint Red", "Milestone risk", "Coverage", "")):
-            col.markdown(f'<span class="muted" style="font-weight:600;text-transform:uppercase;font-size:.72rem">{t}</span>', unsafe_allow_html=True)
+    STATC = {"Closed": ("#eef1f4", "#33415c"), "Completed": ("#e6f0fb", "#0b4f96"), "In progress": ("#e3f5ea", "#146c3f")}
+    heads = ("Project", "Status", "Sprints", "Health", "Week-on-week", "Next-sprint Red", "Milestone risk", "Coverage", "")
+    with st.container(border=True, key="extable"):
+        hdr = st.columns(ECOLS, vertical_alignment="center")
+        for col, t in zip(hdr, heads):
+            col.markdown(f'<div class="xh">{t}</div>', unsafe_allow_html=True)
         for _, r in et.iterrows():
             pid = r.project_id
-            st.markdown('<hr style="margin:.35rem 0;border:0;border-top:1px solid #e9edf3">', unsafe_allow_html=True)
-            cols = st.columns(ECOLS)
-            thin = f'<div class="small" style="color:#8a5a00;margin-top:.2rem">{r.thin_note}</div>' if r.thin_note else ""
-            cols[0].markdown(f'<span class="pname">{r["name"]}</span> <span class="muted">{pid} · latest sprint {r.sprint_id}</span>{thin}', unsafe_allow_html=True)
-            cols[1].markdown(f'<span class="small">{r.status_label}</span>', unsafe_allow_html=True)
-            cols[2].markdown("n/a" if pd.isna(r.health_score) else f"**{r.health_score:.0f}**")
-            cols[3].markdown(rag_chip(r.health_rag) if r.health_rag in RAGC and r.health_rag != "n/a" else chip("No data", RAGC["n/a"]), unsafe_allow_html=True)
-            cols[4].markdown(change_html(r.wow_change), unsafe_allow_html=True)
-            if r.is_closed:
-                cols[5].markdown('<span class="muted">n/a</span><br><span class="small">project closed, no next sprint</span>', unsafe_allow_html=True)
-            elif pd.isna(r.risk_pct):
-                cols[5].markdown("n/a")
+            cols = st.columns(ECOLS, vertical_alignment="center")
+            thin = f'<div class="small" style="color:#8a5a00">{r.thin_note}</div>' if r.thin_note else ""
+            cols[0].markdown(f'<span class="pname">{r["name"]}</span>{thin}', unsafe_allow_html=True)
+            bg, fg = STATC.get(r.status_label, ("#eef1f4", "#33415c"))
+            cols[1].markdown(chip(r.status_label, bg, fg=fg), unsafe_allow_html=True)
+            done, plan = r.sprint_no, r.planned_sprints
+            cols[2].markdown("n/a" if pd.isna(done) else f'<span class="num">{int(done)}</span><span class="muted"> / {"n/a" if pd.isna(plan) else int(plan)}</span>', unsafe_allow_html=True)
+            if pd.isna(r.health_score) or r.health_rag not in RAGC or r.health_rag == "n/a":
+                cols[3].markdown(chip("No data", RAGC["n/a"]), unsafe_allow_html=True)
+            else:
+                cols[3].markdown(chip(f"{r.health_rag} · {r.health_score:.0f}", RAGC[r.health_rag], fg="#3b2a00" if r.health_rag == "Amber" else "#fff"), unsafe_allow_html=True)
+            cols[4].markdown(change_html(r.wow_change) or '<span class="muted">n/a</span>', unsafe_allow_html=True)
+            if r.is_closed or pd.isna(r.risk_pct):
+                cols[5].markdown('<span class="muted">n/a</span>', unsafe_allow_html=True)
             else:
                 band = r.risk_band_display
-                flag = '<br><span class="small">raised by milestone slip</span>' if r.risk_floor_applied else ""
-                cols[5].markdown(f'<b>{r.risk_pct:.0f}%</b> {chip(band, RAGC[{"Low": "Green", "Medium": "Amber", "High": "Red"}[band]], fg="#3b2a00" if band == "Medium" else "#fff")}{flag}', unsafe_allow_html=True)
-            cols[6].markdown(r.milestone_text if r.milestone_risk not in MILEC else f'{chip(r.milestone_risk, MILEC[r.milestone_risk])} <span class="small">{r.milestone_slip_days:.0f} days slip</span>', unsafe_allow_html=True)
-            cols[7].markdown("n/a" if pd.isna(r.coverage) else f"{r.coverage * 100:.0f}%")
+                flag = '<div class="small muted">raised by milestone slip</div>' if r.risk_floor_applied else ""
+                cols[5].markdown(f'{chip(band, RAGC[{"Low": "Green", "Medium": "Amber", "High": "Red"}[band]], fg="#3b2a00" if band == "Medium" else "#fff")}<span class="num">{r.risk_pct:.0f}%</span>{flag}', unsafe_allow_html=True)
+            if r.milestone_risk in MILEC:
+                cols[6].markdown(f'{chip(r.milestone_risk, MILEC[r.milestone_risk], fg="#3b2a00" if r.milestone_risk == "Medium" else "#fff")}<span class="muted">{r.milestone_slip_days:.0f} days slip</span>', unsafe_allow_html=True)
+            else:
+                cols[6].markdown('<span class="muted">n/a</span>', unsafe_allow_html=True)
+            cols[7].markdown("n/a" if pd.isna(r.coverage) else f'<span class="num">{r.coverage * 100:.0f}%</span>', unsafe_allow_html=True)
             with cols[8]:
                 st.button("Open  ›", key=f"ex_{pid}", on_click=go_to, args=("Project", pid), use_container_width=True)
-    st.caption("Status is read from the project master. Next-sprint Red is blank for closed or completed projects, which have no next sprint. "
+    st.caption("Status is read from the project master; Sprints is sprints in the data / sprints planned. "
+               "Next-sprint Red is n/a for closed or completed projects, which have no next sprint. "
                "Where a milestone slip is High, next-sprint risk is shown at least Medium; the model's percentage itself is unchanged. "
-               "Latest sprint is the last sprint in the project's data, not the snapshot date. "
-               "Week-on-week change is this week's health minus the previous ISO week's; it is blank when there is no snapshot for the previous week. "
+               "Week-on-week change is this week's health minus the previous ISO week's; it is n/a when there is no snapshot for the previous week. "
                "It shows how the score moved, not why: RISE keeps no record of actions taken, so a change is not evidence that an action worked. "
                "Milestone risk comes from the latest schedule variance against the project's own thresholds (Low at or inside target, High beyond critical). "
                "Coverage is the share of the 20 metrics the project's data supplies at its latest sprint.")
@@ -557,7 +609,7 @@ def page_dimension():
             with st.expander("Underlying evidence: records and project documents"):
                 st.caption(f"How this metric is derived: {x.evidence_source or 'n/a'}")
                 if ev:
-                    st.dataframe(pd.DataFrame(ev), hide_index=True, use_container_width=True)
+                    show_table(pd.DataFrame(ev), max_height=360)
                 else:
                     st.caption("No record-level rows are stored for this metric.")
                 for dd in docs:
@@ -666,7 +718,7 @@ def page_metric():
             e2 = ev[ev.sprint_id.isin(sids)]
             e2 = e2 if len(e2) else ev.head(15)
             st.caption(f"Underlying records (latest sprints: {', '.join(sids)})")
-            st.dataframe(pd.DataFrame([json.loads(r) for r in e2.record.head(40)]), hide_index=True, use_container_width=True)
+            show_table(pd.DataFrame([json.loads(r) for r in e2.record.head(40)]), max_height=420)
         else:
             st.caption("No record-level rows are stored for this metric.")
         hits = get_kb().search(pid, CAT.loc[mid, "name"], int(n), k=3)
@@ -706,7 +758,7 @@ def page_actions():
     st.caption(f"{len(df_)} recommended action(s) across {df_.Issue.nunique()} issue(s).")
     order = {"Critical": 0, "High": 1, "Medium": 2}
     df_ = df_.sort_values(["Severity", "Health gain (pts)"], key=lambda s: s.map(order) if s.name == "Severity" else -s)
-    st.dataframe(df_, hide_index=True, use_container_width=True, height=560)
+    show_table(df_, max_height=560, drop=())
 
 
 # ================================================================== PAGE: TRENDS
@@ -756,14 +808,14 @@ def page_agents():
         validator_banner(pid)
         f = VF[VF.project_id == pid]
         if len(f):
-            st.dataframe(f[["severity", "area", "message", "action"]].rename(columns={"severity": "Severity", "area": "Area", "message": "Finding", "action": "What would fix it"}), hide_index=True, use_container_width=True)
+            show_table(f[["severity", "area", "message", "action"]], labels={"message": "Finding", "action": "What would fix it"})
         st.caption("The Validator only blocks on basic metadata (identity, sprint calendar, a minimum amount of usable data). Missing metrics are expected in a project that is still in progress and are listed as gaps.")
     with t[1]:
         for _, r in q("select * from processing_log").query("project_id == @pid").iterrows():
             st.markdown(f"{int(r.step)}. {r.note}")
         mp = q("select * from metric_mapping").query("project_id == @pid")
-        st.dataframe(mp[["dimension", "metric", "status", "sprints_with_data", "sprints_total", "threshold_source", "derivation"]].rename(columns={"metric": "Standard metric", "status": "Mapping", "sprints_with_data": "Sprints with data", "sprints_total": "Sprints", "threshold_source": "Thresholds", "derivation": "Derived from"}),
-                     hide_index=True, use_container_width=True, height=480)
+        show_table(mp[["dimension", "metric", "status", "sprints_with_data", "sprints_total", "threshold_source", "derivation"]],
+                   labels={"metric": "Standard metric", "status": "Mapping", "sprints_total": "Sprints", "threshold_source": "Thresholds", "derivation": "Derived from"})
     with t[2]:
         for _, r in ar[ar.agent.str.endswith(" Agent") & ~ar.agent.isin(["Validator Agent", "Data Processor Agent"])].iterrows():
             det = json.loads(r.details)
@@ -803,7 +855,10 @@ def page_model():
         f.update_layout(height=max(300, 24 * len(co)), margin=dict(t=10), xaxis_title="Weight in the risk model (standardised, non-negative)", plot_bgcolor="white")
         plot(f, key="md1")
     st.markdown("**Red onsets in the history and how early RISE flagged them**")
-    st.dataframe(q("select * from model_onsets"), hide_index=True, use_container_width=True)
+    on = q("select * from model_onsets")
+    on.insert(0, "Project", on.project_id.map(names).fillna(on.project_id))
+    on["risk_one_sprint_before"] = on.risk_one_sprint_before * 100
+    show_table(on, labels={"onset_sprint": "Red onset (sprint no.)", "lead_sprints": "Flagged early by (sprints)", "risk_one_sprint_before": "Risk one sprint before (%)"})
 
 
 # ================================================================== PAGE: DATA & COVERAGE
@@ -829,7 +884,7 @@ def page_data():
     grid = {(r.project_id, r.metric_id): (r.coverage, r.reason) for r in cg.itertuples()}
     with st.container(border=True):
         st.markdown("**Coverage grid: Measured, Proxy or Absent, per project and metric**")
-        heads = "".join(f"<th>{names.get(p, p)}<br><span style='font-weight:400'>{p}</span></th>" for p in PR.project_id)
+        heads = "".join(f"<th>{names.get(p, p)}</th>" for p in PR.project_id)
         body = []
         for d in DIMENSIONS:
             body.append(f'<tr class="dimrow"><td colspan="{len(PR) + 1}">{d}</td></tr>')
@@ -843,7 +898,7 @@ def page_data():
     for n in q(f"select note from data_notes where project_id='{pid}'").note:
         st.markdown(f"- {n}")
     fc = q(f"select file, type, kb from file_catalog where project_id='{pid}'")
-    st.dataframe(fc, hide_index=True, use_container_width=True, height=300) if len(fc) else None
+    show_table(fc, max_height=320) if len(fc) else None
     st.markdown("#### Search the project documents (knowledge base)")
     query = st.text_input("Ask about the project, for example 'why was the release delayed' or 'attrition'")
     if query:
